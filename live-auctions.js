@@ -1,4 +1,4 @@
-// Live eBay Auctions corner spotlight (homepage only). Source: /data/live-auctions.json (ironroots-co.github.io)
+// Live eBay Auctions band under the homepage hero. Source: /data/live-auctions.json (ironroots-co.github.io)
 (function () {
   var box = document.getElementById('live-auctions');
   if (!box) return;
@@ -6,15 +6,10 @@
   var count = box.querySelector('[data-la-count]');
   var toggle = box.querySelector('[data-la-toggle]');
   var KEY = 'ir-live-auctions-collapsed';
-  var mq = window.matchMedia('(min-width: 1024px)');
 
-  function place() {
-    if (mq.matches) { if (box.parentNode !== document.body) document.body.appendChild(box); box.classList.add('la-floating'); }
-    else { var slot = document.getElementById('live-auctions-slot'); if (slot && box.parentNode !== slot) slot.appendChild(box); box.classList.remove('la-floating'); }
-  }
   function setCollapsed(c) {
     box.classList.toggle('la-collapsed', c);
-    if (toggle) { toggle.setAttribute('aria-expanded', c ? 'false' : 'true'); toggle.setAttribute('aria-label', c ? 'Expand live eBay auctions' : 'Collapse live eBay auctions'); toggle.innerHTML = c ? '&#9650;' : '&#9660;'; }
+    if (toggle) { toggle.setAttribute('aria-expanded', c ? 'false' : 'true'); toggle.setAttribute('aria-label', c ? 'Expand live eBay auctions' : 'Collapse live eBay auctions'); toggle.textContent = c ? '+' : '\u2212'; }
   }
   function fmtEnd(iso) {
     var d = new Date(iso); if (isNaN(d)) return '';
@@ -62,11 +57,9 @@
     box.hidden = false;
   }
 
-  place();
-  if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
   var saved = null; try { saved = sessionStorage.getItem(KEY); } catch (e) {}
-  // Desktop floating card starts collapsed (small corner tab) so it never covers the hero art; phones show the in-flow card open.
-  setCollapsed(saved === null ? mq.matches : saved === '1');
+  // The band stays in normal document flow on every screen size, open unless this session tucked it away.
+  setCollapsed(saved === '1');
   if (toggle) toggle.addEventListener('click', function () {
     var c = !box.classList.contains('la-collapsed'); setCollapsed(c);
     try { sessionStorage.setItem(KEY, c ? '1' : '0'); } catch (e) {}
