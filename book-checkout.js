@@ -77,7 +77,7 @@
       status.appendChild(note);
     }
 
-    /* This text shows up in PayPal's email to Brice and on the buyer's receipt. */
+    /* This text shows up in PayPal's email to the store and on the buyer's receipt. */
     var itemName = name + " (Paperback) - " + (inStock
       ? "IN STOCK, ships 2-4 business days"
       : "MADE TO ORDER, 7-10 business days, free recipe cards");
