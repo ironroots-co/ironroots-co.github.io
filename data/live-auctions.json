@@ -1,5 +1,5 @@
 {
-  "_about": "Live eBay auctions advertised in the homepage corner spotlight on https://ironroots-co.github.io/. Homepage only; links go straight to eBay. Maintained by the weekday 'Iron Roots website catalog sync' routine: edit this file (data/live-auctions.json) and re-render the card in index.html, then commit and push. Remove auctions that sold or ended; the page also hides any auction whose endsAt has passed. If no auction is live, the spotlight becomes a small 'Browse our eBay Store' pill.",
+  "_about": "Live eBay auctions shown in the homepage band directly under the hero on https://ironroots-co.github.io/. Homepage only; links go straight to eBay. Maintained by the weekday 'Iron Roots website catalog sync' routine: edit this file (data/live-auctions.json) and re-render the band in index.html, then commit and push. Remove auctions that sold or ended; the page also hides any auction whose endsAt has passed. If no auction is live, the band becomes a small 'Browse our eBay Store' pill.",
   "updatedAt": "2026-12-13T04:05:00-05:00",
   "storeUrl": "https://www.ebay.com/str/branchingout003",
   "allAuctionsUrl": "https://www.ebay.com/sch/i.html?_ssn=brbra-6783&LH_Auction=1&_sacat=0",
