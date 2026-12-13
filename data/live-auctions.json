@@ -1,0 +1,62 @@
+{
+  "_about": "Live eBay auctions advertised in the homepage corner spotlight on https://ironroots-co.github.io/. Homepage only; links go straight to eBay. Maintained by the weekday 'Iron Roots website catalog sync' routine: edit this file (data/live-auctions.json) and re-render the card in index.html, then commit and push. Remove auctions that sold or ended; the page also hides any auction whose endsAt has passed. If no auction is live, the spotlight becomes a small 'Browse our eBay Store' pill.",
+  "updatedAt": "2026-12-13T04:05:00-05:00",
+  "storeUrl": "https://www.ebay.com/str/branchingout003",
+  "allAuctionsUrl": "https://www.ebay.com/sch/i.html?_ssn=brbra-6783&LH_Auction=1&_sacat=0",
+  "auctions": [
+    {
+      "sku": "SFSTUDY-01",
+      "itemId": "880202336499",
+      "title": "British & Dutch Colonial Damaged Classics Lot of 5 (Space Filler)",
+      "url": "https://www.ebay.com/itm/880202336499",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-20T08:52:05Z",
+      "category": "stamps"
+    },
+    {
+      "sku": "SFSTUDY-02",
+      "itemId": "880202336500",
+      "title": "Classic Europe Damaged Classics Lot of 4 incl. Newspaper Stamp",
+      "url": "https://www.ebay.com/itm/880202336500",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-20T08:52:05Z",
+      "category": "stamps"
+    },
+    {
+      "sku": "SFSTUDY-03",
+      "itemId": "880202335493",
+      "title": "France & Spain Damaged Classics Lot of 4 with Airmail",
+      "url": "https://www.ebay.com/itm/880202335493",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-20T08:50:41Z",
+      "category": "stamps"
+    },
+    {
+      "sku": "SFSTUDY-04",
+      "itemId": "880202336498",
+      "title": "Damaged Space Filler Study Lot of 4: US Postage Due, Romania, Japan",
+      "url": "https://www.ebay.com/itm/880202336498",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-20T08:52:05Z",
+      "category": "stamps"
+    },
+    {
+      "sku": "bag29",
+      "itemId": "880202108237",
+      "title": "Czechoslovakia 7 Damaged Stamps Space Filler Lot",
+      "url": "https://www.ebay.com/itm/880202108237",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-20T06:25:32Z",
+      "category": "stamps"
+    },
+    {
+      "sku": "MB02-001",
+      "itemId": "880198666233",
+      "title": "Vintage Merry Christmas Feature Matchbook, Red Candle & Holly",
+      "url": "https://www.ebay.com/itm/880198666233",
+      "startPrice": 15,
+      "endsAt": "2026-12-18T21:12:08Z",
+      "category": "matchbooks"
+    }
+  ]
+}
