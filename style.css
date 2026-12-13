@@ -719,3 +719,36 @@ button.btn:disabled{opacity:.7;cursor:default}
  .dig-home{flex-direction:column;align-items:flex-start}
  .dig-home .btn{width:100%}
 }
+
+/* ===== Live eBay Auctions corner spotlight (homepage only, Dec 13 2026) ===== */
+.la-slot{display:block;background:var(--cream);padding:22px 0 4px}
+.la-slot .live-auctions{width:min(560px,100% - 40px);margin-inline:auto}
+.live-auctions{background:var(--surface);color:var(--ink);border:2px solid var(--ink);border-top:6px solid var(--mustard);border-radius:14px;box-shadow:5px 5px 0 var(--ink);font-family:var(--body);font-size:.95rem}
+.live-auctions[hidden]{display:none}
+.la-head{display:flex;align-items:center;gap:10px;padding:10px 14px 8px}
+.la-dot{width:10px;height:10px;border-radius:50%;background:var(--tomato);border:2px solid var(--ink);flex:none}
+.la-heading{margin:0;font-family:var(--display);font-size:1.05rem;color:var(--ink);line-height:1.15;flex:1;letter-spacing:.005em}
+.la-heading .la-sub{display:block;font-family:var(--body);font-size:.78rem;color:var(--muted);font-weight:400;letter-spacing:0}
+.la-toggle{flex:none;min-width:32px;min-height:32px;border:2px solid var(--ink);background:var(--butter);color:var(--ink);border-radius:8px;cursor:pointer;font-size:.8rem;line-height:1}
+html:not(.js) .la-toggle{display:none}
+.la-body{padding:0 12px 12px}
+.la-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.la-list li a{display:block;padding:7px 10px;border-radius:8px;background:var(--cream);text-decoration:none;color:var(--ink);border:2px solid transparent}
+.la-list li a:hover{border-color:var(--ink);background:var(--butter)}
+.la-title{display:block;font-weight:700;color:var(--turq-deep);line-height:1.3}
+.la-meta{display:block;font-size:.8rem;color:var(--muted)}
+.la-all{display:inline-block;margin-top:9px;font-weight:700;color:var(--turq-deep)}
+.la-collapsed .la-body{display:none}
+.la-collapsed .la-heading .la-sub{display:none}
+.la-collapsed .la-head{padding:7px 10px}
+.la-pill{display:none}
+.la-empty .la-head,.la-empty .la-body{display:none}
+.la-empty{border:0;background:transparent;box-shadow:none}
+.la-empty .la-pill{display:inline-block;padding:8px 16px;border-radius:999px;background:var(--tomato);color:var(--ink);text-decoration:none;font-weight:700;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+@media (min-width:1024px){
+  .la-slot{display:none}
+  html:not(.js) .la-slot{display:block}
+  .live-auctions.la-floating{position:fixed;right:16px;bottom:16px;z-index:40;width:320px;max-height:calc(100vh - 96px);overflow:auto;margin:0}
+  .live-auctions.la-floating.la-collapsed{width:auto;max-width:320px}
+}
+@media print{.live-auctions,.la-slot{display:none!important}}
