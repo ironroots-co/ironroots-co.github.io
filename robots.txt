@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bricebranch00-maker.github.io/sitemap.xml
+Sitemap: https://ironroots-co.github.io/sitemap.xml
