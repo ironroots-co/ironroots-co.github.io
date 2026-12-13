@@ -11,7 +11,8 @@
       "url": "https://www.ebay.com/itm/880202336499",
       "startPrice": 0.99,
       "endsAt": "2026-12-20T08:52:05Z",
-      "category": "stamps"
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/togAAeSwoDFrHly3/s-l500.jpg"
     },
     {
       "sku": "SFSTUDY-02",
@@ -20,7 +21,8 @@
       "url": "https://www.ebay.com/itm/880202336500",
       "startPrice": 0.99,
       "endsAt": "2026-12-20T08:52:05Z",
-      "category": "stamps"
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/gMMAAeSwNpxrHly4/s-l500.jpg"
     },
     {
       "sku": "SFSTUDY-03",
@@ -29,7 +31,8 @@
       "url": "https://www.ebay.com/itm/880202335493",
       "startPrice": 0.99,
       "endsAt": "2026-12-20T08:50:41Z",
-      "category": "stamps"
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/gTMAAeSwCnFrHlxj/s-l500.jpg"
     },
     {
       "sku": "SFSTUDY-04",
@@ -38,7 +41,8 @@
       "url": "https://www.ebay.com/itm/880202336498",
       "startPrice": 0.99,
       "endsAt": "2026-12-20T08:52:05Z",
-      "category": "stamps"
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/i9cAAeSw~htrHly3/s-l500.jpg"
     },
     {
       "sku": "bag29",
@@ -47,7 +51,8 @@
       "url": "https://www.ebay.com/itm/880202108237",
       "startPrice": 0.99,
       "endsAt": "2026-12-20T06:25:32Z",
-      "category": "stamps"
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/FYIAAeSwmRJrHjpe/s-l500.jpg"
     },
     {
       "sku": "MB02-001",
@@ -56,7 +61,8 @@
       "url": "https://www.ebay.com/itm/880198666233",
       "startPrice": 15,
       "endsAt": "2026-12-18T21:12:08Z",
-      "category": "matchbooks"
+      "category": "matchbooks",
+      "image": "https://i.ebayimg.com/images/g/ihkAAeSwyQ5rHGcq/s-l500.jpg"
     }
   ]
 }
