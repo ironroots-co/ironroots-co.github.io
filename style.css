@@ -825,3 +825,6 @@ h3.dp-name{margin:.18rem 0 .28rem;font-family:var(--display);font-weight:400;fon
 }
 @media (prefers-reduced-motion:reduce){.la-lot,.la-tab,.la-toggle,.dp-go{transition:none}}
 @media print{.la-band,.dp-band{display:none!important}}
+
+/* Heritage goods nav link: keep the header on one line on narrower desktop widths */
+@media (min-width:901px) and (max-width:1060px){.nav{gap:4px 8px}.nav a{font-size:.84rem}.nav .nav-cta{padding:8px 10px}.top-row{gap:10px}.brand{font-size:1.1rem}}
