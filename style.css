@@ -654,3 +654,68 @@ h1,h2,h3{text-wrap:balance}
 .val-form{position:relative}
 .val-copy-row{align-items:center}
 button.btn:disabled{opacity:.7;cursor:default}
+
+
+/* ===== Digital cookbooks: Heirloom Collection (Sunday Dinner, Vol. II) ===== */
+.sd-top{padding-bottom:clamp(44px,6vw,80px)}
+.sd-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:18px}
+.sd-gallery{min-width:0}
+.sd-stage{margin:0;border:3px solid var(--ink);border-radius:var(--radius);box-shadow:6px 6px 0 var(--ink);background:#f3dfc4;overflow:hidden}
+.sd-stage img{width:100%;aspect-ratio:4/5;object-fit:contain;background:#f3dfc4}
+.sd-stage figcaption{border-top:3px solid var(--ink);background:var(--cream);padding:.55rem 1rem;font-weight:700;font-size:.95rem;color:var(--ink)}
+.sd-thumbs{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.sd-thumbs a{display:block;border:3px solid var(--ink);border-radius:8px;overflow:hidden;background:#f3dfc4;line-height:0;transition:transform .2s}
+.sd-thumbs a:hover{transform:translateY(-3px)}
+.sd-thumbs a[aria-current="true"]{outline:3px solid var(--tomato);outline-offset:2px}
+.sd-thumbs img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sd-series{font-family:"Yellowtail",cursive;font-size:1.45rem;color:var(--turq-deep);margin:0 0 .1rem}
+.sd-info h1{font-size:clamp(2.6rem,6vw,4.4rem);margin-bottom:.15em}
+.sd-sub{font-family:var(--display);font-size:1.15rem;margin:0 0 1rem;color:var(--ink)}
+.sd-buy{margin-top:1.4rem;padding:1.1rem 1.3rem 1.2rem;border:3px solid var(--ink);border-radius:var(--radius-sm);background:var(--butter);box-shadow:5px 5px 0 var(--ink)}
+.sd-buy .pb-price{margin-bottom:.2rem}
+.sd-btn{width:100%;margin:.4rem 0 .2rem}
+.sd-fine{font-size:.95rem;color:var(--muted);margin:0 0 .7rem}
+.sd-fine-last{margin-bottom:0}
+.sd-also{margin:1.2rem 0 0}
+.sd-also a{color:var(--turq-deep);font-weight:700;text-underline-offset:3px}
+.sd-cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:start}
+.sd-prose h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+.sd-prose h3{margin-top:1.6rem}
+.sd-prose p{max-width:62ch}
+.sd-side{display:grid;gap:22px}
+.sd-card{background:var(--cream);border:3px solid var(--ink);border-radius:var(--radius);padding:20px 22px;box-shadow:5px 5px 0 var(--ink)}
+.sd-card h3{margin-bottom:.45em}
+.sd-card .tiers{margin-top:4px}
+.sd-card .tiers li{align-items:baseline}
+.sd-card .tiers strong{white-space:normal;text-align:right;font-size:1.1rem}
+.sd-list{margin:0;padding-left:1.2em;display:grid;gap:8px}
+.sd-list li::marker{color:var(--tomato-deep)}
+.dig-grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin:2rem 0 0;max-width:900px}
+.dig-card{background:var(--cream);border:3px solid var(--ink);border-radius:var(--radius);box-shadow:6px 6px 0 var(--ink);overflow:hidden;display:flex;flex-direction:column}
+.dig-card>img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#f3dfc4;border-bottom:3px solid var(--ink)}
+.dig-body{padding:1.1rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.dig-body h3{font-size:1.6rem;margin:0 0 .35rem}
+.dig-body>p:not(.book-kick){color:var(--muted)}
+.dig-body .btn{margin-top:auto;align-self:stretch}
+.dig-price{margin:0 0 1rem;color:var(--ink)!important}
+.dig-price strong{font-family:var(--display);font-weight:400;font-size:1.4rem}
+.dig-new{display:inline-block;align-self:flex-start;background:var(--ink);color:var(--mustard);font-weight:700;font-size:.85rem;padding:4px 12px;border-radius:999px;margin:0 0 .6rem}
+.dig-intro{margin-top:0}
+.dig-home{display:flex;align-items:center;gap:16px;margin-top:22px;padding:14px 16px;border:3px solid var(--ink);border-radius:var(--radius-sm);background:var(--butter);box-shadow:4px 4px 0 var(--ink)}
+.dig-home img{width:96px;height:96px;flex:none;border:3px solid var(--ink);border-radius:8px;object-fit:cover;background:#f3dfc4}
+.dig-home p{margin:0 0 .5rem}
+.dig-home .amz-label{margin-bottom:.25rem}
+.dig-home .btn{margin:0}
+.sd-pass{margin:1.4rem 0;max-width:62ch;padding:14px 18px 6px;border:3px dashed var(--turq-deep);border-radius:var(--radius-sm);background:var(--turq-pale)}
+.sd-pass p:not(.amz-label){margin:0 0 .8rem}
+.sd-legal{padding:30px 0}
+.sd-legal .sd-fine{margin:0}
+@media (max-width:900px){
+ .sd-grid,.sd-cols{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+ .sd-thumbs{display:flex;overflow-x:auto;gap:10px;padding:2px 2px 10px;margin-top:14px;-webkit-overflow-scrolling:touch}
+ .sd-thumbs li{flex:0 0 72px}
+ .dig-home{flex-direction:column;align-items:flex-start}
+ .dig-home .btn{width:100%}
+}
