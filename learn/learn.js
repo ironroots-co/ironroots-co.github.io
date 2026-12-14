@@ -21,7 +21,9 @@
     'Four well-known stamp catalogs: Scott (United States), Stanley Gibbons (Britain), Michel (Germany) and Yvert et Tellier (France). Many public libraries keep one in their reference section.',
     'On a used stamp, the postmark can tell you where and when it was mailed, if you can read it. A clear, light cancel is a nice find.',
     'Handle trading cards by the edges, then slide them into a soft sleeve and a rigid holder. Fingerprints and bent corners are the most common damage.',
-    'Flip antiques over. The bottom or back often carries a maker\u2019s mark, a number or a date that points to who made it.'
+    'The first United States postage stamps went on sale in New York City on July 1, 1847: a 5-cent Benjamin Franklin and a 10-cent George Washington. They had no perforations, so clerks cut them apart with scissors.',
+    'Flip antiques over. The bottom or back often carries a maker\u2019s mark, a number or a date that points to who made it.',
+    'The British Guiana 1-cent magenta of 1856 was an emergency issue, printed locally in Georgetown when an expected shipment of stamps failed to arrive. Only one copy is known today, and it is a used stamp with a heavy postmark.'
   ];
   var tipText=$('tip-text'),tipBtn=$('tip-next'),tipCount=$('tip-count');
   if(tipText&&tipBtn){
@@ -139,9 +141,13 @@
     {n:'Espa\u00F1a',a:'Spain',t:'Espa\u00F1a is the Spanish name for Spain.'},
     {n:'CCCP',a:'Soviet Union',t:'The four letters are Cyrillic: they read S-S-S-R, short for the Soviet Union. They only look like Latin C\u2019s.'},
     {n:'Nederland',a:'Netherlands',t:'Nederland is the Dutch name for the Netherlands.'},
-    {n:'\u010Cesko\u0161lovensko',a:'Czechoslovakia',t:'Czechoslovakia split into the Czech Republic and Slovakia at the end of 1992.'}
+    {n:'\u010Cesko\u0161lovensko',a:'Czechoslovakia',t:'Czechoslovakia split into the Czech Republic and Slovakia at the end of 1992.'},
+    {n:'Eesti',a:'Estonia',t:'Eesti is the Estonian name for Estonia. The country\u2019s first stamps, issued in November 1918, were inscribed \u201cEesti Post.\u201d'},
+    {n:'Hrvatska',a:'Croatia',t:'Hrvatska is the Croatian name for Croatia. Croatia\u2019s own stamps of 1919 used it as the country name.'},
+    {n:'Posta Romana',a:'Romania',t:'Posta Romana means \u201cRomanian Post.\u201d The first stamps with this inscription were issued in January 1865.'},
+    {n:'Lietuva',a:'Lithuania',t:'Lietuva is the Lithuanian name for Lithuania. In 1941, Soviet stamps were overprinted \u201cNepriklausoma Lietuva,\u201d meaning \u201cIndependent Lithuania.\u201d'}
   ];
-  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Iceland','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico'];
+  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico'];
   var qBox=$('quiz-box');
   if(qBox){
     var ROUND=8,order=[],pos=0,score=0,locked=false;

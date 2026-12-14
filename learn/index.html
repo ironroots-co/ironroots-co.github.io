@@ -56,6 +56,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&display=swap">
 <link rel="stylesheet" href="/editorial.css">
+<style>
+/* Tip card sits inside the dark hero but has a cream face: keep its button dark-on-cream so it stays readable. */
+.hero .tipcard .btn-outline{color:#1F1915;background:transparent;border-color:rgba(31,25,21,.55);--hair:rgba(31,25,21,.55)}
+.hero .tipcard .btn-outline:hover,.hero .tipcard .btn-outline:focus-visible{background:#1F1915;color:#F4EFE6}
+</style>
 </head>
 <body class="learn-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -97,7 +102,7 @@
     </div>
     <aside class="tipcard" id="tip" aria-labelledby="tip-h">
       <p class="tip-label"><span class="tip-star" aria-hidden="true">&#9733;</span> <span id="tip-h">Fun tip of the day</span></p>
-      <p class="tip-text" id="tip-text" aria-live="polite">The Penny Black, issued in Britain in 1840, is generally called the world&rsquo;s first adhesive postage stamp. It had no perforations: clerks cut the stamps apart with scissors.</p>
+      <p class="tip-text" id="tip-text" aria-live="polite">The first United States postage stamps went on sale in New York City on July 1, 1847: a 5-cent Benjamin Franklin and a 10-cent George Washington. They had no perforations, so clerks cut them apart with scissors.</p>
       <div class="tip-row">
         <button type="button" class="btn btn-sm btn-outline" id="tip-next" hidden>Show another tip</button>
         <span class="tip-count" id="tip-count" aria-hidden="true"></span>
