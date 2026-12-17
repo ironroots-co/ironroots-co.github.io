@@ -6,7 +6,14 @@
   <atom:link href="https://ironroots-co.github.io/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Plain-language guides for stamp collectors and news from Iron Roots &amp; Co.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 14:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The country names printed on stamps</title>
+    <link>https://ironroots-co.github.io/news/country-names-on-stamps.html</link>
+    <guid isPermaLink="true">https://ironroots-co.github.io/news/country-names-on-stamps.html</guid>
+    <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+    <description>Why a stamp might say Helvetia, SUOMI or &#205;SLAND instead of the English country name, with examples to look for.</description>
+  </item>
   <item>
     <title>Stamp condition terms, explained plainly</title>
     <link>https://ironroots-co.github.io/news/stamp-condition-terms.html</link>
