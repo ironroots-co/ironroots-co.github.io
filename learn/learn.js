@@ -23,7 +23,9 @@
     'Handle trading cards by the edges, then slide them into a soft sleeve and a rigid holder. Fingerprints and bent corners are the most common damage.',
     'The first United States postage stamps went on sale in New York City on July 1, 1847: a 5-cent Benjamin Franklin and a 10-cent George Washington. They had no perforations, so clerks cut them apart with scissors.',
     'Flip antiques over. The bottom or back often carries a maker\u2019s mark, a number or a date that points to who made it.',
-    'The British Guiana 1-cent magenta of 1856 was an emergency issue, printed locally in Georgetown when an expected shipment of stamps failed to arrive. Only one copy is known today, and it is a used stamp with a heavy postmark.'
+    'The British Guiana 1-cent magenta of 1856 was an emergency issue, printed locally in Georgetown when an expected shipment of stamps failed to arrive. Only one copy is known today, and it is a used stamp with a heavy postmark.',
+    'Before perforations, stamps were cut from the sheet with scissors or a knife. In 1848, Henry Archer of Britain patented a machine that punched rows of round holes between stamps so they could be torn apart. Stamps from the British perforation trials were first issued toward the end of 1850.',
+    'Sweden issued its first postage stamps in 1855, and the 3-skilling stamp was normally printed in blue-green. One stamp came out yellow instead, a color error known as the Treskilling Yellow. Only one example is known to exist.'
   ];
   var tipText=$('tip-text'),tipBtn=$('tip-next'),tipCount=$('tip-count');
   if(tipText&&tipBtn){
@@ -145,9 +147,13 @@
     {n:'Eesti',a:'Estonia',t:'Eesti is the Estonian name for Estonia. The country\u2019s first stamps, issued in November 1918, were inscribed \u201cEesti Post.\u201d'},
     {n:'Hrvatska',a:'Croatia',t:'Hrvatska is the Croatian name for Croatia. Croatia\u2019s own stamps of 1919 used it as the country name.'},
     {n:'Posta Romana',a:'Romania',t:'Posta Romana means \u201cRomanian Post.\u201d The first stamps with this inscription were issued in January 1865.'},
-    {n:'Lietuva',a:'Lithuania',t:'Lietuva is the Lithuanian name for Lithuania. In 1941, Soviet stamps were overprinted \u201cNepriklausoma Lietuva,\u201d meaning \u201cIndependent Lithuania.\u201d'}
+    {n:'Lietuva',a:'Lithuania',t:'Lietuva is the Lithuanian name for Lithuania. In 1941, Soviet stamps were overprinted \u201cNepriklausoma Lietuva,\u201d meaning \u201cIndependent Lithuania.\u201d'},
+    {n:'\u0395\u039B\u039B\u0391\u03A3',a:'Greece',t:'Until 1966, apart from one set issued in 1927, Greek stamps were inscribed \u0395\u039B\u039B\u0391\u03A3 (Hellas), the Greek name for Greece. Since 1982 they have been inscribed \u0395\u039B\u039B\u0397\u039D\u0399\u039A\u0397 \u0394\u0397\u039C\u039F\u039A\u03A1\u0391\u03A4\u0399\u0391, meaning \u201cHellenic Republic.\u201d'},
+    {n:'\u00CDSLAND',a:'Iceland',t:'Iceland issued its first postage stamps on January 1, 1873, and they were inscribed \u00CDSLAND.'},
+    {n:'\u092D\u093E\u0930\u0924',a:'India',t:'\u092D\u093E\u0930\u0924 is Bharat, the Hindi name for India. From November 1962, Indian stamps were inscribed \u201c\u092D\u093E\u0930\u0924 INDIA\u201d in place of \u201cINDIA POSTAGE.\u201d'},
+    {n:'Suid-Afrika',a:'South Africa',t:'Suid-Afrika is Afrikaans for South Africa. From 1926 to 1951, most South African stamps alternated English and Afrikaans inscriptions across the sheet, so neighboring stamps formed pairs reading SOUTH AFRICA and SUIDAFRIKA or SUID-AFRIKA.'}
   ];
-  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico'];
+  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','India','South Africa','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico'];
   var qBox=$('quiz-box');
   if(qBox){
     var ROUND=8,order=[],pos=0,score=0,locked=false;
