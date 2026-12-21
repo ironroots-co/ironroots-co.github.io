@@ -1,14 +1,68 @@
 {
   "_about": "Live eBay auctions shown in the 'Lots Open for Bidding' auction block below the homepage hero on https://ironroots-co.pages.dev/. Homepage only; links go straight to eBay. Maintained by the weekday 'Iron Roots website catalog sync' routine: edit this file (src/static/data/live-auctions.json), run python3 scripts/build.py, deploy. Remove auctions that sold or ended; the page also hides any auction whose endsAt has passed. Every auction needs an 'image': its primary eBay photo as https://i.ebayimg.com/images/g/<ID>/s-l500.jpg. Get <ID> from the listing's main photo (fetching https://www.ebay.com/itm/<itemId>?nordt=true shows it as 'Page image'). The build warns about any auction without one. 'category' (stamps, matchbooks, cards, antiques, tools, books...) drives the filter tabs. If no auction is live, the block becomes a small 'Browse our eBay Store' strip.",
-  "updatedAt": "2026-12-14T08:40:00-05:00",
+  "updatedAt": "2026-12-21T08:35:00-05:00",
   "storeUrl": "https://www.ebay.com/str/branchingout003",
   "allAuctionsUrl": "https://www.ebay.com/sch/i.html?_ssn=brbra-6783&LH_Auction=1&_sacat=0",
   "auctions": [
-    {"sku": "Lot05", "itemId": "880203643615", "title": "US Stamp Lot of 38: Washington 2c Bureau, 1894, Shield 1903, Precancels (Used)", "url": "https://www.ebay.com/itm/880203643615", "startPrice": 9.99, "endsAt": "2026-12-20T21:47:29Z", "category": "stamps", "image": "https://i.ebayimg.com/images/g/GgYAAeSwkWRrHxBq/s-l500.jpg"},
-    {"sku": "Lot04", "itemId": "880203540815", "title": "Worldwide Stamp Lot of 30: Japan 1899, Europa, Red Cross, Masks, US Precancel", "url": "https://www.ebay.com/itm/880203540815", "startPrice": 4.99, "endsAt": "2026-12-20T20:51:54Z", "category": "stamps", "image": "https://i.ebayimg.com/images/g/uGgAAeSwUlNrHwNY/s-l500.jpg"},
-    {"sku": "Lot01", "itemId": "880203434183", "title": "Worldwide Used Stamp Lot of 31: Czechoslovakia, Italy, Australia, Ceylon", "url": "https://www.ebay.com/itm/880203434183", "startPrice": 4.99, "endsAt": "2026-12-20T19:34:07Z", "category": "stamps", "image": "https://i.ebayimg.com/images/g/ylQAAeSwznlrHvMx/s-l500.jpg"},
-    {"sku": "SFSTUDY-01", "itemId": "880202336499", "title": "British & Dutch Colonial Damaged Classics Lot of 5 (Space Filler)", "url": "https://www.ebay.com/itm/880202336499", "startPrice": 0.99, "endsAt": "2026-12-20T08:52:05Z", "category": "stamps", "image": "https://i.ebayimg.com/images/g/togAAeSwoDFrHly3/s-l500.jpg"},
-    {"sku": "bag29", "itemId": "880202108237", "title": "Czechoslovakia 7 Damaged Stamps Space Filler Study Lot, Used", "url": "https://www.ebay.com/itm/880202108237", "startPrice": 0.99, "endsAt": "2026-12-20T06:25:32Z", "category": "stamps", "image": "https://i.ebayimg.com/images/g/FYIAAeSwmRJrHjpe/s-l500.jpg"},
-    {"sku": "MB02-001", "itemId": "880198666233", "title": "Vintage Merry Christmas Feature Matchbook, Red Candle & Holly", "url": "https://www.ebay.com/itm/880198666233", "startPrice": 15, "endsAt": "2026-12-18T21:12:08Z", "category": "matchbooks", "image": "https://i.ebayimg.com/images/g/ihkAAeSwyQ5rHGcq/s-l500.jpg"}
+    {
+      "sku": "Lot06",
+      "itemId": "880215898542",
+      "title": "Worldwide Stamp Lot 11 Different Used US Cut Square Japan Olympics -IronRoots",
+      "url": "https://www.ebay.com/itm/880215898542",
+      "startPrice": 4.99,
+      "endsAt": "2026-12-24T20:15:10Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/zDEAAeSw63trJEIB/s-l500.jpg"
+    },
+    {
+      "sku": "Lot07",
+      "itemId": "880215899933",
+      "title": "Worldwide Stamp Lot 11 Different Mostly Used Canada Fundy Hong Kong -IronRoots",
+      "url": "https://www.ebay.com/itm/880215899933",
+      "startPrice": 4.99,
+      "endsAt": "2026-12-24T20:17:10Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/lOEAAeSwVqxrJELo/s-l500.jpg"
+    },
+    {
+      "sku": "WAX12-038",
+      "itemId": "880216048060",
+      "title": "Japan 1953 Scott 584 100y Brown Red Cormorant Fishing Unused Hinged -IronRoots",
+      "url": "https://www.ebay.com/itm/880216048060",
+      "startPrice": 4.99,
+      "endsAt": "2026-12-24T21:41:08Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/og4AAeSwFhprJFa9/s-l500.jpg"
+    },
+    {
+      "sku": "Top001",
+      "itemId": "880224223987",
+      "title": "ERROR Pokemon Acerola's Premonition 129/172 Brilliant Stars error -IronRoots",
+      "url": "https://www.ebay.com/itm/880224223987",
+      "startPrice": 1.99,
+      "endsAt": "2026-12-28T01:31:36Z",
+      "category": "cards",
+      "image": "https://i.ebayimg.com/images/g/qrMAAeSwVnJq5-Ub/s-l500.jpg"
+    },
+    {
+      "sku": "WAX12-011",
+      "itemId": "880216054989",
+      "title": "Germany 1921-22 2 Mark Violet Posthorn Scott 150/177 Mi 171/191 Used -IronRoots",
+      "url": "https://www.ebay.com/itm/880216054989",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-24T21:49:41Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/8NkAAeSwgd5rJFdR/s-l500.jpg"
+    },
+    {
+      "sku": "WAX12-014",
+      "itemId": "880216067120",
+      "title": "Switzerland 1930 Scott 169 10c Violet William Tell Used Straight Edge -IronRoots",
+      "url": "https://www.ebay.com/itm/880216067120",
+      "startPrice": 0.99,
+      "endsAt": "2026-12-24T21:54:55Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/G7sAAeSw7RVrJFmp/s-l500.jpg"
+    }
   ]
 }
