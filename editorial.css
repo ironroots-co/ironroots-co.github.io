@@ -348,3 +348,20 @@ a,.text-link,.dp-more,.amz-series a,.amz-home-more a{color:#664D2C}
 .dig-home,.kb-frame,.season-media,.cook-covers li,.tool,.chip,.post-cta{background:var(--g-card)!important}
 .dig-home{border:1px solid var(--g-edge)!important;outline:1px solid rgba(154,122,73,.26);outline-offset:-5px}
 .dig-home img{background:var(--g-plate)}
+
+/* Collector guide cards: category links and article thumbnails */
+.guide-intro{margin-bottom:0}
+.posts.guide-cards{margin-top:22px}
+.post-thumb-link{display:block;text-decoration:none;margin:0 0 14px}
+.post-thumb{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#241C16;border:1px solid #DDD4C4;border-radius:var(--radius,0)}
+.post-card h3 a{color:#1F1915;text-decoration:none}
+.post-card h3 a:hover{color:#664D2C}
+.posts-list .post-card.has-thumb{display:grid;grid-template-columns:minmax(160px,260px) minmax(0,1fr);column-gap:22px;row-gap:0;align-items:start}
+.posts-list .post-card.has-thumb .post-thumb-link{grid-row:1 / span 3;margin:0}
+.posts-list .post-card.has-thumb .post-thumb{height:100%;min-height:140px}
+.guide-more{margin:8px 0 0}
+@media (max-width:700px){
+ .posts-list .post-card.has-thumb{grid-template-columns:1fr}
+ .posts-list .post-card.has-thumb .post-thumb-link{grid-row:auto;margin:0 0 14px}
+ .posts-list .post-card.has-thumb .post-thumb{height:auto;min-height:0}
+}
