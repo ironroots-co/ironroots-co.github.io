@@ -46,17 +46,43 @@ a{color:#664D2C;text-underline-offset:3px;text-decoration-thickness:1px}
 /* header */
 .top{background:rgba(250,247,242,.97);border-bottom:1px solid #DDD4C4;backdrop-filter:saturate(1.1) blur(6px)}
 .top::after,.foot::before,.hero::after,.club::before,.tile-media::after,.hero-cancel,.marquee,.sticker{display:none!important}
-.top-row{min-height:78px;gap:28px}
+.top-row{min-height:78px;gap:16px}
 .brand{font-family:var(--display)!important;font-size:1.32rem!important;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#1F1915;gap:12px}
 .brand img{width:34px;height:34px}
 .brand:hover img{transform:none}
 .brand em{font-style:italic;text-transform:none;letter-spacing:0;color:#9A7B4F!important;font-weight:500}
-.nav{gap:4px 22px}
+.nav{gap:4px 10px}
 .nav a{font-family:var(--body)!important;font-size:.68rem!important;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#1F1915;border-bottom:1px solid transparent;padding:6px 0}
 .nav a:hover,.nav a.is-active{border-color:#9A7B4F!important}
 .nav .nav-cta{background:transparent;color:#1F1915;padding:10px 16px;--hair:#1F1915}
 .nav .nav-cta:hover{background:#1F1915;color:#F4EFE6}
-@media (min-width:901px) and (max-width:1240px){.nav{gap:4px 14px}.nav a{font-size:.62rem!important;letter-spacing:.12em}.brand{font-size:1.1rem!important;letter-spacing:.14em}}
+@media (min-width:901px){
+  .nav{gap:4px 10px}
+  .nav a{font-size:.62rem!important;letter-spacing:.10em}
+  .brand{font-size:1.1rem!important;letter-spacing:.14em}
+}
+@media (min-width:901px) and (max-width:1100px){
+  .top-row{gap:12px}
+  .nav{gap:4px 7px}
+  .nav a{font-size:.58rem!important;letter-spacing:.07em}
+  .nav .nav-cta{padding:8px 11px}
+  .brand{font-size:1.02rem!important;letter-spacing:.12em}
+}
+@media (min-width:901px) and (max-width:1024px){
+  .top-row{gap:10px}
+  .nav{gap:4px 6px}
+  .nav a{font-size:.55rem!important;letter-spacing:.05em}
+  .nav .nav-cta{padding:7px 9px}
+  .brand{font-size:.98rem!important;letter-spacing:.1em}
+}
+@media (min-width:901px) and (max-width:959px){
+  .top-row{gap:8px}
+  .nav{gap:4px 4px}
+  .nav a{font-size:.53rem!important;letter-spacing:.04em}
+  .nav .nav-cta{padding:7px 8px}
+  .brand{font-size:.94rem!important;letter-spacing:.08em;gap:8px}
+  .brand img{width:30px;height:30px}
+}
 /* buttons */
 .btn{font-family:var(--body);font-size:.7rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:16px 28px;min-height:50px;transform:none!important;transition:background .25s,color .25s,border-color .25s}
 .btn:hover,.btn:active{transform:none!important}
