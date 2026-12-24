@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-24",
  "source": "Iron Roots master stamp inventory (synced Dec 24, 2026)",
- "count": 897,
+ "count": 904,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -345,16 +345,6 @@
    "price": "5.49"
   },
   {
-   "sku": "BIN04-007",
-   "title": "Austria 1919 20h Green Allegory of Republic Used",
-   "country": "Austria",
-   "year": "1919",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
    "sku": "bag21-28",
    "title": "Austria 1922 1k Brown Symbolic Design Scott 251 Unused",
    "country": "Austria",
@@ -503,16 +493,6 @@
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
    "price": "3.49"
-  },
-  {
-   "sku": "BIN04-006",
-   "title": "Belgium 1951 5c Lilac Heraldic Lion Used",
-   "country": "Belgium",
-   "year": "1951",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.99"
   },
   {
    "sku": "WAX10-009",
@@ -841,16 +821,6 @@
    "year": "1946-1947",
    "era": "1940-1969",
    "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "BIN04-005",
-   "title": "Bulgaria 1952 4L Order of Labor Medal Unused Hinged",
-   "country": "Bulgaria",
-   "year": "1952",
-   "era": "1940-1969",
-   "condition": "Unused, hinged",
    "conditionGroup": "Mint / Unused",
    "price": "3.49"
   },
@@ -1815,6 +1785,16 @@
    "price": "4.99"
   },
   {
+   "sku": "bag29-57",
+   "title": "Czechoslovakia 1 Koruna Blue Postage Due Doplatne Used",
+   "country": "Czechoslovakia",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "WAX08-077",
    "title": "Czechoslovakia 30h Ignac Josef Pesina Physician Used",
    "country": "Czechoslovakia",
@@ -2113,6 +2093,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "bag29-50",
+   "title": "Ecuador 10 Centavos Carmine Volcano and Rural House Used",
+   "country": "Ecuador",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
   },
   {
    "sku": "Wax14-037",
@@ -2423,6 +2413,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "MB01-BUNDLE-FR5",
+   "title": "France Used Classic Stamps Lot of 5 Sower Semeuse Dulac Ceres Mercury",
+   "country": "France",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "8.49"
   },
   {
    "sku": "WAX12-100",
@@ -3295,6 +3295,16 @@
    "price": "1.79"
   },
   {
+   "sku": "bag29-46",
+   "title": "Great Britain Queen Elizabeth II 50p Ochre Machin Definitive Used",
+   "country": "Great Britain",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "WAX10-004",
    "title": "Great Britain 1d Ultramarine QEII Wilding Definitive Used",
    "country": "Great Britain",
@@ -3423,6 +3433,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "5.49"
+  },
+  {
+   "sku": "bag29-49",
+   "title": "Greece 3 Drachmai Warship Averof Maroon and Black Used",
+   "country": "Greece",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
   },
   {
    "sku": "bag19-17",
@@ -3583,6 +3603,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "bag29-42",
+   "title": "Hong Kong King George VI $1 Orange and Green One Dollar Used",
+   "country": "Hong Kong",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
   },
   {
    "sku": "MB04-001",
@@ -4535,6 +4565,16 @@
    "price": "3.49"
   },
   {
+   "sku": "bag29-55",
+   "title": "Japan 100 Yen Blue and Black Japanese Crane Definitive Used",
+   "country": "Japan",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "WAX12-079",
    "title": "Japan 3 Sen Red Tazawa Definitive Used",
    "country": "Japan",
@@ -4635,16 +4675,6 @@
    "price": "1.79"
   },
   {
-   "sku": "BIN04-003",
-   "title": "Japan 1942 4s Green Hakko Ichiu Tower Mt Fuji Used",
-   "country": "Japan",
-   "year": "1942",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
    "sku": "BAG11-0647",
    "title": "Japan 1946 2y Kiyomizu Temple Imperf Vermilion Scott 366 Used",
    "country": "Japan",
@@ -4657,16 +4687,6 @@
   {
    "sku": "BAG14-0769",
    "title": "Japan 1946 1.30 Yen Wild Geese Imperf Yellow Brown Scott 365 Used",
-   "country": "Japan",
-   "year": "1946",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "BIN04-004",
-   "title": "Japan 1946 1y Blue Mt Fuji Imperf Used Faults",
    "country": "Japan",
    "year": "1946",
    "era": "1940-1969",
@@ -5475,6 +5495,16 @@
    "price": "1.99"
   },
   {
+   "sku": "bag29-59",
+   "title": "Netherlands 1 1/2c Red Brown Stylized Tree Unused Hinged",
+   "country": "Netherlands",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Unused",
+   "conditionGroup": "Mint / Unused",
+   "price": "0.99"
+  },
+  {
    "sku": "WAX12-001",
    "title": "Netherlands 10c Purple Delta Works Deltawerken Definitive Used",
    "country": "Netherlands",
@@ -5859,16 +5889,6 @@
    "title": "New Zealand 1937 1d Red Coronation King George VI Used",
    "country": "New Zealand",
    "year": "1937",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "BIN04-001",
-   "title": "New Zealand 1938 3d Blue King George VI Used",
-   "country": "New Zealand",
-   "year": "1938",
    "era": "1900-1939",
    "condition": "Used",
    "conditionGroup": "Used",
@@ -6685,6 +6705,16 @@
    "price": "5.49"
   },
   {
+   "sku": "WAX08-028",
+   "title": "Saudi Arabia Secours Guerche 1/4g Red Tughra King Abdul Aziz Used",
+   "country": "Saudi Arabia",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "bag19-25",
    "title": "Senegal 1914 Market 4c Gray Brown Scott 81 MH Faults AOF",
    "country": "Senegal",
@@ -7015,6 +7045,16 @@
    "price": "1.79"
   },
   {
+   "sku": "bag29-52",
+   "title": "Switzerland 10c Red Violet Chillon Castle and Dents du Midi Used",
+   "country": "Switzerland",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "MB01-014",
    "title": "Switzerland 10c William Tell Bust Green Used",
    "country": "Switzerland",
@@ -7233,6 +7273,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "WAX08-005",
+   "title": "S&H Green Stamps 10 Points Sperry Hutchinson Vintage Trading Stamp",
+   "country": "United States",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
   },
   {
    "sku": "Wax14-007",
@@ -7553,16 +7603,6 @@
    "condition": "Mint No Gum (MNG)",
    "conditionGroup": "Mint / Unused",
    "price": "2.49"
-  },
-  {
-   "sku": "BIN05-055",
-   "title": "US 1923-1926 2c Washington Carmine Used",
-   "country": "United States",
-   "year": "1923-1926",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
   },
   {
    "sku": "BAG22-1128",
@@ -8795,6 +8835,16 @@
    "price": "2.49"
   },
   {
+   "sku": "bag29-43",
+   "title": "West Germany 1951 30pf Blue Posthorn Deutsche Bundespost Unused",
+   "country": "West Germany",
+   "year": "1951",
+   "era": "1940-1969",
+   "condition": "Unused",
+   "conditionGroup": "Mint / Unused",
+   "price": "0.99"
+  },
+  {
    "sku": "MB04-004",
    "title": "West Germany 1966 20pf Nathan Soderblom Scott 959 Used CV $0.27",
    "country": "West Germany",
@@ -8835,6 +8885,16 @@
    "price": "1.79"
   },
   {
+   "sku": "MB01-BUNDLE-INTL3",
+   "title": "China Sun Yat-sen $1000 Surcharge Sinkiang Switzerland Tell Son Lot 3",
+   "country": "Worldwide",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Mixed (2 unused, 1 used)",
+   "conditionGroup": "Mint / Unused",
+   "price": "9.49"
+  },
+  {
    "sku": "Lot07",
    "title": "Worldwide Stamp Lot 11 Different Mostly Used Canada Fundy Hong Kong",
    "country": "Worldwide",
@@ -8843,6 +8903,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "4.99"
+  },
+  {
+   "sku": "WB23-BUNDLE-2",
+   "title": "Poland 1950 Groszy Handstamp Bierut Mexico 80c Airmail CU Stadium Lot",
+   "country": "Worldwide",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
   },
   {
    "sku": "Lot06",
