@@ -88,6 +88,12 @@
 .cat-table td.cat-sku{white-space:nowrap;font-variant-numeric:tabular-nums}
 .cat-more{margin:18px 0}
 #cat-more[hidden]{display:none}
+.cat-jumps{margin:8px 0 18px}
+.wo-section{margin:42px 0 10px;padding:22px 20px 8px;border:1px solid rgba(0,0,0,.15);border-radius:8px}
+.wo-section h2{margin-top:0}
+.wo-email{margin:0 0 16px}
+.wo-table .btn{white-space:nowrap}
+.wo-price-note{display:block;font-size:.82rem;font-weight:400;color:inherit;opacity:.8}
 </style>
 </head>
 <body>
@@ -99,6 +105,7 @@
       <ul class="nav">
         <li><a href="/#shop">Shop</a></li>
         <li><a href="/#featured">Featured</a></li>
+        <li><a href="/stamps/" class="is-active" aria-current="page">Stamps</a></li>
         <li><a href="/#reels">Reels</a></li>
         <li><a href="/#cookbooks">Cookbooks</a></li>
         <li><a href="/merch/">Heritage goods</a></li>
@@ -116,9 +123,10 @@
 <article class="band article">
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/collect/">Collector guides</a> / <a href="/collect/stamps/">Worldwide and vintage postage stamps</a> / Stamp catalog</p>
-    <h1>Stamp catalog</h1>
-    <p>Browse Iron Roots &amp; Co. stamps by country, era and condition. Each entry shows the stamp, its SKU, condition and price. This is a text-only directory to help you find stamps; availability can change, and stamps are sold through our eBay store.</p>
+    <h1 id="catalog">Stamp catalog</h1>
+    <p>Browse Iron Roots &amp; Co. stamps by country, era and condition. Each entry shows the stamp, its SKU, condition and price. This is a text-only directory to help you find stamps; availability can change. Most stamps are sold through our eBay store. A few stamps are sold only through this website.</p>
     <p>New to stamp condition words? Read <a href="/news/stamp-condition-terms.html">stamp condition terms, explained plainly</a>.</p>
+    <p class="cat-jumps"><a href="#catalog">Browse the catalog</a> &middot; <a href="#website-only">Website-Only Stamps (Direct Order)</a></p>
 
     <form class="cat-filters" id="cat-filters" role="search" aria-label="Filter the stamp catalog">
       <div class="cat-field">
@@ -154,6 +162,39 @@
     </div>
     <div class="btns cat-more"><button type="button" class="btn btn-outline" id="cat-more" hidden>Show more</button></div>
 
+    <section class="wo-section" id="website-only" aria-labelledby="website-only-h">
+      <h2 id="website-only-h">Website-Only Stamps (Direct Order)</h2>
+      <p>These stamps are available exclusively through our website (not listed on eBay). To order, email us with the SKU and your shipping address &mdash; Zelle or direct online payment preferred (no PayPal for website-only stamps), buyer pays shipping. Please include only the SKU in your payment memo.</p>
+      <p class="wo-email">Email: <a href="mailto:antiqueohio003@outlook.com">antiqueohio003@outlook.com</a></p>
+      <div class="cat-table-wrap">
+        <table class="cat-table wo-table">
+          <thead>
+            <tr><th scope="col">Stamp</th><th scope="col">SKU</th><th scope="col" class="cat-price">Price (USD)</th><th scope="col">Order</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Russia 1922 100000r on 250r Violet Imperf Scott 210, Unused</td>
+              <td class="cat-sku">bag21-34</td>
+              <td class="cat-price">$30.00<span class="wo-price-note">+ buyer-paid shipping</span></td>
+              <td><a class="btn btn-red btn-sm" href="mailto:antiqueohio003@outlook.com?subject=bag21-34">Order by email</a></td>
+            </tr>
+            <tr>
+              <td>Worldwide Stamp Lot of 25 (Mostly Unused: Russia Imperf, San Marino Triangle, Europa)</td>
+              <td class="cat-sku">Lot02</td>
+              <td class="cat-price">$9.99<span class="wo-price-note">+ buyer-paid shipping</span></td>
+              <td><a class="btn btn-red btn-sm" href="mailto:antiqueohio003@outlook.com?subject=Lot02">Order by email</a></td>
+            </tr>
+            <tr>
+              <td>Somalia 1958 So 0.02 Runner Sports Issue Star Watermark, Mint</td>
+              <td class="cat-sku">IR-0661<br>Container BAG11</td>
+              <td class="cat-price">Price on request<span class="wo-price-note">+ buyer-paid shipping</span></td>
+              <td><a class="btn btn-red btn-sm" href="mailto:antiqueohio003@outlook.com?subject=IR-0661">Order by email</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <aside class="post-cta">
       <h2>Ready to buy?</h2>
       <p>Find these stamps in the Iron Roots &amp; Co. eBay store. Search the store by the stamp title or SKU. Shipping is calculated by eBay at checkout.</p>
@@ -161,7 +202,6 @@
     </aside>
   </div>
 </article>
-</main>
 </main>
 <footer class="foot">
   <div class="wrap">
