@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-24",
  "source": "Iron Roots master stamp inventory (synced Dec 24, 2026)",
- "count": 904,
+ "count": 874,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -232,7 +232,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "20.49"
+   "price": "3.49"
   },
   {
    "sku": "WB23-005",
@@ -716,7 +716,7 @@
   },
   {
    "sku": "bag21-22",
-   "title": "Bulgaria 10st Skopje Old Bridge Scott 153 Unused",
+   "title": "Bulgaria 10st Skopje Old Bridge Scott 156 Unused",
    "country": "Bulgaria",
    "year": "1921",
    "era": "1900-1939",
@@ -742,17 +742,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "bag18-17",
-   "title": "Bulgaria 1942 1L History School of St Naum Unused Scott 424",
-   "country": "Bulgaria",
-   "year": "1942",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "3.49"
   },
   {
    "sku": "bag18-18",
@@ -762,7 +752,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "3.49"
   },
   {
    "sku": "bag18-19",
@@ -772,17 +762,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "bag18-20",
-   "title": "Bulgaria 1942 4L History Bogomil Trial Unused Scott 427",
-   "country": "Bulgaria",
-   "year": "1942",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "3.49"
   },
   {
    "sku": "bag18-21",
@@ -792,7 +772,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "3.49"
   },
   {
    "sku": "bag18-22",
@@ -802,7 +782,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "3.49"
   },
   {
    "sku": "bag18-23",
@@ -812,7 +792,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "3.49"
   },
   {
    "sku": "WAX12-054",
@@ -1412,7 +1392,7 @@
    "era": "1900-1939",
    "condition": "Used",
    "conditionGroup": "Used",
-   "price": "10.49"
+   "price": "1.79"
   },
   {
    "sku": "yellow04-11",
@@ -1502,7 +1482,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "25.00"
+   "price": "3.49"
   },
   {
    "sku": "WAX12-021",
@@ -2345,76 +2325,6 @@
    "price": "1.79"
   },
   {
-   "sku": "MB01-044",
-   "title": "France 5c Sower Semeuse Orange Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "MB01-045",
-   "title": "France 50c Lined Sower Semeuse Rose Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "MB01-046",
-   "title": "France 2f40 Marianne de Dulac Red Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "MB01-047",
-   "title": "France 50c Mercury Mercure Blue Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "MB01-049",
-   "title": "France 15c Peace and Commerce Sage Blue Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "MB01-050",
-   "title": "France 10c Mouchon Type Red Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "MB01-051",
-   "title": "France 65c Peace Paix Ultramarine Used",
-   "country": "France",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
    "sku": "MB01-BUNDLE-FR5",
    "title": "France Used Classic Stamps Lot of 5 Sower Semeuse Dulac Ceres Mercury",
    "country": "France",
@@ -2423,6 +2333,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "8.49"
+  },
+  {
+   "sku": "PILOT-08-MB01-LOT",
+   "title": "France Used Classic Stamps Lot of 7 Semeuse Sage Mouchon Paix Dulac Mercury",
+   "country": "France",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "11.99"
   },
   {
    "sku": "WAX12-100",
@@ -2446,7 +2366,7 @@
   },
   {
    "sku": "WAX191.5-32",
-   "title": "France 25c Orange Brown Sower Plain Background Pair Used Scott 168",
+   "title": "France 1922 25c Blue Sower Semeuse Scott 169 Used",
    "country": "France",
    "year": "",
    "era": "Year not listed",
@@ -2476,7 +2396,7 @@
   },
   {
    "sku": "WAX191-24",
-   "title": "France 40c Violet Sower Semeuse Plain Background Used Scott 178",
+   "title": "France 40c Sower Semeuse Plain Background Used",
    "country": "France",
    "year": "1926-37",
    "era": "1900-1939",
@@ -2486,7 +2406,7 @@
   },
   {
    "sku": "WAX191-27",
-   "title": "France 40c Blue Sower Semeuse GARE Railway Cancel Used Scott 178",
+   "title": "France 1928 40c Light Ultramarine Sower GARE Cancel Scott 180 Used",
    "country": "France",
    "year": "1926-37",
    "era": "1900-1939",
@@ -3210,7 +3130,7 @@
    "country": "Germany (Deutsches Reich)",
    "year": "1923",
    "era": "1900-1939",
-   "condition": "Mint Hinged",
+   "condition": "Unused, hinged; back right-corner paper remnants & crease",
    "conditionGroup": "Mint / Unused",
    "price": "3.49"
   },
@@ -3556,13 +3476,13 @@
   },
   {
    "sku": "bag21-35",
-   "title": "Grenada KGVI 1/4d Farthing Scott 121 Unused",
+   "title": "Grenada 1937 KGVI 1/4d Farthing Scott 131 Unused",
    "country": "Grenada",
-   "year": "1938",
+   "year": "1937",
    "era": "1900-1939",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "10.49"
+   "price": "3.49"
   },
   {
    "sku": "WB23-039",
@@ -3832,7 +3752,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "15.49"
+   "price": "3.49"
   },
   {
    "sku": "bag21-01",
@@ -4962,7 +4882,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "20.49"
+   "price": "3.49"
   },
   {
    "sku": "bag19-35",
@@ -5125,6 +5045,36 @@
    "price": "3.49"
   },
   {
+   "sku": "bag15-011, bag15-013, bag15-016",
+   "title": "Mexico 1980-1982 Mexican Crafts Artesania Stamps Lot of 3 MNH Glass Mask",
+   "country": "Mexico",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Mint Never Hinged",
+   "conditionGroup": "Mint / Unused",
+   "price": "9.99"
+  },
+  {
+   "sku": "bag15-014, bag15-009, bag15-010, bag15-026",
+   "title": "Mexico 1980-1982 Prehispanic & History Stamps Lot of 4 MNH Mixtec Orozco Art",
+   "country": "Mexico",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Mint Never Hinged",
+   "conditionGroup": "Mint / Unused",
+   "price": "13.99"
+  },
+  {
+   "sku": "bag15-021, bag15-017, bag15-028, bag15-022",
+   "title": "Mexico 1980-1981 Prehispanic Monuments Templo Mayor Stamps Lot of 4 MNH",
+   "country": "Mexico",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Mint Never Hinged",
+   "conditionGroup": "Mint / Unused",
+   "price": "12.99"
+  },
+  {
    "sku": "Hangtime01-058",
    "title": "Mexico Used Stamp",
    "country": "Mexico",
@@ -5185,56 +5135,6 @@
    "price": "3.49"
   },
   {
-   "sku": "bag15-003",
-   "title": "Mexico 1975 Scott C461 Numismatic Convention Coins 1.60p Airmail Stamp MNH",
-   "country": "Mexico",
-   "year": "1975",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-004",
-   "title": "Mexico 1975 Scott C462 Salvador Novo Poet 1.60p Airmail Stamp MNH",
-   "country": "Mexico",
-   "year": "1975",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-005",
-   "title": "Mexico 1975 Scott C463 David Alfaro Siqueiros Self Portrait 1.60p Airmail MNH",
-   "country": "Mexico",
-   "year": "1975",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-020",
-   "title": "Mexico 1975 Tenochtitlan Anniversary Mexico City Coat of Arms 1.60p Airmail MNH",
-   "country": "Mexico",
-   "year": "1975",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-025",
-   "title": "Mexico 1975 Tenochtitlan Anniversary Codex Duran 80c Stamp MNH",
-   "country": "Mexico",
-   "year": "1975",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
    "sku": "bag19-29",
    "title": "Mexico Exporta 1975 $1.60 Bicicletas Airmail Scott C491 Unused",
    "country": "Mexico",
@@ -5255,68 +5155,18 @@
    "price": "4.49"
   },
   {
-   "sku": "bag15-011",
-   "title": "Mexico 1980 Mexican Crafts Tlaquepaque Glass 50c Stamp MNH Artesania",
+   "sku": "PILOT-01-bag15-LOT",
+   "title": "Mexico 1975 Airmail Stamps Lot of 5 MNH Scott C461 C462 C463 Tenochtitlan",
    "country": "Mexico",
-   "year": "1980",
+   "year": "1975",
    "era": "1970-1999",
    "condition": "Mint Never Hinged",
    "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-016",
-   "title": "Mexico 1980 Mexican Crafts Chiapa de Corzo Wood Mask 3p Stamp MNH",
-   "country": "Mexico",
-   "year": "1980",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-021",
-   "title": "Mexico 1980 Prehispanic Monuments Templo Mayor Serpent 80c Stamp MNH",
-   "country": "Mexico",
-   "year": "1980",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-022",
-   "title": "Mexico 1980 Nezahualcoyotl Prehispanic Personalities 1.60p Stamp MNH",
-   "country": "Mexico",
-   "year": "1980",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-026",
-   "title": "Mexico 1980 Ocho Venado Garra de Tigre Prehispanic Personalities 5.50p MNH",
-   "country": "Mexico",
-   "year": "1980",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
+   "price": "17.99"
   },
   {
    "sku": "bag15-002",
    "title": "Mexico 1981 Scott 1254 World Food Day 4p Wheat Sheaf Stamp MNH",
-   "country": "Mexico",
-   "year": "1981",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-017",
-   "title": "Mexico 1981 Prehispanic Monuments Seated Deity Templo Mayor 80c Stamp MNH",
    "country": "Mexico",
    "year": "1981",
    "era": "1970-1999",
@@ -5335,58 +5185,8 @@
    "price": "3.49"
   },
   {
-   "sku": "bag15-028",
-   "title": "Mexico 1981 Prehispanic Monuments Alabaster Deer 1.60p Stamp MNH",
-   "country": "Mexico",
-   "year": "1981",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
    "sku": "bag15-006",
    "title": "Mexico 1982 Scott 1281 Hawksbill Sea Turtle Fauna 1.60p Stamp MNH",
-   "country": "Mexico",
-   "year": "1982",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-009",
-   "title": "Mexico 1982 Acamapichtli First Mexica Ruler Prehispanic 1.60p Stamp MNH",
-   "country": "Mexico",
-   "year": "1982",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-010",
-   "title": "Mexico 1982 10 Venado Mixtec Princess Codex Nuttall 4p Stamp MNH",
-   "country": "Mexico",
-   "year": "1982",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-013",
-   "title": "Mexico 1982 Mexican Crafts Metepec Ceramic Snail 1p Stamp MNH Artesania",
-   "country": "Mexico",
-   "year": "1982",
-   "era": "1970-1999",
-   "condition": "Mint Never Hinged",
-   "conditionGroup": "Mint / Unused",
-   "price": "3.49"
-  },
-  {
-   "sku": "bag15-014",
-   "title": "Mexico 1982 Rio Blanco Martyrs 75th Anniversary Orozco Art 80c Stamp MNH",
    "country": "Mexico",
    "year": "1982",
    "era": "1970-1999",
@@ -5833,16 +5633,6 @@
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
    "price": "1.99"
-  },
-  {
-   "sku": "bag18-02",
-   "title": "Netherlands 1973 Europa 35c Sheet Margin Unused Scott 504",
-   "country": "Netherlands",
-   "year": "1973",
-   "era": "1970-1999",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
   },
   {
    "sku": "WB23-033",
@@ -6495,114 +6285,34 @@
    "price": "3.49"
   },
   {
-   "sku": "wax01-07",
-   "title": "San Marino 1952 Riccione Airmail 3L Roses Scott C84 Unused",
+   "sku": "wax01-08, wax01-09, wax01-07",
+   "title": "San Marino 1952 Riccione Airmail Stamps Scott C82-C84 Unused Lot of 3",
    "country": "San Marino",
    "year": "1952",
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "13.99"
   },
   {
-   "sku": "wax01-08",
-   "title": "San Marino 1952 Riccione Airmail 1L Flower Scott C82 Unused",
-   "country": "San Marino",
-   "year": "1952",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-09",
-   "title": "San Marino 1952 Riccione Airmail 2L Plane Scott C83 Unused",
-   "country": "San Marino",
-   "year": "1952",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-05",
-   "title": "San Marino 1953 Sports 3L Runner Triangle Scott 329 Unused",
+   "sku": "wax01-06, wax01-10, wax01-05",
+   "title": "San Marino 1953 Sports Stamps Scott 327-329 Unused Triangle Lot of 3",
    "country": "San Marino",
    "year": "1953",
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "13.99"
   },
   {
-   "sku": "wax01-06",
-   "title": "San Marino 1953 Sports 1L Discus Triangle Scott 327 Unused",
-   "country": "San Marino",
-   "year": "1953",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-10",
-   "title": "San Marino 1953 Sports 2L Tennis Scott 328 Unused",
-   "country": "San Marino",
-   "year": "1953",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-11",
-   "title": "San Marino 1955 Cortina 5L Ice Hockey Scott 368 Unused",
+   "sku": "wax01-12, wax01-13, wax01-14, wax01-15, wax01-11",
+   "title": "San Marino 1955 Cortina Winter Olympics Stamps Scott 364-368 Unused Lot 5",
    "country": "San Marino",
    "year": "1955",
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-12",
-   "title": "San Marino 1955 Cortina 1L Speed Skater Scott 364 Unused",
-   "country": "San Marino",
-   "year": "1955",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-13",
-   "title": "San Marino 1955 Cortina 2L Cross-Country Scott 365 Unused",
-   "country": "San Marino",
-   "year": "1955",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-14",
-   "title": "San Marino 1955 Cortina 3L Bobsled Scott 366 Unused",
-   "country": "San Marino",
-   "year": "1955",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
-  },
-  {
-   "sku": "wax01-15",
-   "title": "San Marino 1955 Cortina 4L Downhill Scott 367 Unused",
-   "country": "San Marino",
-   "year": "1955",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.49"
+   "price": "22.99"
   },
   {
    "sku": "bag18-11",
@@ -6832,7 +6542,7 @@
    "era": "1970-1999",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "32.84"
+   "price": "3.49"
   },
   {
    "sku": "bag29-48",
@@ -8802,7 +8512,7 @@
    "era": "1940-1969",
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
-   "price": "35.00"
+   "price": "3.49"
   },
   {
    "sku": "bag16-043",
@@ -8923,16 +8633,6 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "4.99"
-  },
-  {
-   "sku": "bag18-24",
-   "title": "Used Lot of 10 US Japan Greece Australia Pakistan Yugoslavia",
-   "country": "Worldwide",
-   "year": "Mixed",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "5.49"
   },
   {
    "sku": "Wax14-046",
