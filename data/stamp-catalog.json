@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-25",
  "source": "Iron Roots master stamp inventory (synced Dec 25, 2026)",
- "count": 869,
+ "count": 889,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -1365,6 +1365,16 @@
    "price": "4.49"
   },
   {
+   "sku": "bag33-024",
+   "title": "Central China 1949 $290 Brown Wuhan Liberation Star Scott 6L59 Unused",
+   "country": "Central China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued; perforated",
+   "conditionGroup": "Mint / Unused",
+   "price": "9.99"
+  },
+  {
    "sku": "bag16-022",
    "title": "Ceylon 35c Star Orchids Stamp Used",
    "country": "Ceylon",
@@ -2053,6 +2063,66 @@
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
    "price": "3.49"
+  },
+  {
+   "sku": "bag33-001",
+   "title": "East China 1949 $15 Vermilion Train & Postal Runner Scott 5L70 Unused",
+   "country": "East China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued; no cancel seen",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-003",
+   "title": "East China 1949 $5 Brown Train & Postal Runner 1949.2.7 Scott 5L24",
+   "country": "East China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued; no cancel seen",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.99"
+  },
+  {
+   "sku": "bag33-005",
+   "title": "East China 1949 $150 Orange Mao Tse-tung Scott 5L86 Unused",
+   "country": "East China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; roulette holes visible in lower margin",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-013",
+   "title": "East China 1949 $10 Deep Blue Train & Postal Runner Scott 5L69 Unused",
+   "country": "East China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued; no cancel seen",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-015+016",
+   "title": "East China 1949 $30 Grey Green & $60 Green Train Runner Pair Unused",
+   "country": "East China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; two separated stamps",
+   "conditionGroup": "Mint / Unused",
+   "price": "6.98"
+  },
+  {
+   "sku": "bag33.2-GROUP",
+   "title": "East China 1949 Shandong, Huaihai & Nanjing Shanghai Liberation Group of 6",
+   "country": "East China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued",
+   "conditionGroup": "Mint / Unused",
+   "price": "21.99"
   },
   {
    "sku": "WaxBlue-022",
@@ -4535,6 +4605,16 @@
    "price": "2.49"
   },
   {
+   "sku": "bag33-012",
+   "title": "Japan 1899 1 1/2 Sen Ultramarine Chrysanthemum Scott 94 Unused",
+   "country": "Japan",
+   "year": "1899-1900",
+   "era": "Before 1900",
+   "condition": "Unused, no gum; back shows scattered fibers",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
    "sku": "Hangtime01-056",
    "title": "Japan 1913 1 1/2s Blue Tazawa Definitive Used",
    "country": "Japan",
@@ -6215,6 +6295,96 @@
    "price": "1.99"
   },
   {
+   "sku": "bag33-007",
+   "title": "PRC 1950 $500 Green Surcharge on Orange Unit Stamp Scott 27 Unused",
+   "country": "PRC",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; perforated",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-017",
+   "title": "PRC 1950 $1000 Black Surcharge on Orange Unit Stamp Scott 29 Unused",
+   "country": "PRC",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; edges rough and fibrous",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-019",
+   "title": "PRC 1950 $100 Blue Surcharge on Green Flying Geese Imperforate Scott 51",
+   "country": "PRC",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; imperforate straight edges",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-023",
+   "title": "PRC 1950 $100 Blue Surcharge on Pink Express Motorcycle Scott 24",
+   "country": "PRC",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; rouletted edges",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-008",
+   "title": "PRC 1950 $50 Red Surcharge on $10 Blue East China Mao Scott 82",
+   "country": "PRC (East China Mao surcharge)",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; roulette holes in lower margin",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-002",
+   "title": "PRC 1950 $400 Purple Brown Surcharge on $1600 Violet Train Scott 80",
+   "country": "PRC (East China train surcharge)",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; faint offset on back",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-011",
+   "title": "PRC 1950 $400 Black Surcharge on $2000 Maroon Train Scott 81 Unused",
+   "country": "PRC (East China train surcharge)",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; faint offset on back",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-021",
+   "title": "PRC 1951 $25 Black Surcharge on Orange Unit Rouletted SG 1506 Unused",
+   "country": "PRC (Northeast low-value unit overprint)",
+   "year": "1951",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; rouletted edges",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag33-025",
+   "title": "PRC 1950 $50 Black Surcharge on Northeast Sun Yat-sen 50c Scott 37",
+   "country": "PRC (Northeast Sun Yat-sen surcharge)",
+   "year": "1950",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
    "sku": "MB01-001",
    "title": "Puerto Rico 1942 60c Rectified Spirits Revenue Stamp Used",
    "country": "Puerto Rico",
@@ -6223,6 +6393,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "bag33-014",
+   "title": "China 1949 $25 Green Surcharge on $20 Revenue Train Ship Scott 921",
+   "country": "Republic of China",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
   },
   {
    "sku": "BAG14-0752",
@@ -6535,6 +6715,16 @@
    "price": "3.49"
   },
   {
+   "sku": "bag33-009+010",
+   "title": "South China 1949 Guangzhou Liberation $30 Violet & $50 Carmine Imperforate Pair",
+   "country": "South China Liberated Area",
+   "year": "1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum; imperforate; two separated stamps",
+   "conditionGroup": "Mint / Unused",
+   "price": "9.99"
+  },
+  {
    "sku": "bag29-48",
    "title": "South Korea 1994 910 Won King Sejong Hunminjeongeum Used",
    "country": "South Korea",
@@ -6543,6 +6733,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "2.49"
+  },
+  {
+   "sku": "bag33.1-GROUP",
+   "title": "China 1949 Liberated Area PLA & 1947 Postal Anniversary Group of 4 Unused",
+   "country": "Southwest, East China, Republic of China",
+   "year": "1947-1949",
+   "era": "1940-1969",
+   "condition": "Unused, no gum as issued",
+   "conditionGroup": "Mint / Unused",
+   "price": "14.99"
   },
   {
    "sku": "WAX08-064",
