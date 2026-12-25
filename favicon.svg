@@ -1,12 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Iron Roots &amp; Co.">
-  <circle cx="32" cy="32" r="30" fill="#2a1a10" stroke="#c8873a" stroke-width="3"/>
-  <circle cx="32" cy="32" r="25" fill="none" stroke="#e9d8b4" stroke-opacity=".35" stroke-width="1"/>
-  <g fill="#e9d8b4">
-    <ellipse cx="32" cy="20" rx="13" ry="9"/>
-    <ellipse cx="23" cy="24" rx="7" ry="5"/>
-    <ellipse cx="41" cy="24" rx="7" ry="5"/>
+  <path d="M 2.50 2.50 L 7.64 2.50 A 2.10 2.10 0 0 0 11.84 2.50 L 15.06 2.50 A 2.10 2.10 0 0 0 19.26 2.50 L 22.48 2.50 A 2.10 2.10 0 0 0 26.68 2.50 L 29.90 2.50 A 2.10 2.10 0 0 0 34.10 2.50 L 37.32 2.50 A 2.10 2.10 0 0 0 41.52 2.50 L 44.74 2.50 A 2.10 2.10 0 0 0 48.94 2.50 L 52.16 2.50 A 2.10 2.10 0 0 0 56.36 2.50 L 61.50 2.50 L 61.50 7.64 A 2.10 2.10 0 0 0 61.50 11.84 L 61.50 15.06 A 2.10 2.10 0 0 0 61.50 19.26 L 61.50 22.48 A 2.10 2.10 0 0 0 61.50 26.68 L 61.50 29.90 A 2.10 2.10 0 0 0 61.50 34.10 L 61.50 37.32 A 2.10 2.10 0 0 0 61.50 41.52 L 61.50 44.74 A 2.10 2.10 0 0 0 61.50 48.94 L 61.50 52.16 A 2.10 2.10 0 0 0 61.50 56.36 L 61.50 61.50 L 56.36 61.50 A 2.10 2.10 0 0 0 52.16 61.50 L 48.94 61.50 A 2.10 2.10 0 0 0 44.74 61.50 L 41.52 61.50 A 2.10 2.10 0 0 0 37.32 61.50 L 34.10 61.50 A 2.10 2.10 0 0 0 29.90 61.50 L 26.68 61.50 A 2.10 2.10 0 0 0 22.48 61.50 L 19.26 61.50 A 2.10 2.10 0 0 0 15.06 61.50 L 11.84 61.50 A 2.10 2.10 0 0 0 7.64 61.50 L 2.50 61.50 L 2.50 56.36 A 2.10 2.10 0 0 0 2.50 52.16 L 2.50 48.94 A 2.10 2.10 0 0 0 2.50 44.74 L 2.50 41.52 A 2.10 2.10 0 0 0 2.50 37.32 L 2.50 34.10 A 2.10 2.10 0 0 0 2.50 29.90 L 2.50 26.68 A 2.10 2.10 0 0 0 2.50 22.48 L 2.50 19.26 A 2.10 2.10 0 0 0 2.50 15.06 L 2.50 11.84 A 2.10 2.10 0 0 0 2.50 7.64 Z" fill="#141311"/>
+  <rect x="8.4" y="8.4" width="47.2" height="47.2" fill="none" stroke="#B08D3E" stroke-width="1.85"/>
+  <!-- Symmetric heraldic roots anchored directly beneath the iron base flange (exact mirror symmetry around x=32) -->
+  <g fill="none" stroke="#B08D3E" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 30.0 38.6 C 27.6 41.6 22.8 42.4 18.2 44.6 C 16.7 45.3 15.8 46.2 15.2 47.4" stroke-width="2.65"/>
+    <path d="M 34.0 38.6 C 36.4 41.6 41.2 42.4 45.8 44.6 C 47.3 45.3 48.2 46.2 48.8 47.4" stroke-width="2.65"/>
+    <path d="M 30.8 38.8 C 29.4 42.8 26.2 45.2 22.2 47.6 C 21.3 48.2 20.8 48.7 20.4 49.4" stroke-width="2.18"/>
+    <path d="M 33.2 38.8 C 34.6 42.8 37.8 45.2 41.8 47.6 C 42.7 48.2 43.2 48.7 43.6 49.4" stroke-width="2.18"/>
+    <path d="M 29.4 43.8 C 28.2 46.0 27.2 47.8 26.4 49.4" stroke-width="1.53"/>
+    <path d="M 34.6 43.8 C 35.8 46.0 36.8 47.8 37.6 49.4" stroke-width="1.53"/>
   </g>
-  <path d="M30 27h4v10h-4z" fill="#c8873a"/>
-  <path d="M32 36c-1 5-6 8-11 9M32 36c1 5 6 8 11 9M32 37v10M30 40c-3 2-5 6-5 8M34 40c3 2 5 6 5 8" stroke="#c8873a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-  <path d="M18 46h28" stroke="#e9d8b4" stroke-opacity=".5" stroke-width="1.5"/>
+  <!-- Central tapered taproot -->
+  <path fill="#B08D3E" d="M 30.6 38.2 L 33.4 38.2 L 32.0 50.0 Z"/>
+  <!-- Brass ground anchor rule flush with base flange bottom -->
+  <rect x="23.5" y="37.4" width="17.0" height="1.4" fill="#B08D3E"/>
+  <!-- Single unified forged I-beam iron bar (balanced top & base flanges, no overlapping rects) -->
+  <path fill="#F4EDE1" d="M 22.0 14.0 L 42.0 14.0 L 42.0 17.5 L 37.4 17.5 Q 35.3 17.5 35.3 19.6 L 35.3 32.1 Q 35.3 34.2 37.4 34.2 L 40.5 34.2 L 40.5 37.4 L 23.5 37.4 L 23.5 34.2 L 26.6 34.2 Q 28.7 34.2 28.7 32.1 L 28.7 19.6 Q 28.7 17.5 26.6 17.5 L 22.0 17.5 Z"/>
+  <!-- Forged antique brass rivet on vertical iron stem -->
+  <circle cx="32" cy="25.2" r="2.75" fill="#141311"/>
+  <circle cx="32" cy="25.2" r="1.65" fill="#B08D3E"/>
 </svg>

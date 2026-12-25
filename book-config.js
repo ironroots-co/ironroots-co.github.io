@@ -16,7 +16,7 @@ window.IR_PAPERBACKS = {
      false = every Buy the Paperback button shows "Paperback ordering opens soon"
              and nothing is sent to PayPal.
      true  = buttons work (only if a real PayPal Merchant ID is set below).
-     Leave this false until Brice says to turn ordering on. */
+     Leave this false until ordering is enabled. */
   CHECKOUT_ENABLED: false,
 
   /* PayPal Merchant ID (the secure account ID) of the PayPal Business

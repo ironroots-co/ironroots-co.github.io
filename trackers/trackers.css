@@ -1,6 +1,6 @@
 /* Iron Roots spreadsheet trackers: hub, product pages and the homepage section.
    Loads after /style.css and /editorial.css and borrows their colours and card treatment. */
-.tk-card,.tk-feature,.tk-step,.tk-home-img{background:var(--g-card)!important;border:1px solid var(--g-edge)!important;outline:1px solid rgba(154,122,73,.26);outline-offset:-6px}
+.tk-card,.tk-feature,.tk-step,.tk-home-img{background:var(--g-card)!important;border:1px solid var(--g-edge)!important;outline:1px solid rgba(176,141,62,.26);outline-offset:-6px}
 .tk-order{margin-top:auto;padding:1rem 1.1rem 1.1rem;background:var(--g-plate)!important;border:1px solid var(--g-edge)!important}
 .tk-order .pb-price{margin-bottom:.35rem}
 .tk-order .pb-note{margin:0 0 .8rem;font-size:.92rem;line-height:1.5;color:var(--umber)}
@@ -26,12 +26,12 @@
 .tk-specs{margin:0 0 1.1rem;padding:.2rem 0;border-top:1px solid var(--g-edge);border-bottom:1px solid var(--g-edge)}
 .tk-specs div{display:grid;grid-template-columns:5.6rem 1fr;gap:.2rem .8rem;padding:.4rem 0}
 .tk-specs div+div{border-top:1px solid var(--g-edge)}
-.tk-specs dt{font-family:var(--body);font-weight:500;font-size:.7rem;text-transform:uppercase;letter-spacing:.16em;color:#664D2C;padding-top:.28rem}
+.tk-specs dt{font-family:var(--body);font-weight:500;font-size:.7rem;text-transform:uppercase;letter-spacing:.16em;color:#70561E;padding-top:.28rem}
 .tk-specs dd{margin:0;font-size:.98rem;line-height:1.45}
 .tk-links{margin:.8rem 0 0;font-size:.95rem}
 .tk-steps{list-style:none;margin:2.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;counter-reset:tk}
 .tk-step{padding:1.5rem 1.5rem 1.6rem;counter-increment:tk}
-.tk-step::before{content:"0" counter(tk);display:block;font-family:var(--display);font-size:2.2rem;line-height:1;color:#9A7B4F;margin-bottom:.7rem}
+.tk-step::before{content:"0" counter(tk);display:block;font-family:var(--display);font-size:2.2rem;line-height:1;color:#B08D3E;margin-bottom:.7rem}
 .tk-step h3{font-size:1.4rem;margin:0 0 .4rem}
 .tk-step p{margin:0;color:var(--umber)}
 .tk-faq{margin:2rem 0 0;max-width:820px}
@@ -41,13 +41,13 @@
 .tk-faq dd{margin:0;color:var(--umber);max-width:66ch}
 
 /* product page */
-.tk-stage{margin:0;border:1px solid var(--g-edge);outline:1px solid rgba(154,122,73,.26);outline-offset:-6px;background:var(--g-plate);overflow:hidden}
+.tk-stage{margin:0;border:1px solid var(--g-edge);outline:1px solid rgba(176,141,62,.26);outline-offset:-6px;background:var(--g-plate);overflow:hidden}
 .tk-stage img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:contain;background:var(--g-plate)}
 .tk-stage figcaption{border-top:1px solid var(--g-edge);background:var(--g-card);padding:.6rem 1rem;font-size:.9rem;color:var(--espresso)}
 .tk-thumbs{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .tk-thumbs a{display:block;border:1px solid var(--g-edge);overflow:hidden;background:var(--g-plate);line-height:0}
-.tk-thumbs a:hover{border-color:#9A7B4F}
-.tk-thumbs a[aria-current="true"]{outline:2px solid #9A7B4F;outline-offset:2px}
+.tk-thumbs a:hover{border-color:#B08D3E}
+.tk-thumbs a[aria-current="true"]{outline:2px solid #B08D3E;outline-offset:2px}
 .tk-thumbs img{width:100%;aspect-ratio:5/4;object-fit:cover}
 .tk-buy{margin-top:1.4rem}
 .tk-buy .tk-order{margin-top:0}
@@ -65,7 +65,7 @@
 .tk-more-grid .dig-body h3{font-size:1.35rem}
 .tk-list-plain+p{margin-top:1.1rem}
 
-.tk-auto{margin:1rem 0 0;padding:.7rem 1rem;border-left:2px solid #9A7B4F;background:rgba(243,236,224,.6);font-size:.98rem;line-height:1.55;color:var(--espresso);max-width:62ch}
+.tk-auto{margin:1rem 0 0;padding:.7rem 1rem;border-left:2px solid #B08D3E;background:rgba(244,237,225,.6);font-size:.98rem;line-height:1.55;color:var(--espresso);max-width:62ch}
 .tk-auto strong{font-weight:600}
 .tk-body .tk-auto{margin:0 0 .9rem}
 .tk-feature-body .tk-auto{margin:.2rem 0 1rem}
