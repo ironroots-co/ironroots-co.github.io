@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24",
- "source": "Iron Roots master stamp inventory (synced Dec 24, 2026)",
- "count": 874,
+ "generated": "2026-12-25",
+ "source": "Iron Roots master stamp inventory (synced Dec 25, 2026)",
+ "count": 881,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -6025,6 +6025,16 @@
    "price": "1.79"
   },
   {
+   "sku": "ffirstday01-05",
+   "title": "1951 Philippines Manila City Hall FDC Scott 557 558 559 Coat of Arms Cachet",
+   "country": "Philippines",
+   "year": "1951",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "8.53"
+  },
+  {
    "sku": "BAG11-0698",
    "title": "Philippines 1952 5c Red Marcelo H del Pilar Scott 592 Used",
    "country": "Philippines",
@@ -6785,6 +6795,16 @@
    "price": "0.99"
   },
   {
+   "sku": "ffirstday01-02, ffirstday01-04",
+   "title": "1986 Geneva Airmail Cover Scott 719A & 1948 Manila Aviation Week Lot",
+   "country": "Switzerland, Philippines",
+   "year": "1948, 1986",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "10.99"
+  },
+  {
    "sku": "bag18-03",
    "title": "Tanzania 1984 ICAO 1/50 Air Traffic Unused Scott 247",
    "country": "Tanzania",
@@ -6853,6 +6873,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "ffirstday01-10",
+   "title": "Trinidad & Tobago Airmail Cover 35c Carnival 78 Zodiac Scott 298 to USA",
+   "country": "Trinidad and Tobago",
+   "year": "1979",
+   "era": "1970-1999",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "3.65"
   },
   {
    "sku": "bag21-10",
@@ -6973,6 +7003,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.99"
+  },
+  {
+   "sku": "ffirstday01-06",
+   "title": "Hotel Edison New York City Unused Air Mail Envelope Hotel Stationery",
+   "country": "United States",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Unused",
+   "conditionGroup": "Mint / Unused",
+   "price": "6.09"
   },
   {
    "sku": "MB03-023",
@@ -7565,6 +7605,16 @@
    "price": "1.99"
   },
   {
+   "sku": "ffirstday01-01",
+   "title": "1945 Chicago Cover Scott 804 806 Prexies w/ 1945 Christmas Seal Pair",
+   "country": "United States",
+   "year": "1945",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "10.99"
+  },
+  {
    "sku": "HANGMAN70-0001",
    "title": "US Scott 933 1945 5c FDR Four Freedoms Block of 4 MNH Mint OG",
    "country": "United States",
@@ -7595,6 +7645,16 @@
    "price": "1.99"
   },
   {
+   "sku": "ffirstday01-07/08/09/11",
+   "title": "1945-1948 US First Day Covers Lot of 4 Artmaster FDC Scott 927 955 956 972",
+   "country": "United States",
+   "year": "1945-1948",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "11.49"
+  },
+  {
    "sku": "BAG22-1096",
    "title": "US 1946 3c Kearny Expedition Santa Fe Scott 944 Used",
    "country": "United States",
@@ -7623,6 +7683,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "ffirstday01-03",
+   "title": "1946 Washington DC Cover USA Protests to Russia Cachet Scott 807",
+   "country": "United States",
+   "year": "1946",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "12.19"
   },
   {
    "sku": "BAG22-1110",
