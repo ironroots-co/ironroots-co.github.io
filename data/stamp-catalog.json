@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-25",
  "source": "Iron Roots master stamp inventory (synced Dec 25, 2026)",
- "count": 881,
+ "count": 869,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -183,16 +183,6 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.99"
-  },
-  {
-   "sku": "WAX10-007",
-   "title": "Australia 1951 3d Red Sir Henry Parkes Scott 241 Used Torn Edge",
-   "country": "Australia",
-   "year": "1951",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
   },
   {
    "sku": "BAG11-0628",
@@ -745,6 +735,16 @@
    "price": "3.49"
   },
   {
+   "sku": "bag18-17",
+   "title": "Bulgaria 1942 1L History School of St Naum Unused Scott 424",
+   "country": "Bulgaria",
+   "year": "1942",
+   "era": "1940-1969",
+   "condition": "Unused",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
    "sku": "bag18-18",
    "title": "Bulgaria 1942 2L History Crowning of Simeon Unused Scott 425",
    "country": "Bulgaria",
@@ -757,6 +757,16 @@
   {
    "sku": "bag18-19",
    "title": "Bulgaria 1942 3L History Golden Age Unused Scott 426",
+   "country": "Bulgaria",
+   "year": "1942",
+   "era": "1940-1969",
+   "condition": "Unused",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "bag18-20",
+   "title": "Bulgaria 1942 4L History Bogomil Trial Unused Scott 427",
    "country": "Bulgaria",
    "year": "1942",
    "era": "1940-1969",
@@ -1023,16 +1033,6 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
-  },
-  {
-   "sku": "WAX12-005",
-   "title": "Canada 1922 Scott 128 2c Green KGV Admiral Coil Perf 8 Vert Used Thin",
-   "country": "Canada",
-   "year": "1922",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
   },
   {
    "sku": "bag19-41",
@@ -3105,16 +3105,6 @@
    "price": "3.49"
   },
   {
-   "sku": "WAX12-011",
-   "title": "Germany 1921-22 2 Mark Violet Posthorn Scott 150/177 Mi 171/191 Used",
-   "country": "Germany (Deutsches Reich)",
-   "year": "1921-1922",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
-  },
-  {
    "sku": "WAX12-003",
    "title": "Germany 1923 2000 Mark Blue Inflation Numeral Unused Hinged Toned",
    "country": "Germany (Deutsches Reich)",
@@ -4635,16 +4625,6 @@
    "price": "1.99"
   },
   {
-   "sku": "WAX12-038",
-   "title": "Japan 1953 Scott 584 100y Brown Red Cormorant Fishing Unused Hinged",
-   "country": "Japan",
-   "year": "1953",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
-  },
-  {
    "sku": "WAX08-044",
    "title": "Japan 1964 10y IMF World Bank Annual Meeting Tokyo Coins Used",
    "country": "Japan",
@@ -5635,6 +5615,16 @@
    "price": "1.99"
   },
   {
+   "sku": "bag18-02",
+   "title": "Netherlands 1973 Europa 35c Sheet Margin Unused Scott 504",
+   "country": "Netherlands",
+   "year": "1973",
+   "era": "1970-1999",
+   "condition": "Unused",
+   "conditionGroup": "Mint / Unused",
+   "price": "4.49"
+  },
+  {
    "sku": "WB23-033",
    "title": "Netherlands 1984 Europa CEPT 70c Bridge Unused",
    "country": "Netherlands",
@@ -5713,16 +5703,6 @@
    "condition": "Unused",
    "conditionGroup": "Mint / Unused",
    "price": "5.49"
-  },
-  {
-   "sku": "WAX12-106",
-   "title": "New Zealand 1946 2d Purple Peace Issue Used Crease Corner Fault",
-   "country": "New Zealand",
-   "year": "1946",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
   },
   {
    "sku": "Hangtime01-021",
@@ -6575,16 +6555,6 @@
    "price": "1.79"
   },
   {
-   "sku": "WAX10-010",
-   "title": "Spain 1922-30 25c Red King Alfonso XIII Vaquer Used Taped Toned",
-   "country": "Spain",
-   "year": "1922-1930",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
-  },
-  {
    "sku": "bag19-28",
    "title": "Spain 1930 Iberoamericana 1c Green Right Margin Scott 433",
    "country": "Spain",
@@ -6785,16 +6755,6 @@
    "price": "1.79"
   },
   {
-   "sku": "WAX12-014",
-   "title": "Switzerland 1930 Scott 169 10c Violet William Tell Used Straight Edge",
-   "country": "Switzerland",
-   "year": "1930",
-   "era": "1900-1939",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
-  },
-  {
    "sku": "ffirstday01-02, ffirstday01-04",
    "title": "1986 Geneva Airmail Cover Scott 719A & 1948 Manila Aviation Week Lot",
    "country": "Switzerland, Philippines",
@@ -6973,16 +6933,6 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
-  },
-  {
-   "sku": "WB23-052",
-   "title": "Great Britain 1965 3d Post Office Tower Opening Unused",
-   "country": "United Kingdom",
-   "year": "1965",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
   },
   {
    "sku": "WB23-053",
@@ -7625,16 +7575,6 @@
    "price": "4.99"
   },
   {
-   "sku": "HANGMAN70-0003",
-   "title": "US Scott 931 1945 2c FDR Warm Springs Plate Block #23313 Faults",
-   "country": "United States",
-   "year": "1945",
-   "era": "1940-1969",
-   "condition": "Mint",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
-  },
-  {
    "sku": "yellow04-04",
    "title": "US 1945 1c Roosevelt Hyde Park Scott 930 Used",
    "country": "United States",
@@ -8155,16 +8095,6 @@
    "price": "2.49"
   },
   {
-   "sku": "HANGMAN70-0006",
-   "title": "US Scott C54 1959 7c Jupiter Balloon Airmail Block of 4 Selvage MNH",
-   "country": "United States",
-   "year": "1959",
-   "era": "1940-1969",
-   "condition": "Mint",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
-  },
-  {
    "sku": "wax303-15",
    "title": "US 1959 7c Blue Alaska Statehood Air Mail Scott #C53 Unused Single",
    "country": "United States",
@@ -8183,16 +8113,6 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
-  },
-  {
-   "sku": "HANGMAN70-0007",
-   "title": "US Scott 1145 1960 4c Boy Scouts Block of 4 Selvage MNH Creased",
-   "country": "United States",
-   "year": "1960",
-   "era": "1940-1969",
-   "condition": "Mint",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
   },
   {
    "sku": "MB03-030",
@@ -8385,16 +8305,6 @@
    "price": "1.79"
   },
   {
-   "sku": "MB01-009",
-   "title": "US 1968 10c Air Mail Service 50th Anniversary Jenny Scott C74 Used",
-   "country": "United States",
-   "year": "1968",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
    "sku": "BAG22-1104",
    "title": "US 1969 6c Plant for More Beautiful Streets Scott 1368 Used",
    "country": "United States",
@@ -8535,26 +8445,6 @@
    "price": "1.99"
   },
   {
-   "sku": "WAX10-015",
-   "title": "US 1979 15c Special Olympics Scott 1788 Uncancelled No Gum",
-   "country": "United States",
-   "year": "1979",
-   "era": "1970-1999",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "0.99"
-  },
-  {
-   "sku": "WAX10-018",
-   "title": "US 1981 20c Desert Plants Agave Scott 1943 Used Torn Top Edge",
-   "country": "United States",
-   "year": "1981",
-   "era": "1970-1999",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "0.99"
-  },
-  {
    "sku": "WaxBlue-015",
    "title": "US 1981 18c Alcoholism You Can Beat It Scott 1927 Used",
    "country": "United States",
@@ -8675,16 +8565,6 @@
    "price": "9.49"
   },
   {
-   "sku": "Lot07",
-   "title": "Worldwide Stamp Lot 11 Different Mostly Used Canada Fundy Hong Kong",
-   "country": "Worldwide",
-   "year": "1947-2000s",
-   "era": "1940-1969",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "4.99"
-  },
-  {
    "sku": "WB23-BUNDLE-2",
    "title": "Poland 1950 Groszy Handstamp Bierut Mexico 80c Airmail CU Stadium Lot",
    "country": "Worldwide",
@@ -8695,14 +8575,14 @@
    "price": "0.99"
   },
   {
-   "sku": "Lot06",
-   "title": "Worldwide Stamp Lot 11 Different Used US Cut Square Japan Olympics",
+   "sku": "bag18-24",
+   "title": "Used Lot of 10 US Japan Greece Australia Pakistan Yugoslavia",
    "country": "Worldwide",
-   "year": "1953-1986",
-   "era": "1940-1969",
+   "year": "Mixed",
+   "era": "Year not listed",
    "condition": "Used",
    "conditionGroup": "Used",
-   "price": "4.99"
+   "price": "5.49"
   },
   {
    "sku": "Wax14-046",
