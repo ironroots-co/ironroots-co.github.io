@@ -390,23 +390,31 @@ h1,h2,h3{text-wrap:balance}
 @media (max-width:520px){.nav li.nav-keep:not(:last-child){display:none}}
 
 /* Patreon clubs */
-.clubs{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+.clubs{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:stretch}
 .club{background:var(--cream);border:3px solid var(--ink);border-radius:var(--radius);box-shadow:6px 6px 0 var(--ink);padding:0 24px 24px;display:flex;flex-direction:column;overflow:hidden}
 .club::before{content:"";display:block;height:14px;margin:0 -24px 18px;border-bottom:3px solid var(--ink);background:var(--tomato)}
-.club-stamp::before{background:var(--turq)}
-.club-comics::before{background:var(--mustard)}
+.club-stamp::before,.club-postcard::before{background:var(--turq)}
+.club-comics::before,.club-print::before{background:var(--mustard)}
+.club-card::before{background:var(--ink)}
 .club-from{display:inline-block;align-self:flex-start;background:var(--ink);color:var(--mustard);font-weight:700;font-size:.9rem;padding:5px 14px;border-radius:999px;margin-bottom:12px}
-.club h3{font-size:2rem;margin-bottom:.25em}
+.club h3{font-size:1.7rem;margin-bottom:.25em}
+.club-highlight{background:var(--butter);outline:2px solid var(--mustard);outline-offset:3px}
 .tiers{list-style:none;margin:6px 0 14px;padding:0;border-top:2px dashed var(--ink)}
-.tiers li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:2px dashed var(--ink);line-height:1.35}
+.tiers li{display:block;padding:9px 0;border-bottom:2px dashed var(--ink);line-height:1.35}
 .tiers strong{font-family:var(--display);font-weight:400;font-size:1.2rem;white-space:nowrap;color:var(--tomato-deep)}
-.club-fine{font-size:.92rem;color:var(--muted);margin-top:auto;margin-bottom:0}
+.club .btns{margin:auto 0 14px}
+.club .btn{width:100%}
+.club-fine{font-size:.92rem;color:var(--muted);margin-top:0;margin-bottom:0}
+.clubs .club:last-child{grid-column:1 / -1}
+.clubs .club:last-child .btns{max-width:320px}
+@media (max-width:700px){.clubs .club:last-child .btns{max-width:none}}
 .band>.wrap>.club-fine{margin-top:6px}
 .also{margin-top:36px;background:var(--cream);border:3px solid var(--ink);border-radius:var(--radius);padding:22px 26px;box-shadow:5px 5px 0 var(--ink)}
 .also h3{margin-bottom:.4em}
 .also ul{margin:0;padding-left:1.2em;display:grid;grid-template-columns:1fr 1fr;gap:6px 36px}
 .also li::marker{color:var(--tomato-deep)}
-@media (max-width:1000px){.clubs{grid-template-columns:1fr}.also ul{grid-template-columns:1fr}}
+@media (max-width:1100px){.clubs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.clubs{grid-template-columns:1fr}.also ul{grid-template-columns:1fr}}
 
 /* Learn teaser on home */
 .learn-cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
@@ -526,7 +534,7 @@ h1,h2,h3{text-wrap:balance}
 
 @media (max-width:1000px){.howtos{grid-template-columns:1fr}.learn-hero-grid,.tool-grid,.tool-grid-even,.learn-cta{grid-template-columns:1fr}.tipcard{rotate:0deg}}
 @media (max-width:720px){.quiz-stage{grid-template-columns:1fr}.quiz-opts{grid-template-columns:1fr}.quiz-stamp-wrap{width:min(200px,70%)}}
-@media (max-width:600px){.chips{gap:8px;margin-top:20px}.chip{min-height:42px;padding:6px 14px;font-size:.95rem}.tool-num{width:46px;height:46px;font-size:1.4rem}.tool{padding:18px 16px 20px}.club{padding:0 18px 20px}.club::before{margin:0 -18px 16px}.also{padding:18px}.range-ends{font-size:.78rem}}
+@media (max-width:600px){.chips{gap:8px;margin-top:20px}.chip{min-height:42px;padding:6px 14px;font-size:.95rem}.tool-num{width:46px;height:46px;font-size:1.4rem}.tool{padding:18px 16px 20px}.club{padding:0 18px 20px}.club::before{margin:0 -18px 16px}.also{padding:18px}.range-ends{font-size:.78rem}.club h3{font-size:1.45rem}}
 @media (prefers-reduced-motion:reduce){.chip,.quiz-opt{transition:none!important}.tipcard{rotate:0deg}}
 
 
