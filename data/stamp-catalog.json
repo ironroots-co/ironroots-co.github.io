@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
  "source": "Iron Roots master stamp inventory (synced Dec 26, 2026)",
- "count": 888,
+ "count": 892,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -113,6 +113,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.99"
+  },
+  {
+   "sku": "BAG11-0626",
+   "title": "Australia 4d Claret Queen Elizabeth II Used Perfin Stamp",
+   "country": "Australia",
+   "year": "",
+   "era": "Year not listed",
+   "condition": "Used, perfinned",
+   "conditionGroup": "Used",
+   "price": "0.99"
   },
   {
    "sku": "WAX12-025",
@@ -856,7 +866,7 @@
   },
   {
    "sku": "binder01-013",
-   "title": "Cambodia 1996 Chess Champions Bobby Fischer Tal Smyslov Stamp Lot of 4 Used",
+   "title": "Cambodia 1996 Chess Scott 1553-1555 Fischer Tal Smyslov + 1987 Portrait 4 Used",
    "country": "Cambodia",
    "year": "1987-1996",
    "era": "1970-1999",
@@ -1135,6 +1145,16 @@
    "price": "1.79"
   },
   {
+   "sku": "BAG11-0624",
+   "title": "Canada 1939 3c Royal Visit Scott 248 on Piece Toronto Cancel Used",
+   "country": "Canada",
+   "year": "1939",
+   "era": "1900-1939",
+   "condition": "Used, on piece",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "BAG11-0655",
    "title": "Canada 1942 3c Carmine George VI War Issue Scott 251 Used",
    "country": "Canada",
@@ -1233,6 +1253,16 @@
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
+  },
+  {
+   "sku": "BAG11-0625",
+   "title": "Canada 1958 Christmas Seal Pair Snowman and Boy TB Charity Cinderella",
+   "country": "Canada",
+   "year": "1958",
+   "era": "1940-1969",
+   "condition": "Unused pair, no cancel seen",
+   "conditionGroup": "Mint / Unused",
+   "price": "0.99"
   },
   {
    "sku": "MB01-011",
@@ -2436,7 +2466,7 @@
   },
   {
    "sku": "WAX191.5-32",
-   "title": "France 1922 25c Blue Sower Semeuse Scott 169 Used",
+   "title": "France 25c Orange Brown Sower Plain Background Pair Used Scott 169",
    "country": "France",
    "year": "",
    "era": "Year not listed",
@@ -6346,7 +6376,7 @@
   },
   {
    "sku": "bag33-011",
-   "title": "PRC 1950 $400 Black Surcharge on $2000 Maroon Train Scott 81 Unused",
+   "title": "PRC 1950 $400 Blue Surcharge on $2000 Maroon Train Scott 81 Unused",
    "country": "PRC (East China train surcharge)",
    "year": "1950",
    "era": "1940-1969",
@@ -7185,26 +7215,6 @@
    "price": "1.79"
   },
   {
-   "sku": "Wax14-008",
-   "title": "US 1954 1c Green Thomas Jefferson Liberty Series Scott 1031 Used",
-   "country": "United States",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "Wax14-009",
-   "title": "US 1954 1c Green Thomas Jefferson Coil Scott 1054 Used",
-   "country": "United States",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
    "sku": "Wax14-010",
    "title": "US 1932 3c Violet Washington Coil Scott 721 Used",
    "country": "United States",
@@ -7776,7 +7786,7 @@
   },
   {
    "sku": "ffirstday01-07/08/09/11",
-   "title": "1945-1948 US First Day Covers Lot of 4 Artmaster FDC Scott 927 955 956 972",
+   "title": "4 US First Day Covers 1945-48 Four Chaplains Indian Florida 927 955 956 972",
    "country": "United States",
    "year": "1945-1948",
    "era": "1940-1969",
@@ -8385,6 +8395,16 @@
    "price": "1.99"
   },
   {
+   "sku": "BAG11-0669",
+   "title": "US 1964 5c William Shakespeare 400th Birth Scott 1250 Used",
+   "country": "United States",
+   "year": "1964",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "0.99"
+  },
+  {
    "sku": "Hangtime01-039",
    "title": "US 1965 4c Abraham Lincoln Prominent Americans Scott 1282 Used",
    "country": "United States",
@@ -8487,6 +8507,26 @@
   {
    "sku": "Hangtime01-048",
    "title": "US 1968 1c Thomas Jefferson Coil Joined Pair Scott 1299 Used",
+   "country": "United States",
+   "year": "1968",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "1.79"
+  },
+  {
+   "sku": "Wax14-008",
+   "title": "US 1968 1c Green Thomas Jefferson Booklet Single Scott 1278 Used",
+   "country": "United States",
+   "year": "1968",
+   "era": "1940-1969",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "1.79"
+  },
+  {
+   "sku": "Wax14-009",
+   "title": "US 1968 1c Green Thomas Jefferson Coil Scott 1299 Used",
    "country": "United States",
    "year": "1968",
    "era": "1940-1969",
