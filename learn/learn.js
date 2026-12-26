@@ -25,7 +25,9 @@
     'Flip antiques over. The bottom or back often carries a maker\u2019s mark, a number or a date that points to who made it.',
     'The British Guiana 1-cent magenta of 1856 was an emergency issue, printed locally in Georgetown when an expected shipment of stamps failed to arrive. Only one copy is known today, and it is a used stamp with a heavy postmark.',
     'Before perforations, stamps were cut from the sheet with scissors or a knife. In 1848, Henry Archer of Britain patented a machine that punched rows of round holes between stamps so they could be torn apart. Stamps from the British perforation trials were first issued toward the end of 1850.',
-    'Sweden issued its first postage stamps in 1855, and the 3-skilling stamp was normally printed in blue-green. One stamp came out yellow instead, a color error known as the Treskilling Yellow. Only one example is known to exist.'
+    'Sweden issued its first postage stamps in 1855, and the 3-skilling stamp was normally printed in blue-green. One stamp came out yellow instead, a color error known as the Treskilling Yellow. Only one example is known to exist.',
+    'The Cape of Good Hope issued its first stamps on September 1, 1853, and they were triangles: a one penny in brick-red and a four pence in blue.',
+    'Stamp tongs are tweezers with smooth jaws. Collectors use them to pick up stamps without damaging them or leaving skin oils on the paper.'
   ];
   var tipText=$('tip-text'),tipBtn=$('tip-next'),tipCount=$('tip-count');
   if(tipText&&tipBtn){
@@ -151,9 +153,13 @@
     {n:'\u0395\u039B\u039B\u0391\u03A3',a:'Greece',t:'Until 1966, apart from one set issued in 1927, Greek stamps were inscribed \u0395\u039B\u039B\u0391\u03A3 (Hellas), the Greek name for Greece. Since 1982 they have been inscribed \u0395\u039B\u039B\u0397\u039D\u0399\u039A\u0397 \u0394\u0397\u039C\u039F\u039A\u03A1\u0391\u03A4\u0399\u0391, meaning \u201cHellenic Republic.\u201d'},
     {n:'\u00CDSLAND',a:'Iceland',t:'Iceland issued its first postage stamps on January 1, 1873, and they were inscribed \u00CDSLAND.'},
     {n:'\u092D\u093E\u0930\u0924',a:'India',t:'\u092D\u093E\u0930\u0924 is Bharat, the Hindi name for India. From November 1962, Indian stamps were inscribed \u201c\u092D\u093E\u0930\u0924 INDIA\u201d in place of \u201cINDIA POSTAGE.\u201d'},
-    {n:'Suid-Afrika',a:'South Africa',t:'Suid-Afrika is Afrikaans for South Africa. From 1926 to 1951, most South African stamps alternated English and Afrikaans inscriptions across the sheet, so neighboring stamps formed pairs reading SOUTH AFRICA and SUIDAFRIKA or SUID-AFRIKA.'}
+    {n:'Suid-Afrika',a:'South Africa',t:'Suid-Afrika is Afrikaans for South Africa. From 1926 to 1951, most South African stamps alternated English and Afrikaans inscriptions across the sheet, so neighboring stamps formed pairs reading SOUTH AFRICA and SUIDAFRIKA or SUID-AFRIKA.'},
+    {n:'BELGIQUE',a:'Belgium',t:'Belgique is the French name for Belgium. Many Belgian stamps also carry the Dutch name, België.'},
+    {n:'LATVIJA',a:'Latvia',t:'Latvija is the Latvian name for Latvia. You may also see it as LATVIJAS.'},
+    {n:'SHQIPERIA',a:'Albania',t:'Albanian stamps are marked Shqiperia, Shqiperise or Shqiptare, from the Albanian name for the country.'},
+    {n:'SLOVENSKO',a:'Slovakia',t:'Slovensko is the Slovak name for Slovakia. Slovakia became independent on January 1, 1993, and its stamps have been inscribed Slovensko since then.'}
   ];
-  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','India','South Africa','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico'];
+  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','India','South Africa','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico','Latvia','Albania','Slovakia'];
   var qBox=$('quiz-box');
   if(qBox){
     var ROUND=8,order=[],pos=0,score=0,locked=false;
