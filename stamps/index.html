@@ -12,7 +12,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stamp Catalog: Browse by Country, Era and Condition | Iron Roots &amp; Co.</title>
-<meta name="description" content="Browse the Iron Roots &amp; Co. stamp catalog by country, era and condition (used or mint/unused), with SKU and price for each stamp. Text-only directory; stamps are sold through our eBay store.">
+<meta name="description" content="Browse Iron Roots &amp; Co. stamps by country, era, condition and price. Build a list as you go and email it to us, or shop our eBay store.">
 <link rel="canonical" href="https://ironroots-co.github.io/stamps/">
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -21,8 +21,8 @@
 <link rel="alternate" type="application/rss+xml" title="Iron Roots &amp; Co. News &amp; Finds" href="/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Iron Roots &amp; Co.">
-<meta property="og:title" content="Worldwide and Vintage Postage Stamps: A Plain Guide | Iron Roots &amp; Co.">
-<meta property="og:description" content="Browse the Iron Roots &amp; Co. stamp catalog by country, era and condition (used or mint/unused), with SKU and price for each stamp. Text-only directory; stamps are sold through our eBay store.">
+<meta property="og:title" content="Stamp Catalog: Browse by Country, Era and Condition | Iron Roots &amp; Co.">
+<meta property="og:description" content="Browse Iron Roots &amp; Co. stamps by country, era, condition and price. Build a list as you go and email it to us, or shop our eBay store.">
 <meta property="og:url" content="https://ironroots-co.github.io/stamps/">
 <meta property="og:image" content="https://ironroots-co.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -67,7 +67,7 @@
  "@type": "WebPage",
  "name": "Stamp Catalog",
  "url": "https://ironroots-co.github.io/stamps/",
- "description": "Browse the Iron Roots & Co. stamp catalog by country, era and condition (used or mint/unused), with SKU and price for each stamp. Text-only directory; stamps are sold through our eBay store.",
+ "description": "Browse Iron Roots & Co. stamps by country, era, condition and price. Build a list as you go and email it to us, or shop our eBay store.",
  "isPartOf": {
   "@type": "WebSite",
   "name": "Iron Roots & Co.",
@@ -95,6 +95,61 @@
 .wo-email{margin:0 0 16px}
 .wo-table .btn{white-space:nowrap}
 .wo-price-note{display:block;font-size:.82rem;font-weight:400;color:inherit;opacity:.8}
+.cat-filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cat-filters .cat-search{grid-column:span 2}
+.cat-table td.cat-meta:empty::after{content:"\2014";color:#4A453D}
+.cat-filters .cat-actions .btn{width:100%;min-height:46px;padding:0 12px}
+.cat-filters .cat-field input,.cat-filters .cat-field select{height:46px;width:100%;min-width:0;margin:0}
+.cat-filters .cat-field label{margin:0}
+.cat-table .cat-title{font-weight:500}
+.cat-table td.cat-act,.cat-table th.cat-act{text-align:right;white-space:nowrap}
+.cat-add{font:500 .8rem/1.2 var(--body);min-height:40px;min-width:112px;padding:9px 12px;border:1px solid #141311;background:transparent;color:#141311;cursor:pointer;--hair:#141311}
+.cat-add:hover{background:#141311;color:#F4EDE1}
+.cat-add.is-on{background:#70561E;color:#FAF6EE;--hair:#70561E}
+.cat-add:focus-visible,.sl-bar a:focus-visible,.sl-rm:focus-visible{outline:3px solid #B08D3E;outline-offset:2px}
+.cat-empty{padding:26px 10px}
+.sl{margin:42px 0 10px;padding:24px 22px;background:#FAF6EE;border:1px solid #D7CEBC;border-top:2px solid #B08D3E;scroll-margin-top:90px}
+.sl h2{margin-top:0}
+.sl h2:focus{outline:none}
+.sl-items{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid #D7CEBC}
+.sl-items li{display:grid;grid-template-columns:1fr auto auto;gap:4px 18px;align-items:center;padding:10px 0;margin:0;border-bottom:1px solid #D7CEBC}
+.sl-items .sl-meta{display:block;font-size:.85rem;color:#4A453D}
+.sl-price{font-variant-numeric:tabular-nums;font-weight:500}
+.sl-rm{font:500 .9rem/1 var(--body);min-height:44px;padding:8px 4px;background:none;border:0;color:#70561E;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.sl-total{display:flex;justify-content:space-between;gap:16px;margin:14px 0 4px;font-size:1.1rem;font-weight:500}
+.sl-note{font-size:.9rem;color:#4A453D}
+.sl-status{min-height:1.5em;margin:10px 0 0;font-size:.92rem;font-weight:500;color:#70561E}
+.sl-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#141311;color:#F4EDE1;border-top:1px solid #B08D3E;--hair:#B08D3E;padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.sl-bar[hidden],.sl [hidden]{display:none!important}
+.sl-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.sl-bar p{margin:0;font-size:.95rem;font-variant-numeric:tabular-nums;color:#F4EDE1}
+.sl-bar a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:#B08D3E;color:#141311;font-weight:500;font-size:.9rem;text-decoration:none;white-space:nowrap}
+body.has-list{padding-bottom:70px;background-color:#141311}
+@media (max-width:720px){
+  .cat-filters{grid-template-columns:1fr 1fr;gap:12px;padding:16px}
+  .cat-filters .cat-wide,.cat-filters .cat-wide-m{grid-column:1/-1}
+  .cat-filters .cat-field{min-width:0}
+  .cat-filters input,.cat-filters select{width:100%;font-size:16px}
+  .cat-table-wrap{overflow:visible;border-right:0;background-image:none}
+  .cat-table,.cat-table tbody{display:block}
+  .cat-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .cat-table tr{display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;padding:14px 0;border-bottom:1px solid #D7CEBC}
+  .cat-table td{display:block;padding:0;border:0}
+  .cat-table td.cat-title,.cat-table td.wo-title{flex:0 0 100%;line-height:1.4}
+  .cat-table td.cat-meta{font-size:.88rem;color:#4A453D}
+  .cat-table td.cat-meta:not(:empty):not(.cat-first)::before{content:"\00b7";margin:0 7px}
+  .cat-table td.cat-meta:empty{display:none}
+  .cat-table td.cat-sku{flex:0 0 100%;font-size:.82rem;color:#4A453D}
+  .cat-table td.cat-sku::before{content:"SKU "}
+  .cat-table td.cat-price{flex:1 1 auto;text-align:left;font-size:1.1rem;font-weight:500;margin-top:6px}
+  .cat-table td.cat-act{margin-top:6px}
+  .cat-add{min-height:44px}
+  .sl{padding:20px 16px}
+  .sl-items li{grid-template-columns:1fr auto}
+  .sl-items li>div{grid-column:1/-1}
+  .sl-items .sl-price{font-size:1.05rem}
+  .sl .btns .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -139,12 +194,12 @@
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/collect/">Collector guides</a> / <a href="/collect/stamps/">Worldwide and vintage postage stamps</a> / Stamp catalog</p>
     <h1 id="catalog">Stamp catalog</h1>
-    <p>Browse Iron Roots &amp; Co. stamps by country, era and condition. Each entry shows the stamp, its SKU, condition and price. This is a text-only directory to help you find stamps; availability can change. Most stamps are sold through our eBay store. A few stamps are sold only through this website.</p>
-    <p>New to stamp condition words? Read <a href="/news/stamp-condition-terms.html">stamp condition terms, explained plainly</a>.</p>
-    <p class="cat-jumps"><a href="#catalog">Browse the catalog</a> &middot; <a href="#website-only">Website-Only Stamps (Direct Order)</a></p>
+    <p>Find the stamp your album is missing. Search by country, era, condition or price, then add the ones you like to your list and email it to us. We&rsquo;ll reply to confirm what is still available and what shipping costs before you pay anything.</p>
+    <p>Most of these stamps are also sold in our eBay store, so availability can change. New to condition words? Read <a href="/news/stamp-condition-terms.html">stamp condition terms, explained plainly</a>.</p>
+    <p class="cat-jumps"><a href="#stamp-list">Your stamp list</a> &middot; <a href="#website-only">Website-Only Stamps (Direct Order)</a></p>
 
     <form class="cat-filters" id="cat-filters" role="search" aria-label="Filter the stamp catalog">
-      <div class="cat-field">
+      <div class="cat-field cat-wide cat-search">
         <label for="f-q">Search</label>
         <input type="search" id="f-q" placeholder="Title, SKU or country" autocomplete="off">
       </div>
@@ -158,51 +213,70 @@
       </div>
       <div class="cat-field">
         <label for="f-cond">Condition</label>
-        <select id="f-cond"><option value="">Used and mint/unused</option><option value="Used">Used</option><option value="Mint / Unused">Mint / Unused</option></select>
+        <select id="f-cond"><option value="">All conditions</option><option value="Used">Used</option><option value="Mint / Unused">Mint / Unused</option></select>
       </div>
-      <div class="cat-field cat-actions">
+      <div class="cat-field">
+        <label for="f-price">Price</label>
+        <select id="f-price"><option value="">Any price</option><option value="under-2">Under $2</option><option value="2-5">$2 to $4.99</option><option value="5-up">$5 and up</option></select>
+      </div>
+      <div class="cat-field cat-wide-m">
+        <label for="f-sort">Sort by</label>
+        <select id="f-sort"><option value="">Country, A to Z</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="old">Year, oldest first</option></select>
+      </div>
+      <div class="cat-field cat-actions cat-wide">
         <button type="reset" class="btn btn-outline" id="f-reset">Clear filters</button>
       </div>
     </form>
     <p class="cat-count" id="cat-count" aria-live="polite">Loading catalog&hellip;</p>
     <noscript><p>The filters need JavaScript. The full catalog data is available at <a href="/data/stamp-catalog.json">/data/stamp-catalog.json</a>.</p></noscript>
 
-    <p class="cat-scroll-hint" aria-hidden="true">Swipe table horizontally &rarr;</p>
     <div class="cat-table-wrap">
       <table class="cat-table" id="cat-table">
         <thead>
-          <tr><th scope="col">Stamp</th><th scope="col">Country</th><th scope="col">Year</th><th scope="col">Condition</th><th scope="col">SKU</th><th scope="col" class="cat-price">Price (USD)</th></tr>
+          <tr><th scope="col">Stamp</th><th scope="col">Country</th><th scope="col">Year</th><th scope="col">Condition</th><th scope="col">SKU</th><th scope="col" class="cat-price">Price (USD)</th><th scope="col" class="cat-act">Your list</th></tr>
         </thead>
         <tbody id="cat-body"></tbody>
       </table>
     </div>
     <div class="btns cat-more"><button type="button" class="btn btn-outline" id="cat-more" hidden>Show more</button></div>
 
+    <section class="sl" id="stamp-list" aria-labelledby="sl-h">
+      <h2 id="sl-h" tabindex="-1">Your stamp list</h2>
+      <p id="sl-empty">Nothing here yet. Choose <strong>Add to list</strong> beside any stamp above and it will wait here, on this device, until you are ready.</p>
+      <div id="sl-full" hidden>
+        <p>Email us the list. We&rsquo;ll confirm which stamps are still available and the shipping cost, and you decide from there. Sending it is a question, not a purchase.</p>
+        <ul class="sl-items" id="sl-items"></ul>
+        <p class="sl-total"><span>Stamps subtotal</span><span id="sl-sum"></span></p>
+        <p class="sl-note">Buyer pays shipping, quoted by email. Stamps are not held until we confirm. No email app on this device? Copy the list and send it to antiqueohio003@outlook.com.</p>
+        <div class="btns"><a class="btn btn-red" id="sl-mail" href="mailto:antiqueohio003@outlook.com">Email this list</a> <button type="button" class="btn btn-outline" id="sl-copy">Copy list</button> <button type="button" class="btn btn-outline" id="sl-clear">Clear list</button></div>
+              </div>
+      <p class="sl-status" id="sl-status" role="status"></p>
+    </section>
+
     <section class="wo-section" id="website-only" aria-labelledby="website-only-h">
       <h2 id="website-only-h">Website-Only Stamps (Direct Order)</h2>
-      <p>These stamps are available exclusively through our website (not listed on eBay). To order, email us with the SKU and your shipping address &mdash; Zelle or direct online payment preferred (no PayPal for website-only stamps), buyer pays shipping. Please include only the SKU in your payment memo.</p>
+      <p>These stamps are available exclusively through our website (not listed on eBay) and are ordered one at a time, separately from your list above. To order, email us with the SKU and your shipping address &mdash; Zelle or direct online payment preferred (no PayPal for website-only stamps), buyer pays shipping. Please include only the SKU in your payment memo.</p>
       <p class="wo-email">Email: <a href="mailto:antiqueohio003@outlook.com">antiqueohio003@outlook.com</a></p>
-      <p class="cat-scroll-hint" aria-hidden="true">Swipe table horizontally &rarr;</p>
-    <div class="cat-table-wrap">
+      <div class="cat-table-wrap">
         <table class="cat-table wo-table">
           <thead>
             <tr><th scope="col">Stamp</th><th scope="col">SKU</th><th scope="col" class="cat-price">Price (USD)</th><th scope="col">Order</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td>Russia 1922 100000r on 250r Violet Imperf Scott 210, Unused</td>
+              <td class="wo-title">Russia 1922 100000r on 250r Violet Imperf Scott 210, Unused</td>
               <td class="cat-sku">bag21-34</td>
               <td class="cat-price">$30.00<span class="wo-price-note">+ buyer-paid shipping</span></td>
               <td><a class="btn btn-red btn-sm" href="mailto:antiqueohio003@outlook.com?subject=bag21-34">Order by email</a></td>
             </tr>
             <tr>
-              <td>Worldwide Stamp Lot of 25 (Mostly Unused: Russia Imperf, San Marino Triangle, Europa)</td>
+              <td class="wo-title">Worldwide Stamp Lot of 25 (Mostly Unused: Russia Imperf, San Marino Triangle, Europa)</td>
               <td class="cat-sku">Lot02</td>
               <td class="cat-price">$9.99<span class="wo-price-note">+ buyer-paid shipping</span></td>
               <td><a class="btn btn-red btn-sm" href="mailto:antiqueohio003@outlook.com?subject=Lot02">Order by email</a></td>
             </tr>
             <tr>
-              <td>Somalia 1958 So 0.02 Runner Sports Issue Star Watermark, Mint</td>
+              <td class="wo-title">Somalia 1958 So 0.02 Runner Sports Issue Star Watermark, Mint</td>
               <td class="cat-sku">IR-0661</td>
               <td class="cat-price">Price on request<span class="wo-price-note">+ buyer-paid shipping</span></td>
               <td><a class="btn btn-red btn-sm" href="mailto:antiqueohio003@outlook.com?subject=IR-0661">Order by email</a></td>
@@ -213,13 +287,14 @@
     </section>
 
     <aside class="post-cta">
-      <h2>Ready to buy?</h2>
-      <p>Find these stamps in the Iron Roots &amp; Co. eBay store. Search the store by the stamp title or SKU. Shipping is calculated by eBay at checkout.</p>
+      <h2>Prefer eBay checkout?</h2>
+      <p>Most of the catalog is in the Iron Roots &amp; Co. eBay store. Search the store by the stamp title. Shipping is calculated by eBay at checkout.</p>
       <div class="btns"><a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a> <a class="btn btn-outline" href="/collect/stamps/">Stamp guide</a></div>
     </aside>
   </div>
 </article>
 </main>
+<div class="sl-bar" id="sl-bar" role="region" aria-label="Stamp list summary" hidden><div class="wrap"><p id="sl-bar-text"></p><a href="#stamp-list" id="sl-view">View list</a></div></div>
 <footer class="foot">
   <div class="wrap">
     <div class="foot-cta">
@@ -270,56 +345,178 @@
 </footer>
 <script>
 (function(){
-  var PAGE = 100, shown = PAGE, data = [];
+  var PAGE = 50, shown = PAGE, data = [], bySku = {}, list = [], ready = false;
+  var KEY = 'ir-stamp-list', MAIL = 'antiqueohio003@outlook.com';
   var $ = function(id){ return document.getElementById(id); };
-  var q = $('f-q'), fc = $('f-country'), fe = $('f-era'), fk = $('f-cond');
-  var body = $('cat-body'), count = $('cat-count'), more = $('cat-more');
+  var q = $('f-q'), fc = $('f-country'), fe = $('f-era'), fk = $('f-cond'), fs = $('f-sort'), fp = $('f-price');
+  var body = $('cat-body'), count = $('cat-count'), more = $('cat-more'), status = $('sl-status');
+  var FIELDS = {q:q, country:fc, era:fe, condition:fk, price:fp, sort:fs};
   var ERAS = ['Before 1900','1900-1939','1940-1969','1970-1999','2000 or later','Year not listed'];
-  function opt(sel, v){ var o = document.createElement('option'); o.value = v; o.textContent = v; sel.appendChild(o); }
-  function esc(s){ return String(s == null ? '' : s); }
-  function fill(items){
-    var cs = {};
-    items.forEach(function(i){ cs[i.country] = (cs[i.country] || 0) + 1; });
-    Object.keys(cs).sort(function(a,b){ return a.localeCompare(b); }).forEach(function(c){ opt(fc, c); });
-    ERAS.forEach(function(e){ if (items.some(function(i){ return i.era === e; })) opt(fe, e); });
+  function el(tag, cls, text){ var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function cents(i){ return Math.round(parseFloat(i.price) * 100) || 0; }
+  function money(c){ return '$' + (c / 100).toFixed(2); }
+  function plural(n){ return n + (n === 1 ? ' stamp' : ' stamps'); }
+  function fold(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function firstYear(i){ var m = /\d{4}/.exec(i.year || ''); return m ? +m[0] : 9999; }
+  function track(name, params){ if (typeof window.gtag === 'function') window.gtag('event', name, params); }
+
+  /* ---- filters ---- */
+  /* One filter entry per place; each row still shows the country exactly as catalogued. */
+  var SAME = {'United Kingdom':'Great Britain', 'Great Britain Northern Ireland':'Great Britain', 'German Democratic Republic':'East Germany (DDR)', 'Germany DDR':'East Germany (DDR)', 'East Germany':'East Germany (DDR)', 'Bavaria (Germany)':'Bavaria', 'Republic of China':'China (Republic)', 'Worldwide':'Mixed countries'};
+  function place(c){
+    if (SAME[c]) return SAME[c];
+    if (/^PRC\b/.test(c)) return 'China (PRC)';
+    if (/^Malaysia \(/.test(c)) return 'Malaysia';
+    return c.indexOf(', ') !== -1 ? 'Mixed countries' : c;
+  }
+  function inPrice(c, p){ return p === 'under-2' ? c < 200 : p === '2-5' ? c >= 200 && c < 500 : p === '5-up' ? c >= 500 : true; }
+  function opt(sel, v, n){ var o = el('option', '', v + ' (' + n + ')'); o.value = v; sel.appendChild(o); }
+  function tally(key){ var t = {}; data.forEach(function(i){ t[i[key]] = (t[i[key]] || 0) + 1; }); return t; }
+  function fill(){
+    var c = tally('_c'), e = tally('era');
+    Object.keys(c).sort(function(a,b){ return a.localeCompare(b); }).forEach(function(k){ opt(fc, k, c[k]); });
+    ERAS.forEach(function(k){ if (e[k]) opt(fe, k, e[k]); });
   }
   function filtered(){
-    var t = q.value.trim().toLowerCase(), c = fc.value, e = fe.value, k = fk.value;
-    return data.filter(function(i){
-      if (c && i.country !== c) return false;
+    var words = fold(q.value).split(/\s+/).filter(Boolean), c = fc.value, e = fe.value, k = fk.value, s = fs.value, p = fp.value;
+    var out = data.filter(function(i){
+      if (c && i._c !== c) return false;
       if (e && i.era !== e) return false;
       if (k && i.conditionGroup !== k) return false;
-      if (t && (i.title + ' ' + i.sku + ' ' + i.country).toLowerCase().indexOf(t) === -1) return false;
-      return true;
+      if (p && !inPrice(cents(i), p)) return false;
+      return words.every(function(w){ return i._s.indexOf(w) !== -1; });
     });
+    if (s === 'low') out.sort(function(a,b){ return cents(a) - cents(b); });
+    if (s === 'high') out.sort(function(a,b){ return cents(b) - cents(a); });
+    if (s === 'old') out.sort(function(a,b){ return firstYear(a) - firstYear(b); });
+    return out;
+  }
+  function paint(btn, sku){
+    var on = list.indexOf(sku) !== -1;
+    btn.classList.toggle('is-on', on);
+    btn.textContent = on ? 'On your list' : 'Add to list';
+    btn.setAttribute('aria-label', btn.textContent + (on ? ', remove: ' : ': ') + bySku[sku].title);
+  }
+  function row(i){
+    var tr = el('tr'); tr.setAttribute('role', 'row');
+    [['cat-title', i.title], ['cat-meta cat-first', i.country], ['cat-meta', i.year || ''], ['cat-meta', i.condition], ['cat-sku', i.sku], ['cat-price', money(cents(i))]].forEach(function(c){
+      var td = el('td', c[0], c[1]); td.setAttribute('role', 'cell'); tr.appendChild(td);
+    });
+    var td = el('td', 'cat-act'), b = el('button', 'cat-add');
+    td.setAttribute('role', 'cell'); b.type = 'button'; b.setAttribute('data-sku', i.sku); paint(b, i.sku);
+    td.appendChild(b); tr.appendChild(td);
+    return tr;
   }
   function render(){
-    var list = filtered();
+    if (!ready) return;
+    var found = filtered(), n = found.length;
     body.textContent = '';
-    list.slice(0, shown).forEach(function(i){
-      var tr = document.createElement('tr');
-      [esc(i.title), esc(i.country), esc(i.year) || '—', esc(i.condition), esc(i.sku), '$' + esc(i.price)].forEach(function(v, n){
-        var td = document.createElement('td'); td.textContent = v;
-        if (n === 4) td.className = 'cat-sku';
-        if (n === 5) td.className = 'cat-price';
-        tr.appendChild(td);
-      });
-      body.appendChild(tr);
-    });
-    var n = list.length;
-    count.textContent = n === 0 ? 'No stamps match these filters.' : ('Showing ' + Math.min(shown, n) + ' of ' + n + ' matching stamps (' + data.length + ' in the catalog).');
+    found.slice(0, shown).forEach(function(i){ body.appendChild(row(i)); });
+    if (!n) {
+      var tr = el('tr'), td = el('td', 'cat-empty cat-title', 'No stamps match. Try fewer words, or clear the filters to see everything.');
+      td.colSpan = 7; tr.appendChild(td); body.appendChild(tr);
+    }
+    count.textContent = n ? 'Showing ' + Math.min(shown, n) + ' of ' + plural(n) + '.' : 'No stamps match these filters.';
     more.hidden = shown >= n;
   }
-  function reset(){ shown = PAGE; setTimeout(render, 0); }
-  [q, fc, fe, fk].forEach(function(el){ el.addEventListener('input', function(){ shown = PAGE; render(); }); el.addEventListener('change', function(){ shown = PAGE; render(); }); });
-  $('cat-filters').addEventListener('reset', reset);
-  more.addEventListener('click', function(){ shown += PAGE; render(); });
-  fetch('/data/stamp-catalog.json').then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(j){
-    data = j.items || []; fill(data); render();
-    if (location.hash) {
-      var target = document.getElementById(location.hash.slice(1));
-      if (target) target.scrollIntoView();
+  function toUrl(){
+    var p = new URLSearchParams();
+    Object.keys(FIELDS).forEach(function(k){ var v = FIELDS[k].value.trim(); if (v) p.set(k, v); });
+    var s = p.toString();
+    try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {}
+  }
+  function fromUrl(){
+    var p = new URLSearchParams(location.search);
+    Object.keys(FIELDS).forEach(function(k){
+      var f = FIELDS[k], v = p.get(k);
+      if (v == null) return;
+      f.value = k === 'country' ? place(v) : v;
+      if (f.tagName === 'SELECT' && f.selectedIndex < 0) f.value = '';
+    });
+  }
+  function changed(){ shown = PAGE; render(); toUrl(); }
+
+  /* ---- saved list ---- */
+  function load(){ try { var a = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(a) ? a.filter(function(s, n){ return typeof s === 'string' && a.indexOf(s) === n; }) : []; } catch (e) { return []; } }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+  function sum(){ return list.reduce(function(t, s){ return t + cents(bySku[s]); }, 0); }
+  function asText(brief){
+    return list.map(function(s){ var i = bySku[s]; return (brief ? '' : i.title + ' | ') + 'SKU ' + s + ' | ' + money(cents(i)); }).join('\r\n') + '\r\n\r\nStamps subtotal: ' + money(sum()) + ' (' + plural(list.length) + ', before shipping)';
+  }
+  function mailto(){
+    function url(b){ return 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Stamp list: ' + plural(list.length)) + '&body=' + encodeURIComponent(b); }
+    var hi = 'Hello, are these stamps still available, and what would shipping cost?\r\n\r\n', bye = '\r\n\r\nShip to (ZIP code or country): ';
+    var u = url(hi + asText(false) + bye);
+    if (u.length > 1900) u = url(hi + asText(true) + bye);
+    return u.length > 1900 ? null : u;
+  }
+  var listInView = false;
+  function bar(){ $('sl-bar').hidden = !list.length || listInView; }
+  function drawList(){
+    var ul = $('sl-items'), n = list.length;
+    ul.textContent = '';
+    list.forEach(function(s){
+      var i = bySku[s], li = el('li'), d = el('div'), b = el('button', 'sl-rm', 'Remove');
+      d.appendChild(el('span', '', i.title));
+      d.appendChild(el('span', 'sl-meta', [i.country, i.condition, 'SKU ' + s].join(' \u00b7 ')));
+      b.type = 'button'; b.setAttribute('data-sku', s); b.setAttribute('aria-label', 'Remove ' + i.title);
+      li.appendChild(d); li.appendChild(el('span', 'sl-price', money(cents(i)))); li.appendChild(b); ul.appendChild(li);
+    });
+    $('sl-empty').hidden = n > 0; $('sl-full').hidden = !n; bar();
+    document.body.classList.toggle('has-list', n > 0);
+    $('sl-sum').textContent = money(sum());
+    $('sl-bar-text').textContent = plural(n) + ' \u00b7 ' + money(sum());
+    $('sl-mail').href = mailto() || 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Stamp list: ' + plural(n)) + '&body=' + encodeURIComponent('Hello, are these stamps still available, and what would shipping cost?\r\n\r\n[Paste your copied list here]');
+  }
+  function sync(){ drawList(); Array.prototype.forEach.call(body.querySelectorAll('.cat-add'), function(b){ paint(b, b.getAttribute('data-sku')); }); }
+  function toggle(sku){
+    var at = list.indexOf(sku), adding = at === -1;
+    if (adding) { list.push(sku); track('add_to_wishlist', {currency:'USD', value:cents(bySku[sku]) / 100, items:[{item_id:sku, item_name:bySku[sku].title}]}); }
+    else list.splice(at, 1);
+    save(); sync();
+    status.textContent = (adding ? 'Added. ' : 'Removed. ') + plural(list.length) + ' on your list.';
+  }
+  function copy(done){
+    var text = asText(false);
+    function old(){
+      var t = el('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(ok);
     }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ done(true); }, old); else old();
+  }
+
+  Object.keys(FIELDS).forEach(function(k){ FIELDS[k].addEventListener(k === 'q' ? 'input' : 'change', changed); });
+  $('cat-filters').addEventListener('submit', function(e){ e.preventDefault(); });
+  $('cat-filters').addEventListener('reset', function(){ setTimeout(changed, 0); });
+  more.addEventListener('click', function(){ var at = shown; shown += PAGE; render(); var b = body.querySelectorAll('.cat-add')[at]; if (b) b.focus({preventScroll:true}); });
+  body.addEventListener('click', function(e){ var b = e.target.closest('.cat-add'); if (b) toggle(b.getAttribute('data-sku')); });
+  $('sl-items').addEventListener('click', function(e){
+    var b = e.target.closest('.sl-rm'); if (!b) return;
+    var at = list.indexOf(b.getAttribute('data-sku')); toggle(b.getAttribute('data-sku'));
+    var left = document.querySelectorAll('.sl-rm'); (left[Math.min(at, left.length - 1)] || $('sl-h')).focus();
+  });
+  $('sl-view').addEventListener('click', function(){ setTimeout(function(){ $('sl-h').focus({preventScroll:true}); }, 0); });
+  $('sl-copy').addEventListener('click', function(){ copy(function(ok){ status.textContent = ok ? 'List copied.' : 'Copying was blocked by this browser. Select the list above and copy it by hand.'; }); });
+  $('sl-clear').addEventListener('click', function(){
+    if (!window.confirm('Clear all ' + plural(list.length) + ' from your list?')) return;
+    list = []; save(); sync(); status.textContent = 'Your list is empty.'; $('sl-h').focus();
+  });
+  $('sl-mail').addEventListener('click', function(){
+    track('generate_lead', {currency:'USD', value:sum() / 100, items_count:list.length});
+    if (mailto()) status.textContent = 'Opening your email app. If nothing happens, use Copy list instead.';
+    else copy(function(ok){ status.textContent = ok ? 'Your list is long, so we copied it. Paste it into the email.' : 'Your list is too long to fill in for you. Use Copy list, then paste it into the email.'; });
+  });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ listInView = es[es.length - 1].isIntersecting; bar(); }, {rootMargin:'0px 0px -25% 0px'}).observe($('stamp-list'));
+  window.addEventListener('storage', function(e){ if (ready && e.key === KEY) { list = load().filter(function(s){ return bySku[s]; }); sync(); } });
+
+  fetch('/data/stamp-catalog.json', {cache:'no-cache'}).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }).then(function(j){
+    data = j.items || [];
+    data.forEach(function(i){ bySku[i.sku] = i; i._c = place(i.country || ''); i._s = fold(i.title + ' ' + i.sku + ' ' + i.country + ' ' + i.year); });
+    ready = true; fill(); fromUrl();
+    var saved = load(); list = saved.filter(function(s){ return bySku[s]; });
+    render(); drawList();
+    if (saved.length > list.length) { save(); status.textContent = plural(saved.length - list.length) + ' on your list ' + (saved.length - list.length === 1 ? 'is' : 'are') + ' no longer in the catalog and came off your list.'; }
+    var t = location.hash && document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView();
   }).catch(function(){ count.textContent = 'The catalog could not be loaded. Please try again later.'; });
 })();
 </script>
