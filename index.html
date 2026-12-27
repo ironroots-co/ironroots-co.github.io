@@ -73,6 +73,17 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&display=swap">
 <link rel="stylesheet" href="/editorial.css">
 <link rel="stylesheet" href="/trackers/trackers.css">
+<style>
+.guide-lines li{display:block}
+.guide-lines a{margin-right:.15em}
+.ir-offers{padding-top:42px;padding-bottom:42px}
+.ir-offer-grid{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ir-offer-grid li{background:#FAF6EE;border:1px solid #D7CEBC;border-top:3px solid #B08D3E;padding:18px 18px 16px}
+.ir-offer-grid strong{display:block;font-family:var(--display);font-weight:600;font-size:1.7rem;color:var(--espresso);line-height:1.15}
+.ir-offer-grid span{display:block;margin-top:.35rem;color:#3f3a32}
+.ir-offer-note{margin:1rem 0 0;max-width:46rem}
+@media (max-width:640px){.ir-offer-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -137,6 +148,19 @@
     <li><a href="#books"><span>Dept. 08</span>Books &amp; cookbooks</a></li>
   </ul>
 </nav>
+<section class="band ir-offers" id="customer-offers" aria-labelledby="offers-h">
+  <div class="wrap">
+    <p class="kicker">Customer offers</p>
+    <h2 id="offers-h">Two offers, stated plainly.</h2>
+    <p class="intro">Genuine items, photographed and described by us, with a straight answer before you pay. These are the only two customer offers.</p>
+    <ul class="ir-offer-grid">
+      <li><strong>$5 off $20</strong><span>For existing customers, on an order of $20 or more.</span></li>
+      <li><strong>$10 off $50</strong><span>For new customers, on an order of $50 or more.</span></li>
+    </ul>
+    <p class="ir-offer-note">Ordering direct from this website? Mention the offer that applies when you email your list. We confirm availability and shipping before you pay. The buyer pays shipping.</p>
+    <div class="btns"><a class="btn btn-red" href="/stamps/">Browse the stamp catalog</a></div>
+  </div>
+</section>
 <section class="la-band" id="live-auctions-slot" aria-labelledby="la-h">
   <div class="live-auctions" id="live-auctions">
     <div class="la-head">
@@ -273,7 +297,7 @@
     <p class="kicker">Collector guides by category</p>
     <h2 id="sprint-h">Start with what you collect.</h2>
     <p class="intro">Short guides for each kind of find, with plain tips and links to the matching pages on this site. Welcome to visitors from Pinterest, YouTube and TikTok.</p>
-    <ul class="tk-home-list" id="from-pinterest">
+    <ul class="tk-home-list guide-lines" id="from-pinterest">
       <li id="from-youtube"><a href="/collect/matchbooks/">Vintage matchbooks</a>: what to look for in hotel, restaurant and advertising matchbooks.</li>
       <li id="from-tiktok"><a href="/collect/stamps/">Worldwide and vintage postage stamps</a>: what collectors look at, plus our free stamp guides and tools.</li>
       <li><a href="/collect/antiques/">Antiques and vintage furniture</a>: how to judge age, condition and maker marks before you buy.</li>

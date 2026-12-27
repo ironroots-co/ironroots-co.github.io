@@ -64,6 +64,23 @@
 /* Quiz answers: the shared style put dark text on a dark button for the correct answer. */
 .quiz-opt.is-right,.quiz-opt.is-right:disabled{background:#CFE3C3;color:#141311;border-color:#141311}
 .quiz-opt.is-wrong,.quiz-opt.is-wrong:disabled{background:#F6D2CB;color:#141311}
+
+.info-grid{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.info-grid li{background:#FAF6EE;border:1px solid #D7CEBC;border-top:3px solid #B08D3E;padding:16px 16px 14px}
+.info-grid strong{display:block;font-family:var(--display);font-size:1.35rem;font-weight:600;margin-bottom:.35rem}
+.info-grid span{display:block}
+.mystery-clues{margin:.4rem 0 0;padding-left:1.2rem}
+.mystery-clues li{margin:.35rem 0;padding-left:.4rem}
+.mystery-actions{margin:.8rem 0 1rem}
+#mystery-q{margin-top:.4rem}
+#mystery-more[hidden],#mystery-next[hidden],#mystery-play[hidden],#mystery-done[hidden]{display:none}
+/* Mystery choices: three equal columns on desktop, one clean column on phones. */
+#mystery-opts{grid-template-columns:repeat(3,minmax(0,1fr))}
+#mystery-opts .quiz-opt{width:100%;height:100%}
+@media (max-width:760px){.info-grid{grid-template-columns:1fr}}
+@media (max-width:720px){#mystery-opts{grid-template-columns:1fr}}
+/* Tap targets: at least 44px tall on phones. */
+@media (max-width:600px){.learn-hero .chip,#tip-next,#mystery-more{min-height:44px}}
 </style>
 </head>
 <body class="learn-page">
@@ -111,17 +128,18 @@
     <div class="hero-copy">
       <p class="eyebrow">Free &middot; Hands-on &middot; No sign-up</p>
       <h1 id="learn-h1">Learn the hobby, <span class="hl">hands on</span>.</h1>
-      <p class="lede">Slide a perforation gauge, check a stamp&rsquo;s condition, quiz yourself on the names printed on stamps, and follow step-by-step how-tos for stamps and trading cards.</p>
+      <p class="lede">Slide a perforation gauge, check a stamp&rsquo;s condition, quiz yourself on the names printed on stamps, identify a mystery stamp from its clues, and follow step-by-step how-tos for stamps and trading cards.</p>
       <ul class="chips" aria-label="Jump to a tool">
         <li><a class="chip" href="#gauge">Perf gauge</a></li>
         <li><a class="chip" href="#checkup">Condition checkup</a></li>
         <li><a class="chip" href="#quiz">Country quiz</a></li>
+        <li><a class="chip" href="#mystery">Mystery stamp</a></li>
         <li><a class="chip" href="#howto">How-tos</a></li>
         <li><a class="chip" href="#guides">Guides</a></li>
       </ul>
     </div>
     <aside class="tipcard" id="tip" aria-labelledby="tip-h">
-      <p class="tip-label"><span class="tip-star" aria-hidden="true">&#9733;</span> <span id="tip-h">Fun tip of the day</span></p>
+      <p class="tip-label"><span class="tip-star" aria-hidden="true">&#9733;</span> <span id="tip-h">Fun tip board</span></p>
       <p class="tip-text" id="tip-text" aria-live="polite">The first United States postage stamps went on sale in New York City on July 1, 1847: a 5-cent Benjamin Franklin and a 10-cent George Washington. They had no perforations, so clerks cut them apart with scissors.</p>
       <div class="tip-row">
         <button type="button" class="btn btn-sm btn-outline" id="tip-next" hidden>Show another tip</button>
@@ -131,6 +149,19 @@
   </div>
 </section>
 
+
+<section class="band" id="info-board" aria-labelledby="info-h">
+  <div class="wrap">
+    <p class="kicker">This week&rsquo;s info board</p>
+    <h2 id="info-h">Three things worth checking.</h2>
+    <p class="intro">Short notes for the week of December 27, 2026. Use them with the tools below. None of this is a grade or an appraisal.</p>
+    <ul class="info-grid">
+      <li><strong>Read the name first.</strong><span>Many stamps print the country&rsquo;s own name, not the English one. Helvetia is Switzerland, Suomi is Finland, and Magyar is Hungary.</span></li>
+      <li><strong>Count the holes.</strong><span>A perforation gauge is the number of holes in 2 centimeters. Perf 12 means 12 holes fit in that stretch.</span></li>
+      <li><strong>Look at the back.</strong><span>On an unused stamp, the gum and any hinge mark are part of the condition. A stamp with no visible hinge remnant is probably never hinged, but check the back in good light.</span></li>
+    </ul>
+  </div>
+</section>
 <noscript><div class="wrap"><p class="noscript-note">The gauge, checkup and quiz need JavaScript turned on. The how-to steps and guides below work without it.</p></div></noscript>
 
 <!-- 1. PERFORATION GAUGE -->
@@ -223,7 +254,7 @@
 
       <div class="tool result" id="checkup-result" role="region" aria-labelledby="result-h" aria-live="polite">
         <h3 id="result-h" class="tool-title">What it adds up to</h3>
-        <p class="result-empty" id="result-empty">Answer the questions on the left. Your results show up here.</p>
+        <p class="result-empty" id="result-empty">Answer the questions. Your results show up here.</p>
         <div id="result-body" hidden>
           <p class="meter-line"><strong id="meter-text"></strong></p>
           <div class="meter" aria-hidden="true" id="meter"></div>
@@ -262,9 +293,36 @@
 </section>
 
 <!-- 4. HOW-TOS -->
+
+<!-- MYSTERY STAMP -->
+<section class="band band-alt" id="mystery" aria-labelledby="mystery-h">
+  <div class="wrap">
+    <div class="tool-head"><span class="tool-num" aria-hidden="true">4</span><div><p class="kicker">Mystery stamp</p><h2 id="mystery-h">Identify the mystery stamp.</h2></div></div>
+    <p class="intro">Read the clues and name the stamp or the country. Guess after the first clue to earn 3 points, after two clues for 2 points, or after all three clues for 1 point. A wrong guess earns 0. This is a game for learning, not an appraisal.</p>
+    <div class="quiz tool" id="mystery-box">
+      <div id="mystery-play">
+        <p class="quiz-progress" id="mystery-progress" aria-live="polite">Mystery 1 of 8</p>
+        <ol class="mystery-clues" id="mystery-clues"></ol>
+        <div class="mystery-actions">
+          <button type="button" class="btn btn-sm btn-outline" id="mystery-more">Reveal another clue</button>
+        </div>
+        <p class="quiz-q" id="mystery-q">What is it?</p>
+        <ul class="quiz-opts" id="mystery-opts"></ul>
+        <div class="quiz-feedback" id="mystery-feedback" role="status" aria-live="polite"></div>
+        <div class="quiz-nav"><button type="button" class="btn btn-sm btn-red" id="mystery-next" hidden>Next mystery</button></div>
+      </div>
+      <div class="quiz-done" id="mystery-done" hidden>
+        <h3 id="mystery-done-h" tabindex="-1">Round complete</h3>
+        <p id="mystery-score"></p>
+        <button type="button" class="btn btn-red" id="mystery-again">Play another round</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band band-paper" id="howto" aria-labelledby="howto-h">
   <div class="wrap">
-    <div class="tool-head"><span class="tool-num" aria-hidden="true">4</span><div><p class="kicker">How-to</p><h2 id="howto-h">Step by step.</h2></div></div>
+    <div class="tool-head"><span class="tool-num" aria-hidden="true">5</span><div><p class="kicker">How-to</p><h2 id="howto-h">Step by step.</h2></div></div>
     <p class="intro">Tap a step to open it. Each how-to has its own &ldquo;open all&rdquo; button.</p>
     <div class="howtos">
 

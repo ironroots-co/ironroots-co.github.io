@@ -27,7 +27,13 @@
     'Before perforations, stamps were cut from the sheet with scissors or a knife. In 1848, Henry Archer of Britain patented a machine that punched rows of round holes between stamps so they could be torn apart. Stamps from the British perforation trials were first issued toward the end of 1850.',
     'Sweden issued its first postage stamps in 1855, and the 3-skilling stamp was normally printed in blue-green. One stamp came out yellow instead, a color error known as the Treskilling Yellow. Only one example is known to exist.',
     'The Cape of Good Hope issued its first stamps on September 1, 1853, and they were triangles: a one penny in brick-red and a four pence in blue.',
-    'Stamp tongs are tweezers with smooth jaws. Collectors use them to pick up stamps without damaging them or leaving skin oils on the paper.'
+    'Stamp tongs are tweezers with smooth jaws. Collectors use them to pick up stamps without damaging them or leaving skin oils on the paper.',
+    'Coil stamps are made in rolls for vending and postage machines. They are usually perforated on only two opposite sides.',
+    'A booklet stamp can have one or more straight edges, where it was cut from the booklet pane instead of torn along perforations.',
+    'Revenue stamps paid a tax, not postage. Look for the word revenue, documentary, or the name of the tax.',
+    'A block is four or more stamps joined in two or more rows (such as 2\u00d72 or 2\u00d73); a strip is three or more joined in a single line.',
+    'The Penny Black was valid for postage from May 6, 1840, though it went on sale to the public on May 1.',
+    'Only stamps from the edge of the sheet that still have the margin attached can show a plate number.'
   ];
   var tipText=$('tip-text'),tipBtn=$('tip-next'),tipCount=$('tip-count');
   if(tipText&&tipBtn){
@@ -101,7 +107,7 @@
       var keys=(unused?['back']:(used?['cancel']:[])).concat(['center'],kind?['perfs','faults']:[]);
       var answered=keys.filter(function(k){return val(k);});
       var empty=$('result-empty'),body=$('result-body');
-      if(!kind||answered.length===0){empty.hidden=false;body.hidden=true;empty.textContent=kind?'Answer the questions on the left. Your results show up here.':'Start with question 1. Your results show up here.';return;}
+      if(!kind||answered.length===0){empty.hidden=false;body.hidden=true;empty.textContent=kind?'Answer the questions. Your results show up here.':'Start with question 1. Your results show up here.';return;}
       empty.hidden=true;body.hidden=false;
       var total=keys.length,strong=0;
       var list=$('result-list');list.textContent='';
@@ -157,9 +163,15 @@
     {n:'BELGIQUE',a:'Belgium',t:'Belgique is the French name for Belgium. Many Belgian stamps also carry the Dutch name, België.'},
     {n:'LATVIJA',a:'Latvia',t:'Latvija is the Latvian name for Latvia. You may also see it as LATVIJAS.'},
     {n:'SHQIPERIA',a:'Albania',t:'Albanian stamps are marked Shqiperia, Shqiperise or Shqiptare, from the Albanian name for the country.'},
-    {n:'SLOVENSKO',a:'Slovakia',t:'Slovensko is the Slovak name for Slovakia. Slovakia became independent on January 1, 1993, and its stamps have been inscribed Slovensko since then.'}
+    {n:'SLOVENSKO',a:'Slovakia',t:'Slovensko is the Slovak name for Slovakia. Slovakia became independent on January 1, 1993, and its stamps have been inscribed Slovensko since then.'},
+    {n:'Italia',a:'Italy',t:'Italia is the Italian name for Italy. The earliest stamps of the Kingdom of Italy showed King Victor Emmanuel II rather than the country name, and from December 1, 1863, Italian stamps were inscribed “Poste italiane.”'},
+    {n:'Brasil',a:'Brazil',t:'Brasil is the Portuguese spelling of Brazil. Brazil was the second country in the world to issue postage stamps, in 1843, and those first stamps, the “Bull’s Eyes,” showed only the value and not the country name.'},
+    {n:'Pilipinas',a:'Philippines',t:'Pilipinas is the Filipino name for the Philippines.'},
+    {n:'République Française',a:'France',t:'République Française means “French Republic,” and it appears on many French stamps.'},
+    {n:'Česká republika',a:'Czech Republic',t:'Česká republika is the Czech name for the Czech Republic.'},
+    {n:'Slovenija',a:'Slovenia',t:'Slovenija is the Slovenian name for Slovenia. The first stamp of independent Slovenia was issued on June 26, 1991.'},
   ];
-  var POOL=['Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','India','South Africa','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico','Latvia','Albania','Slovakia'];
+  var POOL=['Czech Republic','Philippines','Switzerland','Hungary','Japan','Finland','Sweden','Norway','Denmark','Poland','Austria','Germany','Ireland','Spain','Soviet Union','Netherlands','Czechoslovakia','Estonia','Croatia','Lithuania','Iceland','India','South Africa','Italy','France','Belgium','Greece','Portugal','Romania','Bulgaria','Turkey','Brazil','Mexico','Latvia','Albania','Slovakia'];
   var qBox=$('quiz-box');
   if(qBox){
     var ROUND=8,order=[],pos=0,score=0,locked=false;
@@ -205,6 +217,101 @@
     });
     $('quiz-again').addEventListener('click',function(){start();var q=$('quiz-q');if(q)q.focus({preventScroll:true});});
     start();
+  }
+
+
+  /* ---------- 6. Mystery stamp ---------- */
+  var MYSTERY=[
+    {clues:['The country name is not printed. A monarch\u2019s portrait stands in for it.','It is a small rectangle, and it has no perforations.','It is black, with a young Queen Victoria in profile.'], a:'The Penny Black', label:'the Penny Black',
+      choices:['The Penny Black','The Inverted Jenny','A Cape of Good Hope triangle'],
+      why:'The Penny Black, issued in Britain in 1840, is generally called the world\u2019s first adhesive postage stamp.'},
+    {clues:['The stamp is a triangle, not a rectangle.','The country is the Cape of Good Hope.','One value is brick-red, and the other is blue.'], a:'A Cape of Good Hope triangle', label:'a Cape of Good Hope triangle',
+      choices:['A Cape of Good Hope triangle','The Penny Black','A Swedish Treskilling'],
+      why:'The Cape of Good Hope issued triangular stamps on September 1, 1853: a one penny in brick-red and a four pence in blue.'},
+    {clues:['The inscription reads Helvetia.','Helvetia is a Latin name, used so the stamp does not pick one national language.','The country code CH comes from the same Latin name.'], a:'Switzerland', label:'Switzerland',
+      choices:['Switzerland','Hungary','Finland'],
+      why:'Helvetia is the Latin name for Switzerland.'},
+    {clues:['Four letters look like CCCP.','They are Cyrillic, and they read S-S-S-R.','They are the Cyrillic initials for the Union of Soviet Socialist Republics.'], a:'The Soviet Union', label:'the Soviet Union',
+      choices:['The Soviet Union','Greece','Bulgaria'],
+      why:'CCCP is Cyrillic for SSSR, short for the Soviet Union. The letters only look like Latin C\u2019s.'},
+    {clues:['The stamp is a United States 24-cent airmail.','The airplane in the design is printed upside down.','Only one sheet of 100 was printed that way.'], a:'The Inverted Jenny', label:'the Inverted Jenny',
+      choices:['The Inverted Jenny','The Penny Black','The British Guiana 1-cent magenta'],
+      why:'In 1918 a single sheet of the 24-cent airmail was printed with the airplane upside down. It is known as the Inverted Jenny.'},
+    {clues:['The stamp is Swedish, from the first issue of 1855.','The 3-skilling stamp was normally blue-green.','This one came out yellow, a color error.'], a:'The Treskilling Yellow', label:'the Treskilling Yellow',
+      choices:['The Treskilling Yellow','The British Guiana 1-cent magenta','A Cape triangle'],
+      why:'The Treskilling Yellow is a yellow color error of Sweden\u2019s normally blue-green 3-skilling stamp. Only one example is known.'},
+    {clues:['Two opposite edges are straight and smooth, with no perforation holes.','The other two opposite edges have perforations.','It was torn from a roll made for vending and postage machines.'], a:'A coil stamp', label:'a coil stamp',
+      choices:['A coil stamp','A stamp from a booklet pane','A stamp cut from an imperforate sheet'],
+      why:'Coil stamps are printed in rolls for vending and postage machines, so they are usually perforated on only two opposite sides. The other two edges are straight where the stamp was torn from the roll.'},
+    {clues:['It may look like a postage stamp, but it was never meant to carry a letter.','It was issued to pay a tax or a duty.','It is often marked revenue, documentary, or with the name of the tax.'], a:'A revenue stamp', label:'a revenue stamp',
+      choices:['A revenue stamp','A postage due stamp','An official stamp'],
+      why:'Revenue stamps paid a tax or duty, not postage. Words such as revenue or documentary, or the name of the tax, are the giveaway.'}
+  ];
+  var mBox=$('mystery-box');
+  if(mBox){
+    var mi=0, mStep=0, mScore=0, mLocked=false, mRound=0;
+    var mClues=$('mystery-clues'), mOpts=$('mystery-opts'), mFb=$('mystery-feedback'), mNext=$('mystery-next'), mProg=$('mystery-progress'), mDone=$('mystery-done');
+    var mShuffle=function(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;};
+    var mOrder=mShuffle(MYSTERY);
+    var mMax=function(){return mOrder.length*3;};
+    var mPoints=function(){return mStep<=1?3:(mStep===2?2:1);};
+    var mShow=function(){
+      mLocked=false; mStep=1;
+      var q=mOrder[mi];
+      mProg.textContent='Mystery '+(mi+1)+' of '+mOrder.length+' \u00b7 Score: '+mScore+' of '+mMax()+' points';
+      mClues.textContent='';
+      var li=el('li','',q.clues[0]); mClues.appendChild(li);
+      mFb.textContent='One clue is showing. Reveal the next clue, or guess now.';
+      mFb.className='quiz-feedback';
+      mNext.hidden=true;
+      $('mystery-more').hidden=false;
+      mOpts.textContent='';
+      mShuffle(q.choices).forEach(function(c){
+        var item=el('li',''); var b=el('button','quiz-opt',c); b.type='button'; b.setAttribute('data-c',c);
+        b.addEventListener('click',function(){mPick(b,c);}); item.appendChild(b); mOpts.appendChild(item);
+      });
+      mDone.hidden=true; $('mystery-play').hidden=false;
+    };
+    var mReveal=function(){
+      var q=mOrder[mi];
+      if(mStep<q.clues.length){
+        mClues.appendChild(el('li','',q.clues[mStep]));
+        mStep++;
+      }
+      if(mStep>=q.clues.length){$('mystery-more').hidden=true; mFb.textContent='All three clues are showing. Make your guess.';}
+      else mFb.textContent='Clue '+mStep+' of '+q.clues.length+'. Guess now, or reveal another clue.';
+    };
+    var mPick=function(btn,c){
+      if(mLocked)return; mLocked=true;
+      var q=mOrder[mi]; var ok=c===q.a; var pts=ok?mPoints():0; mScore+=pts;
+      while(mClues.children.length<q.clues.length){mClues.appendChild(el('li','',q.clues[mClues.children.length]));}
+      Array.prototype.forEach.call(mOpts.querySelectorAll('button'),function(b){
+        b.disabled=true;
+        if(b.getAttribute('data-c')===q.a){b.classList.add('is-right'); b.insertBefore(d.createTextNode('\u2713 '), b.firstChild);}
+        else if(b===btn){b.classList.add('is-wrong'); b.insertBefore(d.createTextNode('\u2717 '), b.firstChild);}
+      });
+      $('mystery-more').hidden=true;
+      mFb.className='quiz-feedback '+(ok?'good':'bad');
+      mFb.textContent='';
+      mFb.appendChild(el('strong','',ok?'You got it. ':'Not this time. '));
+      mFb.appendChild(d.createTextNode((ok?'':'It is '+q.label+'. ')+q.why+' '+(ok?('You guessed after '+mStep+(mStep===1?' clue':' clues')+' and earned '+pts+(pts===1?' point.':' points.')):'You earned 0 points for this mystery.')));
+      mProg.textContent='Mystery '+(mi+1)+' of '+mOrder.length+' \u00b7 Score: '+mScore+' of '+mMax()+' points';
+      mNext.textContent=(mi+1<mOrder.length)?'Next mystery':'See my score';
+      mNext.hidden=false;
+      mNext.focus();
+    };
+    $('mystery-more').addEventListener('click', mReveal);
+    mNext.addEventListener('click', function(){
+      mi++;
+      if(mi<mOrder.length) mShow();
+      else {
+        $('mystery-play').hidden=true; mDone.hidden=false;
+        $('mystery-score').textContent='You scored '+mScore+' of '+mMax()+' points. Scoring: a correct guess after 1 clue earns 3 points, after 2 clues earns 2 points, and after 3 clues earns 1 point. A wrong guess earns 0. '+(mScore===mMax()?'A perfect score: every mystery, solved after the first clue.':'Play again and try to guess from fewer clues.');
+        $('mystery-done-h').focus();
+      }
+    });
+    $('mystery-again').addEventListener('click', function(){ mi=0; mScore=0; mOrder=mShuffle(MYSTERY); mShow(); });
+    mShow();
   }
 
   /* ---------- 5. How-to open/close all ---------- */
