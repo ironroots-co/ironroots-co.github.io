@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ir-store="stamps">
 <head>
   <!-- Google tag (gtag.js). Only the live site is measured, so local previews do not inflate GA4. -->
   <script>
@@ -207,7 +207,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/collect/">Collector guides</a> / <a href="/collect/stamps/">Worldwide and vintage postage stamps</a> / Stamp catalog</p>
     <h1 id="catalog">Stamp catalog</h1>
-    <p>Find the stamp your album is missing. Search by country, era, condition or price, then add the ones you like to your list and email it to us. We&rsquo;ll reply to confirm what is still available and what shipping costs before you pay anything.</p>
+    <p>Find the stamp your album is missing. Search by country, era, condition or price, then add the ones you like to your list. Open Cart to see your subtotal and buyer-paid shipping, and check out with the payment buttons. Website-only stamps are ordered by email only.</p>
     <p>Most of these stamps are also sold in our eBay store, so availability can change. New to condition words? Read <a href="/news/stamp-condition-terms.html">stamp condition terms, explained plainly</a>.</p>
     <p class="cat-jumps"><a href="#stamp-list">Your stamp list</a> &middot; <a href="#website-only">Website-Only Stamps (Direct Order)</a></p>
     <aside class="ir-offers" id="customer-offers" aria-labelledby="offers-h">
@@ -266,10 +266,10 @@ body.has-list{padding-bottom:70px;background-color:#141311}
       <h2 id="sl-h" tabindex="-1">Your stamp list</h2>
       <p id="sl-empty">Nothing here yet. Choose <strong>Add to list</strong> beside any stamp above and it will wait here, on this device, until you are ready.</p>
       <div id="sl-full" hidden>
-        <p>Email us the list. We&rsquo;ll confirm which stamps are still available and the shipping cost, and you decide from there. Sending it is a question, not a purchase.</p>
+        <p>Open Cart to see your subtotal and buyer-paid shipping, then check out with the payment buttons. You can still email the list if you want another payment method, and that request must be approved before the order is confirmed or shipped.</p>
         <ul class="sl-items" id="sl-items"></ul>
         <p class="sl-total"><span>Stamps subtotal</span><span id="sl-sum"></span></p>
-        <p class="sl-note">Buyer pays shipping, quoted by email. Stamps are not held until we confirm. No email app on this device? Copy the list and send it to antiqueohio003@outlook.com.</p>
+        <p class="sl-note">Buyer pays shipping. Checkout in the cart includes buyer-paid shipping. No email app on this device? Copy the list and send it to antiqueohio003@outlook.com.</p>
         <div class="btns"><a class="btn btn-red" id="sl-mail" href="mailto:antiqueohio003@outlook.com">Email this list</a> <button type="button" class="btn btn-outline" id="sl-copy">Copy list</button> <button type="button" class="btn btn-outline" id="sl-clear">Clear list</button></div>
               </div>
       <p class="sl-status" id="sl-status" role="status"></p>
@@ -542,5 +542,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
   }).catch(function(){ count.textContent = 'The catalog could not be loaded. Please try again later.'; });
 })();
 </script>
+<!-- ironroots-cart-checkout -->
+<script src="/stamps/checkout-cart.js"></script>
 </body>
 </html>
