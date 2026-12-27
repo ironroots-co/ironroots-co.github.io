@@ -1,68 +1,68 @@
 {
   "_about": "Live eBay auctions shown in the 'Lots Open for Bidding' auction block below the homepage hero on https://ironroots-co.github.io/. Homepage only; links go straight to eBay. Maintained by the weekday 'Iron Roots website catalog sync' routine: edit this file (src/static/data/live-auctions.json), run python3 scripts/build.py, deploy. Remove auctions that sold or ended; the page also hides any auction whose endsAt has passed. Every auction needs an 'image': its primary eBay photo as https://i.ebayimg.com/images/g/<ID>/s-l500.jpg. Get <ID> from the listing's main photo (fetching https://www.ebay.com/itm/<itemId>?nordt=true shows it as 'Page image'). The build warns about any auction without one. 'category' (stamps, matchbooks, cards, antiques, tools, books...) drives the filter tabs. If no auction is live, the block becomes a small 'Browse our eBay Store' strip.",
-  "updatedAt": "2026-12-21T08:35:00-05:00",
+  "updatedAt": "2026-12-26T19:10:06-05:00",
   "storeUrl": "https://www.ebay.com/str/branchingout003",
   "allAuctionsUrl": "https://www.ebay.com/sch/i.html?_ssn=brbra-6783&LH_Auction=1&_sacat=0",
   "auctions": [
-    {
-      "sku": "Lot06",
-      "itemId": "880215898542",
-      "title": "Worldwide Stamp Lot 11 Different Used US Cut Square Japan Olympics -IronRoots",
-      "url": "https://www.ebay.com/itm/880215898542",
-      "startPrice": 4.99,
-      "endsAt": "2026-12-24T20:15:10Z",
-      "category": "stamps",
-      "image": "https://i.ebayimg.com/images/g/zDEAAeSw63trJEIB/s-l500.jpg"
-    },
-    {
-      "sku": "Lot07",
-      "itemId": "880215899933",
-      "title": "Worldwide Stamp Lot 11 Different Mostly Used Canada Fundy Hong Kong -IronRoots",
-      "url": "https://www.ebay.com/itm/880215899933",
-      "startPrice": 4.99,
-      "endsAt": "2026-12-24T20:17:10Z",
-      "category": "stamps",
-      "image": "https://i.ebayimg.com/images/g/lOEAAeSwVqxrJELo/s-l500.jpg"
-    },
-    {
-      "sku": "WAX12-038",
-      "itemId": "880216048060",
-      "title": "Japan 1953 Scott 584 100y Brown Red Cormorant Fishing Unused Hinged -IronRoots",
-      "url": "https://www.ebay.com/itm/880216048060",
-      "startPrice": 4.99,
-      "endsAt": "2026-12-24T21:41:08Z",
-      "category": "stamps",
-      "image": "https://i.ebayimg.com/images/g/og4AAeSwFhprJFa9/s-l500.jpg"
-    },
     {
       "sku": "Top001",
       "itemId": "880224223987",
       "title": "ERROR Pokemon Acerola's Premonition 129/172 Brilliant Stars error -IronRoots",
       "url": "https://www.ebay.com/itm/880224223987",
       "startPrice": 1.99,
-      "endsAt": "2026-12-28T01:31:36Z",
+      "endsAt": "2026-12-28T01:22:47Z",
       "category": "cards",
       "image": "https://i.ebayimg.com/images/g/qrMAAeSwVnJq5-Ub/s-l500.jpg"
     },
     {
-      "sku": "WAX12-011",
-      "itemId": "880216054989",
-      "title": "Germany 1921-22 2 Mark Violet Posthorn Scott 150/177 Mi 171/191 Used -IronRoots",
-      "url": "https://www.ebay.com/itm/880216054989",
+      "sku": "BAG11-0624",
+      "itemId": "880234596111",
+      "title": "Canada 1939 3c Royal Visit Scott 248 on Piece Toronto Cancel Used -IronRoots",
+      "url": "https://www.ebay.com/itm/880234596111",
       "startPrice": 0.99,
-      "endsAt": "2026-12-24T21:49:41Z",
+      "endsAt": "2027-01-01T05:46:24Z",
       "category": "stamps",
-      "image": "https://i.ebayimg.com/images/g/8NkAAeSwgd5rJFdR/s-l500.jpg"
+      "image": "https://i.ebayimg.com/images/g/m0EAAeSwX~FrLgFu/s-l500.jpg"
     },
     {
-      "sku": "WAX12-014",
-      "itemId": "880216067120",
-      "title": "Switzerland 1930 Scott 169 10c Violet William Tell Used Straight Edge -IronRoots",
-      "url": "https://www.ebay.com/itm/880216067120",
-      "startPrice": 0.99,
-      "endsAt": "2026-12-24T21:54:55Z",
+      "sku": "bag33.1-GROUP",
+      "itemId": "880235036054",
+      "title": "China 1949 Liberated Area PLA & 1947 Postal Anniversary Group of 4 Unused",
+      "url": "https://www.ebay.com/itm/880235036054",
+      "startPrice": 14.99,
+      "endsAt": "2027-01-01T10:12:16Z",
       "category": "stamps",
-      "image": "https://i.ebayimg.com/images/g/G7sAAeSw7RVrJFmp/s-l500.jpg"
+      "image": "https://i.ebayimg.com/images/g/vOwAAeSwpsNrLkE~/s-l500.jpg"
+    },
+    {
+      "sku": "bag33.2-GROUP",
+      "itemId": "880235036811",
+      "title": "East China 1949 Shandong, Huaihai & Nanjing Shanghai Liberation Group of 6",
+      "url": "https://www.ebay.com/itm/880235036811",
+      "startPrice": 21.99,
+      "endsAt": "2027-01-01T10:13:37Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/VYsAAeSwjmhrLkGO/s-l500.jpg"
+    },
+    {
+      "sku": "bag33-024",
+      "itemId": "880235037399",
+      "title": "Central China 1949 $290 Brown Wuhan Liberation Star Scott 6L59 Unused",
+      "url": "https://www.ebay.com/itm/880235037399",
+      "startPrice": 9.99,
+      "endsAt": "2027-01-01T10:14:58Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/PoEAAeSw--xrLkHd/s-l500.jpg"
+    },
+    {
+      "sku": "bag33-009+010",
+      "itemId": "880235038103",
+      "title": "South China 1949 Guangzhou Liberation $30 Violet & $50 Carmine Imperforate Pair",
+      "url": "https://www.ebay.com/itm/880235038103",
+      "startPrice": 9.99,
+      "endsAt": "2027-01-01T10:16:31Z",
+      "category": "stamps",
+      "image": "https://i.ebayimg.com/images/g/QmoAAeSwwPhrLkJv/s-l500.jpg"
     }
   ]
 }
