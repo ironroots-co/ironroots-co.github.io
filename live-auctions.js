@@ -77,7 +77,7 @@
     no.appendChild(num);
     no.appendChild(document.createTextNode(' \u00b7 ' + (TYPES[catOf(a)] || 'Lot')));
     body.appendChild(no);
-    body.appendChild(el('span', 'la-title', a.title));
+    body.appendChild(el('span', 'la-title', String(a.title || '').replace(/\s*-IronRoots\s*$/i, '')));
     var figs = el('span', 'la-figs');
     if (a.startPrice != null && money(a.startPrice)) figs.appendChild(fig('Starts at', 'la-price', money(a.startPrice)));
     figs.appendChild(fig('Closes', 'la-close', fmtEnd(a.endsAt)));
