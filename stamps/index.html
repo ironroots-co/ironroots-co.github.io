@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EX2PV6FHRQ"></script>
+  <!-- Google tag (gtag.js). Only the live site is measured, so local previews do not inflate GA4. -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-EX2PV6FHRQ');
+    if (location.hostname === 'ironroots-co.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-EX2PV6FHRQ';
+      document.head.appendChild(ga);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function gtag(){dataLayer.push(arguments);};
+      gtag('js', new Date());
+      gtag('config', 'G-EX2PV6FHRQ');
+    }
   </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stamp Catalog: Browse by Country, Era and Condition | Iron Roots &amp; Co.</title>
-<meta name="description" content="Browse Iron Roots &amp; Co. stamps by country, era, condition and price. Build a list as you go and email it to us, or shop our eBay store.">
+<meta name="description" content="Browse Iron Roots &amp; Co. stamps by country, era, condition and price. Build a list as you go and email it to us to order direct.">
 <link rel="canonical" href="https://ironroots-co.github.io/stamps/">
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -22,7 +27,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Iron Roots &amp; Co.">
 <meta property="og:title" content="Stamp Catalog: Browse by Country, Era and Condition | Iron Roots &amp; Co.">
-<meta property="og:description" content="Browse Iron Roots &amp; Co. stamps by country, era, condition and price. Build a list as you go and email it to us, or shop our eBay store.">
+<meta property="og:description" content="Browse Iron Roots &amp; Co. stamps by country, era, condition and price. Build a list as you go and email it to us to order direct.">
 <meta property="og:url" content="https://ironroots-co.github.io/stamps/">
 <meta property="og:image" content="https://ironroots-co.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -67,7 +72,7 @@
  "@type": "WebPage",
  "name": "Stamp Catalog",
  "url": "https://ironroots-co.github.io/stamps/",
- "description": "Browse Iron Roots & Co. stamps by country, era, condition and price. Build a list as you go and email it to us, or shop our eBay store.",
+ "description": "Browse Iron Roots & Co. stamps by country, era, condition and price. Build a list as you go and email it to us to order direct.",
  "isPartOf": {
   "@type": "WebSite",
   "name": "Iron Roots & Co.",
@@ -172,7 +177,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
       </span>
     </a>
     <div class="top-actions">
-      <a class="top-cta" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Shop stamps<span class="sr"> (opens in a new tab)</span></a>
+      <a class="top-cta" href="/stamps/">Shop stamps</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">Menu</button>
     </div>
   </div>
@@ -191,7 +196,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
         <li class="nav-keep"><a href="/learn/">Learn</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/valuations/">Valuations</a></li>
-        <li class="nav-cta-mobile"><a class="nav-cta" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Shop stamps<span class="sr"> (opens in a new tab)</span></a></li>
+        <li class="nav-cta-mobile"><a class="nav-cta" href="/stamps/">Shop stamps</a></li>
       </ul>
     </nav>
     </div>
@@ -306,7 +311,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
     <aside class="post-cta">
       <h2>Prefer eBay checkout?</h2>
       <p>Most of the catalog is in the Iron Roots &amp; Co. eBay store. Search the store by the stamp title. Shipping is calculated by eBay at checkout.</p>
-      <div class="btns"><a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a> <a class="btn btn-outline" href="/collect/stamps/">Stamp guide</a></div>
+      <div class="btns"><a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a> <a class="btn btn-outline" href="/collect/stamps/">Stamp guide</a></div>
     </aside>
   </div>
 </article>
@@ -318,7 +323,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
       <h2>Find something worth keeping</h2>
       <p>New finds land often. Browse our eBay store for stamps, matchbooks, cards and more.</p>
       <div class="btns">
-        <a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a>
+        <a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a>
       </div>
     </div>
     <div class="foot-grid">
@@ -329,16 +334,16 @@ body.has-list{padding-bottom:70px;background-color:#141311}
       <div>
         <h2 class="foot-h">Shop</h2>
         <ul>
-          <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener noreferrer" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
         </ul>
       </div>
       <div>
         <h2 class="foot-h">Follow</h2>
         <ul>
-          <li><a href="https://www.youtube.com/@Branchingout003" rel="noopener" target="_blank">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.pinterest.com/ironrootskitchen/" rel="noopener" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.tiktok.com/@nomissclipz25" rel="noopener" target="_blank">TikTok<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/@Branchingout003" rel="noopener noreferrer" target="_blank">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.pinterest.com/ironrootskitchen/" rel="noopener noreferrer" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.tiktok.com/@nomissclipz25" rel="noopener noreferrer" target="_blank">TikTok<span class="sr"> (opens in a new tab)</span></a></li>
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>

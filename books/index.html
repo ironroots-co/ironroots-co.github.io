@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EX2PV6FHRQ"></script>
+  <!-- Google tag (gtag.js). Only the live site is measured, so local previews do not inflate GA4. -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-EX2PV6FHRQ');
+    if (location.hostname === 'ironroots-co.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-EX2PV6FHRQ';
+      document.head.appendChild(ga);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function gtag(){dataLayer.push(arguments);};
+      gtag('js', new Date());
+      gtag('config', 'G-EX2PV6FHRQ');
+    }
   </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paperback cookbooks | Iron Roots &amp; Co.</title>
-<meta name="description" content="Heirloom Desserts paperback cookbooks from Iron Roots Kitchen: Cakes &amp; Frostings, The Cookie Jar, and Pies, Cobblers &amp; Pastries. Paperback ordering opens soon. Digital Heirloom Collection cookbooks, including Sunday Dinner, are $17.99 on Patreon.">
+<meta name="description" content="Heirloom Desserts cookbooks from Iron Roots Kitchen: cakes and frostings, cookies, and pies. Paperback ordering opens soon.">
 <link rel="canonical" href="https://ironroots-co.github.io/books/">
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -22,7 +27,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Iron Roots &amp; Co.">
 <meta property="og:title" content="Paperback cookbooks | Iron Roots &amp; Co.">
-<meta property="og:description" content="Heirloom Desserts paperback cookbooks from Iron Roots Kitchen: Cakes &amp; Frostings, The Cookie Jar, and Pies, Cobblers &amp; Pastries. Paperback ordering opens soon. Digital Heirloom Collection cookbooks, including Sunday Dinner, are $17.99 on Patreon.">
+<meta property="og:description" content="Heirloom Desserts cookbooks from Iron Roots Kitchen: cakes and frostings, cookies, and pies. Paperback ordering opens soon.">
 <meta property="og:url" content="https://ironroots-co.github.io/books/">
 <meta property="og:image" content="https://ironroots-co.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -257,7 +262,7 @@
       </span>
     </a>
     <div class="top-actions">
-      <a class="top-cta" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Shop stamps<span class="sr"> (opens in a new tab)</span></a>
+      <a class="top-cta" href="/stamps/">Shop stamps</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">Menu</button>
     </div>
   </div>
@@ -276,7 +281,7 @@
         <li class="nav-keep"><a href="/learn/">Learn</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/valuations/">Valuations</a></li>
-        <li class="nav-cta-mobile"><a class="nav-cta" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Shop stamps<span class="sr"> (opens in a new tab)</span></a></li>
+        <li class="nav-cta-mobile"><a class="nav-cta" href="/stamps/">Shop stamps</a></li>
       </ul>
     </nav>
     </div>
@@ -304,7 +309,7 @@
   <div class="wrap">
     <p class="kicker">Iron Roots Kitchen</p>
     <h2 id="paperbacks-h">Heirloom Desserts paperbacks</h2>
-    <p class="intro">The three-book Heirloom Desserts series, in paperback, $27.49 each plus shipping. Checkout is on PayPal, which asks for your shipping address. Your card and PayPal details are entered on PayPal, never on this site. The digital editions are $19.99 each on <a href="https://www.patreon.com/IronRootsKitchen" rel="noopener" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a>.</p>
+    <p class="intro">The three-book Heirloom Desserts series, in paperback, $27.49 each plus shipping. Checkout is on PayPal, which asks for your shipping address. Your card and PayPal details are entered on PayPal, never on this site. The digital editions are $19.99 each on <a href="https://www.patreon.com/IronRootsKitchen" rel="noopener noreferrer" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a>.</p>
     <p id="pb-thanks" class="pb-thanks" role="status" hidden>Thank you for your order! PayPal will email you a receipt.</p>
     <div class="book-grid">
       <article class="book-card" id="book-cakes-and-frostings">
@@ -323,7 +328,7 @@
           <h3>The Cookie Jar</h3>
           <p>Seventy-six heirloom cookie recipes, hand-curated by Iron Roots Kitchen.</p>
           <div class="pb-order" id="paperback-the-cookie-jar" data-book="the-cookie-jar" data-name="The Cookie Jar" data-sku="PB-COOKIE-JAR"><p class="pb-label">Paperback edition</p><p class="pb-price"><strong class="pb-amount">$27.49</strong> <span class="pb-ship"></span></p><p class="pb-us">Ships within the US only.</p><div class="pb-status" aria-live="polite"></div><form class="pb-form" method="post"><button class="btn btn-red pb-btn" type="submit" disabled aria-disabled="true">Paperback ordering opens soon</button></form></div>
-          <div class="amz-also"><p class="amz-label">Also sold on Amazon</p><a class="btn btn-amz" href="https://www.amazon.com/dp/B0HV16BY64" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: The Cookie Jar (opens in a new tab)</span></a></div>
+          <div class="amz-also"><p class="amz-label">Also sold on Amazon</p><a class="btn btn-amz" href="https://www.amazon.com/dp/B0HV16BY64" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: The Cookie Jar (opens in a new tab)</span></a></div>
         </div>
       </article>
       <article class="book-card" id="book-pies-cobblers-and-pastries">
@@ -333,11 +338,11 @@
           <h3>Pies, Cobblers &amp; Pastries</h3>
           <p>Seventy-three heirloom pie, cobbler and pastry recipes, hand-curated by Iron Roots Kitchen.</p>
           <div class="pb-order" id="paperback-pies-cobblers-and-pastries" data-book="pies-cobblers-and-pastries" data-name="Pies, Cobblers &amp; Pastries" data-sku="PB-PIES-COBBLERS-PASTRIES"><p class="pb-label">Paperback edition</p><p class="pb-price"><strong class="pb-amount">$27.49</strong> <span class="pb-ship"></span></p><p class="pb-us">Ships within the US only.</p><div class="pb-status" aria-live="polite"></div><form class="pb-form" method="post"><button class="btn btn-red pb-btn" type="submit" disabled aria-disabled="true">Paperback ordering opens soon</button></form></div>
-          <div class="amz-also"><p class="amz-label">Also sold on Amazon</p><a class="btn btn-amz" href="https://www.amazon.com/dp/B0HV1Z28FF" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Pies, Cobblers &amp; Pastries (opens in a new tab)</span></a></div>
+          <div class="amz-also"><p class="amz-label">Also sold on Amazon</p><a class="btn btn-amz" href="https://www.amazon.com/dp/B0HV1Z28FF" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Pies, Cobblers &amp; Pastries (opens in a new tab)</span></a></div>
         </div>
       </article>
     </div>
-    <p class="amz-series">Both books are also listed together on the <a href="https://www.amazon.com/dp/B0HTSSM4P1" rel="noopener" target="_blank">Heirloom Desserts series page on Amazon<span class="sr"> (opens in a new tab)</span></a>.</p>
+    <p class="amz-series">Both books are also listed together on the <a href="https://www.amazon.com/dp/B0HTSSM4P1" rel="noopener noreferrer" target="_blank">Heirloom Desserts series page on Amazon<span class="sr"> (opens in a new tab)</span></a>.</p>
   </div>
 </section>
 <section class="band band-paper" id="heirloom-collection" aria-labelledby="heirloom-collection-h">
@@ -353,7 +358,7 @@
           <h3>The Welcome Table</h3>
           <p>Fifty-four heirloom recipe cards, a best-of sampler with a little of every course: breads, appetizers, soups and stews, salads, mains, sides, sweets, and beverages. Founder Edition.</p>
           <p class="dig-price"><strong>$17.99</strong> &middot; Instant download</p>
-          <a class="btn btn-outline" href="https://www.patreon.com/IronRootsKitchen/posts/welcome-table-i-176977747" rel="noopener" target="_blank">Get Volume I on Patreon<span class="sr"> (opens in a new tab)</span></a>
+          <a class="btn btn-outline" href="https://www.patreon.com/IronRootsKitchen/posts/welcome-table-i-176977747" rel="noopener noreferrer" target="_blank">Get Volume I on Patreon<span class="sr"> (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="dig-card" id="book-sunday-dinner">
@@ -383,7 +388,7 @@
           <h3>Heirloom Collection: Vol. I &amp; II Bundle</h3>
           <p>The Welcome Table and Sunday Dinner together: 109 two-sided heirloom recipe cards. Volume I is a best-of sampler of every course, and Volume II is built around the Sunday dinner spread.</p>
           <p class="bundle-price"><strong>$29.99</strong> <span class="bundle-was">normally <s>$35.98</s></span> <span>&middot; Instant download</span></p>
-          <a class="btn btn-red" href="https://www.patreon.com/IronRootsKitchen/posts/heirloom-vol-i-2-178107998" rel="noopener" target="_blank">Get the bundle on Patreon<span class="sr">: Heirloom Collection Vol. I &amp; II (opens in a new tab)</span></a>
+          <a class="btn btn-red" href="https://www.patreon.com/IronRootsKitchen/posts/heirloom-vol-i-2-178107998" rel="noopener noreferrer" target="_blank">Get the bundle on Patreon<span class="sr">: Heirloom Collection Vol. I &amp; II (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="bundle-card" id="bundle-heirloom-desserts">
@@ -393,7 +398,7 @@
           <h3>Heirloom Desserts 2-Book Bundle</h3>
           <p>The Cookie Jar and Pies, Cobblers &amp; Pastries together: 149 heirloom dessert recipes, covering cookies, pies, cobblers, and pastries.</p>
           <p class="bundle-price"><strong>$33.99</strong> <span class="bundle-was">normally <s>$39.98</s></span> <span>&middot; Instant download</span></p>
-          <a class="btn btn-red" href="https://www.patreon.com/IronRootsKitchen/posts/heirloom-2-book-178108756" rel="noopener" target="_blank">Get the bundle on Patreon<span class="sr">: Heirloom Desserts 2-Book Bundle (opens in a new tab)</span></a>
+          <a class="btn btn-red" href="https://www.patreon.com/IronRootsKitchen/posts/heirloom-2-book-178108756" rel="noopener noreferrer" target="_blank">Get the bundle on Patreon<span class="sr">: Heirloom Desserts 2-Book Bundle (opens in a new tab)</span></a>
         </div>
       </article>
     </div>
@@ -410,7 +415,7 @@
         <div class="amz-body">
           <h3>Christmas Activity Book for Kids Ages 6-10: 116 Holiday Puzzles: Word Searches, Mazes, Secret Codes, Spot the Difference, Games, and Gift Tags</h3>
           <p class="amz-price">Paperback <strong>$11.89</strong></p>
-          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HS27BGYG" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Christmas Activity Book for Kids Ages 6-10: 116 Holiday Puzzles: Word Searches, Mazes, Secret Codes, Spot the Difference, Games, and Gift Tags (opens in a new tab)</span></a>
+          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HS27BGYG" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Christmas Activity Book for Kids Ages 6-10: 116 Holiday Puzzles: Word Searches, Mazes, Secret Codes, Spot the Difference, Games, and Gift Tags (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="amz-card">
@@ -418,7 +423,7 @@
         <div class="amz-body">
           <h3>Valentine&#8217;s Day Activity Book for Kids Ages 6-10: 116 Puzzles: Word Searches, Mazes, Secret Codes, Spot the Difference, and Kindness Notes to Share</h3>
           <p class="amz-price">Paperback <strong>$11.89</strong></p>
-          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HSXJRTPS" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Valentine&#8217;s Day Activity Book for Kids Ages 6-10: 116 Puzzles: Word Searches, Mazes, Secret Codes, Spot the Difference, and Kindness Notes to Share (opens in a new tab)</span></a>
+          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HSXJRTPS" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Valentine&#8217;s Day Activity Book for Kids Ages 6-10: 116 Puzzles: Word Searches, Mazes, Secret Codes, Spot the Difference, and Kindness Notes to Share (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="amz-card">
@@ -426,7 +431,7 @@
         <div class="amz-body">
           <h3>Color King Aquatics: A Coloring Book for Ages 8-14</h3>
           <p class="amz-price">Paperback <strong>$12.49</strong></p>
-          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HS2VCRVB" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Color King Aquatics: A Coloring Book for Ages 8-14 (opens in a new tab)</span></a>
+          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HS2VCRVB" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Color King Aquatics: A Coloring Book for Ages 8-14 (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="amz-card">
@@ -434,21 +439,21 @@
         <div class="amz-body">
           <h3>Abstract Minds: A Pocket-Size Coloring Book</h3>
           <p class="amz-price">Paperback <strong>$10.89</strong></p>
-          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HRPDPSR5" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Abstract Minds: A Pocket-Size Coloring Book (opens in a new tab)</span></a>
+          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HRPDPSR5" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Abstract Minds: A Pocket-Size Coloring Book (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="amz-card">
         <div class="amz-cover"><img src="/img/book-heirloom-recipe-keeper.webp" alt="Front cover of Grandma&#8217;s Heirloom Recipe Keeper" width="600" height="906" loading="lazy" decoding="async"></div>
         <div class="amz-body">
           <h3>Grandma&#8217;s Heirloom Recipe Keeper: A Family Cookbook to Fill In, with 80 Vintage Recipe Cards, Old Can Sizes, Kitchen Equivalents &amp; Old-Fashioned Ingredient Swaps</h3>
-          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HSXJTTW3" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Grandma&#8217;s Heirloom Recipe Keeper: A Family Cookbook to Fill In, with 80 Vintage Recipe Cards, Old Can Sizes, Kitchen Equivalents &amp; Old-Fashioned Ingredient Swaps (opens in a new tab)</span></a>
+          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HSXJTTW3" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Grandma&#8217;s Heirloom Recipe Keeper: A Family Cookbook to Fill In, with 80 Vintage Recipe Cards, Old Can Sizes, Kitchen Equivalents &amp; Old-Fashioned Ingredient Swaps (opens in a new tab)</span></a>
         </div>
       </article>
       <article class="amz-card">
         <div class="amz-cover"><img src="/img/book-large-print-word-search.webp" alt="Front cover of Large Print Word Search for Seniors, Volume 1" width="600" height="776" loading="lazy" decoding="async"></div>
         <div class="amz-body">
           <h3>Large Print Word Search for Seniors, Volume 1: 35 Easy-to-Read Puzzles About Gardening, Birds, Cooking, Americana, Classic Cars, and Nostalgia, with Big Print Grids and a Full Answer Key</h3>
-          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HT7S3G8R" rel="noopener" target="_blank">Find it on Amazon<span class="sr">: Large Print Word Search for Seniors, Volume 1: 35 Easy-to-Read Puzzles About Gardening, Birds, Cooking, Americana, Classic Cars, and Nostalgia, with Big Print Grids and a Full Answer Key (opens in a new tab)</span></a>
+          <a class="btn btn-amz" href="https://www.amazon.com/dp/B0HT7S3G8R" rel="noopener noreferrer" target="_blank">Find it on Amazon<span class="sr">: Large Print Word Search for Seniors, Volume 1: 35 Easy-to-Read Puzzles About Gardening, Birds, Cooking, Americana, Classic Cars, and Nostalgia, with Big Print Grids and a Full Answer Key (opens in a new tab)</span></a>
         </div>
       </article>
     </div>
@@ -465,7 +470,7 @@
       <h2>Find something worth keeping</h2>
       <p>New finds land often. Browse our eBay store for stamps, matchbooks, cards and more.</p>
       <div class="btns">
-        <a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a>
+        <a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a>
       </div>
     </div>
     <div class="foot-grid">
@@ -476,16 +481,16 @@
       <div>
         <h2 class="foot-h">Shop</h2>
         <ul>
-          <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener noreferrer" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
         </ul>
       </div>
       <div>
         <h2 class="foot-h">Follow</h2>
         <ul>
-          <li><a href="https://www.youtube.com/@Branchingout003" rel="noopener" target="_blank">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.pinterest.com/ironrootskitchen/" rel="noopener" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.tiktok.com/@nomissclipz25" rel="noopener" target="_blank">TikTok<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/@Branchingout003" rel="noopener noreferrer" target="_blank">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.pinterest.com/ironrootskitchen/" rel="noopener noreferrer" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.tiktok.com/@nomissclipz25" rel="noopener noreferrer" target="_blank">TikTok<span class="sr"> (opens in a new tab)</span></a></li>
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>

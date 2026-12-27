@@ -1,13 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EX2PV6FHRQ"></script>
+  <!-- Google tag (gtag.js). Only the live site is measured, so local previews do not inflate GA4. -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-EX2PV6FHRQ');
+    if (location.hostname === 'ironroots-co.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-EX2PV6FHRQ';
+      document.head.appendChild(ga);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function gtag(){dataLayer.push(arguments);};
+      gtag('js', new Date());
+      gtag('config', 'G-EX2PV6FHRQ');
+    }
   </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -107,7 +112,7 @@
       </span>
     </a>
     <div class="top-actions">
-      <a class="top-cta" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Shop stamps<span class="sr"> (opens in a new tab)</span></a>
+      <a class="top-cta" href="/stamps/">Shop stamps</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">Menu</button>
     </div>
   </div>
@@ -126,7 +131,7 @@
         <li class="nav-keep"><a href="/learn/">Learn</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/valuations/">Valuations</a></li>
-        <li class="nav-cta-mobile"><a class="nav-cta" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Shop stamps<span class="sr"> (opens in a new tab)</span></a></li>
+        <li class="nav-cta-mobile"><a class="nav-cta" href="/stamps/">Shop stamps</a></li>
       </ul>
     </nav>
     </div>
@@ -159,13 +164,13 @@
     <aside class="post-cta">
       <h2>Looking for stamps?</h2>
       <p>Search our stamp catalog by country, era and condition, or go straight to the photos in our eBay store.</p>
-      <div class="btns"><a class="btn btn-red" href="/stamps/">Search the stamp catalog</a><a class="btn btn-outline" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a></div>
+      <div class="btns"><a class="btn btn-red" href="/stamps/">Search the stamp catalog</a><a class="btn btn-outline" href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a></div>
     </aside>
     <div class="share" role="group" aria-label="Share this page">
       <span class="share-label">Share:</span>
-      <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html&amp;text=The%20country%20names%20printed%20on%20stamps" rel="noopener" target="_blank">X<span class="sr"> (opens in a new tab)</span></a>
-      <a class="share-btn" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html&amp;description=The%20country%20names%20printed%20on%20stamps" rel="noopener" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a>
-      <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html&amp;title=The%20country%20names%20printed%20on%20stamps" rel="noopener" target="_blank">Reddit<span class="sr"> (opens in a new tab)</span></a>
+      <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html&amp;text=The%20country%20names%20printed%20on%20stamps" rel="noopener noreferrer" target="_blank">X<span class="sr"> (opens in a new tab)</span></a>
+      <a class="share-btn" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html&amp;description=The%20country%20names%20printed%20on%20stamps" rel="noopener noreferrer" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a>
+      <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html&amp;title=The%20country%20names%20printed%20on%20stamps" rel="noopener noreferrer" target="_blank">Reddit<span class="sr"> (opens in a new tab)</span></a>
       <a class="share-btn" href="mailto:?subject=The%20country%20names%20printed%20on%20stamps&amp;body=https%3A%2F%2Fironroots-co.github.io%2Fnews%2Fcountry-names-on-stamps.html">Email</a>
     </div>
   </div>
@@ -177,7 +182,7 @@
       <h2>Find something worth keeping</h2>
       <p>New finds land often. Browse our eBay store for stamps, matchbooks, cards and more.</p>
       <div class="btns">
-        <a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a>
+        <a class="btn btn-red" href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">Browse the eBay store<span class="sr"> (opens in a new tab)</span></a>
       </div>
     </div>
     <div class="foot-grid">
@@ -188,16 +193,16 @@
       <div>
         <h2 class="foot-h">Shop</h2>
         <ul>
-          <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener noreferrer" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
         </ul>
       </div>
       <div>
         <h2 class="foot-h">Follow</h2>
         <ul>
-          <li><a href="https://www.youtube.com/@Branchingout003" rel="noopener" target="_blank">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.pinterest.com/ironrootskitchen/" rel="noopener" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.tiktok.com/@nomissclipz25" rel="noopener" target="_blank">TikTok<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/@Branchingout003" rel="noopener noreferrer" target="_blank">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.pinterest.com/ironrootskitchen/" rel="noopener noreferrer" target="_blank">Pinterest<span class="sr"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.tiktok.com/@nomissclipz25" rel="noopener noreferrer" target="_blank">TikTok<span class="sr"> (opens in a new tab)</span></a></li>
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
