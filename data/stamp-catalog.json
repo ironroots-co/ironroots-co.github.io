@@ -275,8 +275,18 @@
    "price": "1.79"
   },
   {
+   "sku": "WAX12-103",
+   "title": "Austria 1867-84 5kr Red Emperor Franz Joseph Used Hinged",
+   "country": "Austria",
+   "year": "1867-84",
+   "era": "Before 1900",
+   "condition": "Used",
+   "conditionGroup": "Used",
+   "price": "1.79"
+  },
+  {
    "sku": "WAX12-080",
-   "title": "Austria 15 Kronen Brown Deutschosterreich Eagle Used",
+   "title": "Austria 1 Krone Brown Deutschosterreich Eagle Used Hinged",
    "country": "Austria",
    "year": "",
    "era": "Year not listed",
@@ -1016,12 +1026,12 @@
   },
   {
    "sku": "WAX12-081",
-   "title": "Canada 1c Green King George V Admiral Unused Hinged",
+   "title": "Canada 1932 1c Green King George V Medallion Scott 195 Used Hinged",
    "country": "Canada",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
+   "year": "1932",
+   "era": "1900-1939",
+   "condition": "Used",
+   "conditionGroup": "Used",
    "price": "4.49"
   },
   {
@@ -1576,7 +1586,7 @@
   },
   {
    "sku": "BAG11-0710",
-   "title": "China Sun Yat Sen Orange Definitive with 1946 Dated Cancel Used",
+   "title": "China 1c Orange Martyr Chen Ying-shih Martyrs Issue Used",
    "country": "China",
    "year": "1946",
    "era": "1940-1969",
@@ -1866,7 +1876,7 @@
   },
   {
    "sku": "WAX12-092",
-   "title": "Czechoslovakia 40h Brown Milan Stefanik Definitive Used",
+   "title": "Czechoslovakia 20 Kcs Brown Milan Stefanik Brno Cancel Used Hinged",
    "country": "Czechoslovakia",
    "year": "",
    "era": "Year not listed",
@@ -2186,7 +2196,7 @@
   },
   {
    "sku": "Wax14-037",
-   "title": "Egypt 1956 10m Suez Canal Nationalization Scott 392 Unused No Gum",
+   "title": "Egypt 1956 10m Suez Canal Nationalization Scott 386 Unused No Gum",
    "country": "Egypt",
    "year": "",
    "era": "Year not listed",
@@ -2286,10 +2296,10 @@
   },
   {
    "sku": "MB01-019",
-   "title": "France 5f Arms of Lille Coat of Arms Used",
+   "title": "France 1958 5f Arms of Lille Coat of Arms Scott 902 Used",
    "country": "France",
-   "year": "",
-   "era": "Year not listed",
+   "year": "1958",
+   "era": "1940-1969",
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
@@ -2356,10 +2366,10 @@
   },
   {
    "sku": "MB01-029",
-   "title": "France 25f Marianne de Muller Red Used",
+   "title": "France 1959 25f Red Marianne de Muller Scott 756 Used",
    "country": "France",
-   "year": "",
-   "era": "Year not listed",
+   "year": "1959",
+   "era": "1940-1969",
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
@@ -2396,10 +2406,10 @@
   },
   {
    "sku": "MB01-036",
-   "title": "France 5f Arms of Saintonge Coat of Arms Used",
+   "title": "France 1954 5f Arms of Saintonge Coat of Arms Scott 739 Used",
    "country": "France",
-   "year": "",
-   "era": "Year not listed",
+   "year": "1954",
+   "era": "1940-1969",
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
@@ -2746,7 +2756,7 @@
   },
   {
    "sku": "MB01-030",
-   "title": "France 1960 0.25 Marianne de Decaris Red Used",
+   "title": "France 1960 25c Marianne de Decaris Scott 968 Used",
    "country": "France",
    "year": "1960",
    "era": "1940-1969",
@@ -3716,10 +3726,10 @@
   },
   {
    "sku": "WAX12-096",
-   "title": "Hungary 10f Green Petofi Portrait Definitive Used",
+   "title": "Hungary 1932 10f Istvan Szechenyi Scott 472 Used Hinged",
    "country": "Hungary",
-   "year": "",
-   "era": "Year not listed",
+   "year": "1932",
+   "era": "1900-1939",
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
@@ -3776,7 +3786,7 @@
   },
   {
    "sku": "BAG22-1135",
-   "title": "Hungary 1918 4f Slate Harvesters Magyar Kir Posta Scott 106 Unused",
+   "title": "Hungary 1918 4f Slate Harvesters Magyar Kir Posta Scott 110 Unused",
    "country": "Hungary",
    "year": "1918",
    "era": "1900-1939",
@@ -3866,7 +3876,7 @@
   },
   {
    "sku": "BAG11-0704",
-   "title": "India 20p Brown SERVICE Asoka Lion Capital Official Pair Used",
+   "title": "India 20p Brown SERVICE Asoka Lion Capital Official Pair Used Folds",
    "country": "India",
    "year": "",
    "era": "Year not listed",
@@ -4056,12 +4066,12 @@
   },
   {
    "sku": "WB23-046",
-   "title": "India 1966 Re 1 Mediaeval Sculpture Definitive Scott 419 Unused",
+   "title": "India 1966 Re 1 Mediaeval Sculpture Definitive Scott 419 Used",
    "country": "India",
    "year": "1966",
    "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
+   "condition": "Used",
+   "conditionGroup": "Used",
    "price": "4.99"
   },
   {
@@ -4506,7 +4516,7 @@
   },
   {
    "sku": "bag16-038",
-   "title": "Jamaica 1d Carmine King George V Postage Revenue Used",
+   "title": "Jamaica 1929 1d Carmine King George V Postage Revenue Scott 103 Used",
    "country": "Jamaica",
    "year": "1929",
    "era": "1900-1939",
@@ -4896,7 +4906,7 @@
   },
   {
    "sku": "bag16-005",
-   "title": "Liechtenstein 1984 Europa CEPT 25th Anniversary Bridge 80rp Stamp MNH",
+   "title": "Liechtenstein 1984 Europa CEPT Bridge 80rp Stamp Scott 780 MNH",
    "country": "Liechtenstein",
    "year": "1984",
    "era": "1970-1999",
@@ -5086,7 +5096,7 @@
   },
   {
    "sku": "BAG11-0709",
-   "title": "Manchukuo 1936 1f Red Brown State Council Building Selvage Unused",
+   "title": "Manchukuo 1936 1f Red Brown State Council Building Creased Unused",
    "country": "Manchukuo",
    "year": "1936",
    "era": "1900-1939",
@@ -5156,7 +5166,7 @@
   },
   {
    "sku": "Hangtime01-058",
-   "title": "Mexico Used Stamp",
+   "title": "Mexico 1930s 2c Green Tehuana Indian Woman Definitive Used",
    "country": "Mexico",
    "year": "",
    "era": "Year not listed",
@@ -5406,17 +5416,7 @@
   },
   {
    "sku": "WAX12-094",
-   "title": "Netherlands 5c Green Flying Dove Peace Definitive Used",
-   "country": "Netherlands",
-   "year": "",
-   "era": "Year not listed",
-   "condition": "Used",
-   "conditionGroup": "Used",
-   "price": "1.79"
-  },
-  {
-   "sku": "WAX12-103",
-   "title": "Netherlands 7 1/2c Orange Queen Wilhelmina Used Hinged",
+   "title": "Netherlands 1 1/2c Gray Flying Dove Definitive Used Hinged",
    "country": "Netherlands",
    "year": "",
    "era": "Year not listed",
@@ -5446,9 +5446,9 @@
   },
   {
    "sku": "WAX12-119",
-   "title": "Netherlands 1899 1c Green Numeral Definitive Scott 56 Used",
+   "title": "Netherlands 1876 1c Green Numeral Scott 35 Used",
    "country": "Netherlands",
-   "year": "1899",
+   "year": "1876",
    "era": "Before 1900",
    "condition": "Used",
    "conditionGroup": "Used",
@@ -5626,7 +5626,7 @@
   },
   {
    "sku": "MB01-006",
-   "title": "Netherlands 1950 10c Janus Dousa Leiden University Used",
+   "title": "Netherlands 1950 10c Janus Dousa Leiden University Scott 328 Used",
    "country": "Netherlands",
    "year": "1950",
    "era": "1940-1969",
@@ -5756,7 +5756,7 @@
   },
   {
    "sku": "WAX12-078",
-   "title": "New Zealand 2d Brown King George V Surcharge Used Dunedin Cancel",
+   "title": "New Zealand 2d Surcharge on Brown King George VI Used Hinged",
    "country": "New Zealand",
    "year": "",
    "era": "Year not listed",
@@ -7046,7 +7046,7 @@
   },
   {
    "sku": "WAX12-102",
-   "title": "Trinidad and Tobago 4c Red KGVI Discovery of Asphalt Lake Used",
+   "title": "Trinidad and Tobago 4c Red KGVI Memorial Park Used",
    "country": "Trinidad and Tobago",
    "year": "",
    "era": "Year not listed",
@@ -7446,9 +7446,9 @@
   },
   {
    "sku": "Hangtime01-061",
-   "title": "US 1c Green Franklin Washington-Franklin Perf 12 Used Wavy Cancel",
+   "title": "US 1912 1c Green George Washington Perf 12 Used Wavy Cancel",
    "country": "United States",
-   "year": "1908-1914",
+   "year": "1912",
    "era": "1900-1939",
    "condition": "Used",
    "conditionGroup": "Used",
@@ -7476,7 +7476,7 @@
   },
   {
    "sku": "yellow04-01",
-   "title": "US 1c Franklin Green Used Faulty",
+   "title": "US 1917 1c Franklin Green Used Faulty",
    "country": "United States",
    "year": "1917",
    "era": "1900-1939",
