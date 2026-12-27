@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26",
- "source": "Iron Roots master stamp inventory (synced Dec 26, 2026)",
+ "generated": "2026-12-27",
+ "source": "Iron Roots master stamp inventory (synced Dec 27, 2026)",
  "count": 892,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
@@ -166,7 +166,7 @@
   },
   {
    "sku": "wax01-03",
-   "title": "Australia 1945 Gloucester 2½d Scott 209 Used",
+   "title": "Australia 1945 Gloucester 2½d Scott 197 Used",
    "country": "Australia",
    "year": "1945",
    "era": "1940-1969",
@@ -176,7 +176,7 @@
   },
   {
    "sku": "wax01-02",
-   "title": "Australia 1946 Peace 2½d Scarlet Scott 213 Used",
+   "title": "Australia 1946 Peace 2½d Scarlet Scott 200 Used",
    "country": "Australia",
    "year": "1946",
    "era": "1940-1969",
@@ -676,12 +676,12 @@
   },
   {
    "sku": "WB23-040",
-   "title": "British Guiana 1934 3c Alluvial Gold Mining Postage Revenue Unused",
+   "title": "British Guiana 1934 3c Alluvial Gold Mining Postage Revenue Used",
    "country": "British Guiana",
    "year": "1934",
    "era": "1900-1939",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
+   "condition": "Used",
+   "conditionGroup": "Used",
    "price": "3.99"
   },
   {
@@ -3326,7 +3326,7 @@
   },
   {
    "sku": "WAX08-027",
-   "title": "Great Britain 1966 4d World Cup Football Scott 459 Used",
+   "title": "Great Britain 1966 4d World Cup Football Scott 458 Used",
    "country": "Great Britain",
    "year": "1966",
    "era": "1940-1969",
@@ -3876,10 +3876,10 @@
   },
   {
    "sku": "WAX08-006",
-   "title": "India 50p Rock Painting Deer Definitive Used",
+   "title": "India 1975 50p Flying Crane Bird Definitive Used",
    "country": "India",
-   "year": "",
-   "era": "Year not listed",
+   "year": "1975",
+   "era": "1970-1999",
    "condition": "Used",
    "conditionGroup": "Used",
    "price": "1.79"
@@ -5706,12 +5706,12 @@
   },
   {
    "sku": "WB23-015",
-   "title": "Netherlands 1972 35c Queen Juliana Regina Blue Unused",
+   "title": "Netherlands 1972 35c Queen Juliana Regina Blue Used",
    "country": "Netherlands",
    "year": "1972",
    "era": "1970-1999",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
+   "condition": "Used",
+   "conditionGroup": "Used",
    "price": "1.99"
   },
   {
@@ -6446,12 +6446,12 @@
   },
   {
    "sku": "WB23-010",
-   "title": "Romania 1971 6 Lei Postal Ministry Building Definitive Unused",
+   "title": "Romania 1971 6 Lei Postal Ministry Building Definitive Used",
    "country": "Romania",
    "year": "1971",
    "era": "1970-1999",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
+   "condition": "Used",
+   "conditionGroup": "Used",
    "price": "1.99"
   },
   {
@@ -7386,7 +7386,7 @@
   },
   {
    "sku": "Wax14-039",
-   "title": "US 1967 5c Blue Black Plan for Better Cities Scott 1332 Used",
+   "title": "US 1967 5c Blue Black Plan for Better Cities Scott 1333 Used",
    "country": "United States",
    "year": "",
    "era": "Year not listed",
@@ -7766,9 +7766,9 @@
   },
   {
    "sku": "HANGMAN70-0001",
-   "title": "US Scott 933 1945 5c FDR Four Freedoms Block of 4 MNH Mint OG",
+   "title": "US 1946 5c FDR Roosevelt Four Freedoms Block of 4 MNH Scott 933",
    "country": "United States",
-   "year": "1945",
+   "year": "1946",
    "era": "1940-1969",
    "condition": "Mint",
    "conditionGroup": "Mint / Unused",
