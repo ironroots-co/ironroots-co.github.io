@@ -150,6 +150,14 @@ body.has-list{padding-bottom:70px;background-color:#141311}
   .sl-items .sl-price{font-size:1.05rem}
   .sl .btns .btn{width:100%}
 }
+  .ir-offers{margin:22px 0 8px;padding:18px 18px 16px;background:#FAF6EE;border:1px solid #D7CEBC;border-top:3px solid #B08D3E}
+  .ir-offers h2{margin:.15rem 0 .6rem;font-size:1.55rem}
+  .ir-offer-grid{list-style:none;margin:.4rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ir-offer-grid li{background:#fff;border:1px solid #D7CEBC;padding:12px 14px}
+  .ir-offer-grid strong{display:block;font-family:var(--display);font-weight:600;font-size:1.45rem;line-height:1.15}
+  .ir-offer-grid span{display:block;margin-top:.25rem}
+  .ir-offer-note{margin:.8rem 0 0}
+  @media (max-width:640px){.ir-offer-grid{grid-template-columns:1fr}.ir-offers{padding:16px 14px}}
 </style>
 </head>
 <body>
@@ -197,6 +205,15 @@ body.has-list{padding-bottom:70px;background-color:#141311}
     <p>Find the stamp your album is missing. Search by country, era, condition or price, then add the ones you like to your list and email it to us. We&rsquo;ll reply to confirm what is still available and what shipping costs before you pay anything.</p>
     <p>Most of these stamps are also sold in our eBay store, so availability can change. New to condition words? Read <a href="/news/stamp-condition-terms.html">stamp condition terms, explained plainly</a>.</p>
     <p class="cat-jumps"><a href="#stamp-list">Your stamp list</a> &middot; <a href="#website-only">Website-Only Stamps (Direct Order)</a></p>
+    <aside class="ir-offers" id="customer-offers" aria-labelledby="offers-h">
+      <p class="kicker">Customer offers</p>
+      <h2 id="offers-h">Two offers, stated plainly.</h2>
+      <ul class="ir-offer-grid">
+        <li><strong>$5 off $20</strong><span>For existing customers, on an order of $20 or more.</span></li>
+        <li><strong>$10 off $50</strong><span>For new customers, on an order of $50 or more.</span></li>
+      </ul>
+      <p class="ir-offer-note">Mention the offer that applies when you email your list. We confirm what is still available and what shipping costs before you pay. The buyer pays shipping.</p>
+    </aside>
 
     <form class="cat-filters" id="cat-filters" role="search" aria-label="Filter the stamp catalog">
       <div class="cat-field cat-wide cat-search">
