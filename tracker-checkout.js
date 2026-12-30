@@ -115,6 +115,34 @@
     i.type = "hidden"; i.name = name; i.value = value;
     form.appendChild(i);
   }
+  function trackCart(name, keys) {
+    try {
+      if (location.hostname !== "ironroots-co.github.io" || typeof window.gtag !== "function" || window["ga-disable-G-EX2PV6FHRQ"]) return;
+      var excluded = ["lot02", "ir-0661", "bag21-34"];
+      var items = [];
+      keys.forEach(function (k) {
+        var p = catalog[k];
+        if (!p || excluded.indexOf(String(k).trim().toLowerCase()) !== -1) return;
+        if (p.sanctioned || p.websiteOnly || /sanction|website[\s_-]*only/i.test(p.name)) return;
+        items.push({ item_id: k, item_name: String(p.name).replace(/\s*-IronRoots\s*$/i, "").slice(0, 100), price: p.cents / 100, quantity: 1, item_category: "digital tracker" });
+      });
+      if (!items.length) return;
+      var referrer = "";
+      try {
+        var ref = new URL(document.referrer);
+        if (ref.protocol === "https:" || ref.protocol === "http:") referrer = ref.origin + "/";
+      } catch (e) {}
+      window.gtag("event", name, {
+        send_to: "G-EX2PV6FHRQ",
+        currency: "USD",
+        value: items.reduce(function (t, i) { return t + Math.round(i.price * 100); }, 0) / 100,
+        items: items,
+        page_location: location.origin + location.pathname,
+        page_referrer: referrer
+      });
+    } catch (e) {}
+  }
+
   function buildForm(list) {
     var form = document.getElementById("ir-tpl-form");
     form.innerHTML = "";
@@ -143,14 +171,9 @@
     b.className = "ir-checkout";
     b.textContent = "Check out with PayPal";
     form.appendChild(b);
-    form.addEventListener("submit", function () {
-      if (typeof gtag === "function") {
-        gtag("event", "begin_checkout", {
-          currency: "USD", value: subtotal(list) / 100,
-          items: list.map(function (k) { return { item_id: k, item_name: catalog[k].name, price: catalog[k].cents / 100, quantity: 1, item_category: "digital tracker" }; })
-        });
-      }
-    });
+    form.onsubmit = function () {
+      trackCart("begin_checkout", list);
+    };
   }
 
   function draw() {
@@ -206,7 +229,7 @@
     b.removeAttribute("aria-disabled");
     b.addEventListener("click", function () {
       var list = load();
-      if (list.indexOf(sku) === -1) { list.push(sku); save(list); }
+      if (list.indexOf(sku) === -1) { list.push(sku); save(list); trackCart("add_to_cart", [sku]); }
       draw();
       openCart();
     });

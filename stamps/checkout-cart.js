@@ -29,6 +29,7 @@
   function startWith(DATA) {
     indexRows(DATA);
     boot();
+    try { window.dispatchEvent(new Event("ir-cart-analytics-ready")); } catch (e) {}
   }
 
   function money(n) { return "$" + (Math.round(n * 100) / 100).toFixed(2); }
@@ -56,6 +57,74 @@
     var r = byId[key] || {};
     return !!SANCTIONED[r.SKU || r.sku || key];
   }
+  /* Production-only cart analytics. Product data only; analytics failures never affect checkout. */
+  var analyticsCatalogExcluded = [];
+  function analyticsNorm(v) { return String(v == null ? "" : v).trim().toLowerCase(); }
+  function analyticsOn(v) {
+    if (v === true || v === 1) return true;
+    if (typeof v === "string") return !!v.trim() && !/^(false|0|no|n|none|off)$/i.test(v.trim());
+    return false;
+  }
+  function analyticsExcluded(key, r) {
+    var excluded = ["lot02", "ir-0661", "bag21-34"].concat(analyticsCatalogExcluded);
+    try {
+      document.querySelectorAll("#website-only .cat-sku").forEach(function (n) { excluded.push(analyticsNorm(n.textContent)); });
+    } catch (e) { return true; }
+    r = r || {};
+    var ids = [key, r.sku, r.SKU, r.id];
+    for (var i = 0; i < ids.length; i++) {
+      if (ids[i] != null && excluded.indexOf(analyticsNorm(ids[i])) !== -1) return true;
+    }
+    var text = analyticsNorm([r.title, r.Title, r.Name, r.name, r.channel, r.Channel, r["Channel_Flag"], r["Platform(s)"], r.platform, r.status, r.notes, r.note].filter(function (v) { return v != null; }).join(" "));
+    if (/sanction|website[\s_-]*only|own websites only/.test(text)) return true;
+    for (var field in r) {
+      if (!Object.prototype.hasOwnProperty.call(r, field)) continue;
+      var f = field.toLowerCase().replace(/[\s_-]/g, "");
+      if (/sanction|websiteonly|directorderonly|emailonly|excludefromanalytics|noanalytics|donottrack/.test(f) && analyticsOn(r[field])) return true;
+    }
+    return false;
+  }
+  window.irAnalyticsExcluded = function (key, r) {
+    try { return analyticsExcluded(key, r); } catch (e) { return true; }
+  };
+  function analyticsEvent(name, items) {
+    try {
+      if (location.hostname !== "ironroots-co.github.io" || !items.length || typeof window.gtag !== "function") return;
+      if (window["ga-disable-G-EX2PV6FHRQ"]) return;
+      var cents = items.reduce(function (t, i) { return t + Math.round(i.price * 100); }, 0);
+      var referrer = "";
+      try {
+        if (document.referrer) {
+          var ref = new URL(document.referrer);
+          if (ref.protocol === "https:" || ref.protocol === "http:") referrer = ref.origin + "/";
+        }
+      } catch (e) {}
+      window.gtag("event", name, {
+        send_to: "G-EX2PV6FHRQ",
+        currency: "USD",
+        value: cents / 100,
+        items: items.slice(0, 200),
+        page_location: location.origin + location.pathname,
+        page_referrer: referrer
+      });
+    } catch (e) {}
+  }
+  function analyticsItem(key) {
+    var r = byId[key];
+    if (!r || isSanctioned(key) || analyticsExcluded(key, r)) return null;
+    var price = priceOf(r);
+    if (!Number.isFinite(price) || price <= 0) return null;
+    var id = String(skuOf(r, key)), name = String(titleOf(r)).replace(/\s*-IronRoots\s*$/i, "");
+    if (/@/.test(id + " " + name)) return null;
+    return {
+      item_id: id,
+      item_name: name.slice(0, 100),
+      item_category: site === "cards" ? "Trading cards" : "Stamps",
+      price: Math.round(price * 100) / 100,
+      quantity: 1
+    };
+  }
+
   function loadList() {
     try {
       var a = JSON.parse(localStorage.getItem(LIST_KEY));
@@ -204,7 +273,7 @@
   function altMessage(keys) {
     var sub = keys.reduce(function (sum, k) { return sum + priceOf(byId[k]); }, 0);
     var lines = cartLines(keys);
-    return "Hello Iron Roots,\r\n\r\nI would like to request another payment method for this cart. I understand any alternate payment method, such as Zelle or another direct method, must be approved by Iron Roots before the order is confirmed or shipped.\r\n\r\n" + lines.join("\r\n") + "\r\n\r\nSubtotal: " + money(sub) + " (before buyer-paid shipping)\r\n\r\nShip to (ZIP code or country): ";
+    return "Hello Iron Roots,\r\n\r\nI would like to request another payment method for this cart. I understand any alternate payment method, such as Zelle or another direct method, must be approved by Iron Roots before the order is confirmed or shipped.\r\n\r\n" + lines.join("\r\n") + "\r\n\r\nSubtotal: " + money(sub) + " " + (shippingFor(keys).cents === 0 && keys.length ? "(free shipping)" : "(plus " + money(shippingFor(keys).cents / 100) + " shipping)") + "\r\n\r\nShip to (ZIP code or country): ";
   }
   function fillAlt(keys) {
     var text = altMessage(keys).replace(/\r\n/g, "\n");
@@ -392,11 +461,65 @@
   obs.observe(document.body, { childList: true, subtree: true });
   draw();
   }
+  try {
+    if (location.hostname === "ironroots-co.github.io") {
+      var analyticsReady = false;
+      var analyticsPending = [];
+      function analyticsStored() {
+        try {
+          var a = JSON.parse(localStorage.getItem(LIST_KEY) || "[]");
+          return Array.isArray(a) ? a : [];
+        } catch (e) { return []; }
+      }
+      function analyticsAdded(key, b) {
+        try {
+          if (!analyticsReady) { analyticsPending.push([key, b]); return; }
+          if (loadList().indexOf(key) !== -1 || (b && b.classList.contains("is-on"))) {
+            var item = analyticsItem(key);
+            if (item) analyticsEvent("add_to_cart", [item]);
+          }
+        } catch (e) {}
+      }
+      window.addEventListener("ir-cart-analytics-ready", function () {
+        analyticsReady = true;
+        var pending = analyticsPending;
+        analyticsPending = [];
+        pending.forEach(function (p) { analyticsAdded(p[0], p[1]); });
+      });
+      window.addEventListener("click", function (e) {
+        try {
+          var target = e.target;
+          if (!target || !target.closest) return;
+          var add = target.closest("button.cat-add, button.add-list");
+          if (add) {
+            if (add.disabled || add.dataset.sanctioned === "1") return;
+            var key = site === "cards" ? add.dataset.key : add.dataset.sku;
+            if (!key || analyticsExcluded(key, byId[key])) return;
+            if (add.classList.contains("is-on") || add.getAttribute("aria-pressed") === "true" || analyticsStored().indexOf(key) !== -1) return;
+            setTimeout(function () { analyticsAdded(key, add); }, 0);
+            return;
+          }
+          if (target.closest("#ir-cart-btn") && analyticsReady) {
+            var cart = document.getElementById("ir-cart");
+            if (cart && cart.classList.contains("open")) return;
+            var items = loadList().map(function (k) {
+              try { return analyticsItem(k); } catch (err) { return null; }
+            }).filter(Boolean);
+            analyticsEvent("begin_checkout", items);
+          }
+        } catch (err) {}
+      }, true);
+    }
+  } catch (e) {}
+
   if (githubStamps) {
     fetch("/data/stamp-catalog.json", { cache: "no-cache" }).then(function (r) {
       if (!r.ok) throw new Error(String(r.status));
       return r.json();
     }).then(function (j) {
+      try {
+        if (Array.isArray(j.sanctioned)) analyticsCatalogExcluded = j.sanctioned.map(analyticsNorm);
+      } catch (e) {}
       startWith(j.items || []);
     }).catch(function () {});
   } else {
