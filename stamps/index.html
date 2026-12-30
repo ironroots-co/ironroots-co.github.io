@@ -208,7 +208,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / <a href="/collect/">Collector guides</a> / <a href="/collect/stamps/">Worldwide and vintage postage stamps</a> / Stamp catalog</p>
     <h1 id="catalog">Stamp catalog</h1>
-    <p>Find the stamp your album is missing. Search by country, era, condition or price, then add the ones you like to your list. Open Cart to see your subtotal and buyer-paid shipping, and check out with the payment buttons. Website-only stamps are ordered by email only.</p>
+    <p>Find the stamp your album is missing. Search by country, era, condition or price, then add the ones you like to your list. Open Cart to see your subtotal and shipping, and check out with the payment buttons. Free shipping on card &amp; stamp orders over $35. Card and stamp carts are calculated separately. Website-only stamps are ordered by email only, and the buyer pays shipping on those stamps.</p>
     <p>Most of these stamps are also sold in our eBay store, so availability can change. New to condition words? Read <a href="/news/stamp-condition-terms.html">stamp condition terms, explained plainly</a>.</p>
     <p class="cat-jumps"><a href="#stamp-list">Your stamp list</a> &middot; <a href="#website-only">Website-Only Stamps (Direct Order)</a></p>
     <aside class="ir-offers" id="customer-offers" aria-labelledby="offers-h">
@@ -218,7 +218,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
         <li><strong>$5 off $20</strong><span>For existing customers, on an order of $20 or more.</span></li>
         <li><strong>$10 off $50</strong><span>For new customers, on an order of $50 or more.</span></li>
       </ul>
-      <p class="ir-offer-note">Mention the offer that applies when you email your list. We confirm what is still available and what shipping costs before you pay. The buyer pays shipping.</p>
+      <p class="ir-offer-note">Mention the offer that applies when you email your list. We confirm what is still available and what shipping costs before you pay. Free shipping on card &amp; stamp orders over $35. Cards and stamps are ordered in separate carts. Website-only stamps are excluded.</p>
     </aside>
 
     <form class="cat-filters" id="cat-filters" role="search" aria-label="Filter the stamp catalog">
@@ -267,7 +267,7 @@ body.has-list{padding-bottom:70px;background-color:#141311}
       <h2 id="sl-h" tabindex="-1">Your stamp list</h2>
       <p id="sl-empty">Nothing here yet. Choose <strong>Add to list</strong> beside any stamp above and it will wait here, on this device, until you are ready.</p>
       <div id="sl-full" hidden>
-        <p>Open Cart to see your subtotal and buyer-paid shipping, then check out with the payment buttons. Free shipping on card &amp; stamp orders over $35. You can still email the list if you want another payment method, and that request must be approved before the order is confirmed or shipped.</p>
+        <p>Open Cart to see your subtotal and shipping, then check out with the payment buttons. Free shipping on card &amp; stamp orders over $35. You can still email the list if you want another payment method, and that request must be approved before the order is confirmed or shipped.</p>
         <ul class="sl-items" id="sl-items"></ul>
         <p class="sl-total"><span>Stamps subtotal</span><span id="sl-sum"></span></p>
         <p class="sl-note">Free shipping on card &amp; stamp orders over $35.</p>
@@ -336,6 +336,8 @@ body.has-list{padding-bottom:70px;background-color:#141311}
       <div>
         <h2 class="foot-h">Shop</h2>
         <ul>
+          <li><a href="https://ironroots-cards.pages.dev/">Trading cards</a></li>
+          <li><a href="/stamps/">Stamps</a></li>
           <li><a href="https://www.ebay.com/str/branchingout003" rel="noopener noreferrer" target="_blank">eBay store<span class="sr"> (opens in a new tab)</span></a></li>
           <li><a href="https://www.patreon.com/IronRootsKitchen" rel="noopener noreferrer" target="_blank">Patreon<span class="sr"> (opens in a new tab)</span></a></li>
         </ul>
@@ -382,7 +384,23 @@ body.has-list{padding-bottom:70px;background-color:#141311}
   function plural(n){ return n + (n === 1 ? ' stamp' : ' stamps'); }
   function fold(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
   function firstYear(i){ var m = /\d{4}/.exec(i.year || ''); return m ? +m[0] : 9999; }
-  function track(name, params){ if (typeof window.gtag === 'function') window.gtag('event', name, params); }
+  function analyticsAllows(sku){
+    try { return typeof window.irAnalyticsExcluded === 'function' && !window.irAnalyticsExcluded(sku, bySku[sku]); }
+    catch (e) { return false; }
+  }
+  function track(name, params){
+    try {
+      if (location.hostname !== 'ironroots-co.github.io' || typeof window.gtag !== 'function') return;
+      params.send_to = 'G-EX2PV6FHRQ';
+      params.page_location = location.origin + location.pathname;
+      params.page_referrer = '';
+      try {
+        var ref = new URL(document.referrer);
+        if (ref.protocol === 'https:' || ref.protocol === 'http:') params.page_referrer = ref.origin + '/';
+      } catch (e) {}
+      window.gtag('event', name, params);
+    } catch (e) {}
+  }
 
   /* ---- filters ---- */
   /* One filter entry per place; each row still shows the country exactly as catalogued. */
@@ -495,7 +513,10 @@ body.has-list{padding-bottom:70px;background-color:#141311}
   function sync(){ drawList(); Array.prototype.forEach.call(body.querySelectorAll('.cat-add'), function(b){ paint(b, b.getAttribute('data-sku')); }); }
   function toggle(sku){
     var at = list.indexOf(sku), adding = at === -1;
-    if (adding) { list.push(sku); track('add_to_wishlist', {currency:'USD', value:cents(bySku[sku]) / 100, items:[{item_id:sku, item_name:bySku[sku].title}]}); }
+    if (adding) {
+      list.push(sku);
+      if (analyticsAllows(sku)) track('add_to_wishlist', {currency:'USD', value:cents(bySku[sku]) / 100, items:[{item_id:sku, item_name:String(bySku[sku].title).replace(/\s*-IronRoots\s*$/i,'')}]});
+    }
     else list.splice(at, 1);
     save(); sync();
     status.textContent = (adding ? 'Added. ' : 'Removed. ') + plural(list.length) + ' on your list.';
@@ -526,7 +547,8 @@ body.has-list{padding-bottom:70px;background-color:#141311}
     list = []; save(); sync(); status.textContent = 'Your list is empty.'; $('sl-h').focus();
   });
   $('sl-mail').addEventListener('click', function(){
-    track('generate_lead', {currency:'USD', value:sum() / 100, items_count:list.length});
+    var allowed = list.filter(analyticsAllows);
+    if (allowed.length) track('generate_lead', {currency:'USD', value:allowed.reduce(function(t, s){ return t + cents(bySku[s]); }, 0) / 100, items_count:allowed.length});
     if (mailto()) status.textContent = 'Opening your email app. If nothing happens, use Copy list instead.';
     else copy(function(ok){ status.textContent = ok ? 'Your list is long, so we copied it. Paste it into the email.' : 'Your list is too long to fill in for you. Use Copy list, then paste it into the email.'; });
   });
