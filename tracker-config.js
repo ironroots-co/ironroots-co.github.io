@@ -33,7 +33,9 @@ window.IR_TRACKERS = {
   PRICES: {
     "TRK-RESELLER-PL": "9.99",
     "TRK-STAMP": "6.99",
-    "TRK-TCG": "7.99"
+    "TRK-TCG": "7.99",
+    "TRK-TCG-PREP": "6.99",
+    "TRK-STAMP-LEDGER": "4.99"
   },
 
   /* Pages PayPal sends buyers back to after paying or cancelling.

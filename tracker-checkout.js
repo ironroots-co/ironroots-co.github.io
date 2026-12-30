@@ -3,7 +3,7 @@
    "Add to cart" button and adds the same cart panel the stamp and card stores use (#ir-cart).
    Checkout uses PayPal's hosted cart (PayPal Payments Standard, cmd=_cart, upload=1) with the
    same PayPal Merchant ID the single "Buy with PayPal" buttons used, so a buyer can pay for
-   one, two or all three templates in one PayPal payment. Nothing is shipped: the files are
+   one or more templates in one PayPal payment. Nothing is shipped: the files are
    emailed to the address on the buyer's PayPal account within one business day, as the pages say.
    The cart stays off, and the buttons keep saying "Ordering opens soon", unless
    CHECKOUT_ENABLED is true and a real PayPal Merchant ID is set. */
@@ -28,11 +28,13 @@
   var ready = !!(cfg && cfg.CHECKOUT_ENABLED === true && validMerchantId(cfg.PAYPAL_MERCHANT_ID));
   if (!ready) return; /* the page already shows "Ordering opens soon" */
 
-  /* The three templates sold on these pages. Prices come from tracker-config.js. */
+  /* The templates and collector packs sold on these pages. Prices come from tracker-config.js. */
   var NAMES = {
     "TRK-RESELLER-PL": "Reseller Profit & Loss Tracker",
     "TRK-STAMP": "Stamp Collection Inventory & Value Tracker",
-    "TRK-TCG": "TCG Card Collection & Grading Tracker"
+    "TRK-TCG": "TCG Card Collection & Grading Tracker",
+    "TRK-TCG-PREP": "TCG Grading & Sale-Prep Pack",
+    "TRK-STAMP-LEDGER": "Stamp Collector's Ledger"
   };
   var catalog = {};
   var order = [];
