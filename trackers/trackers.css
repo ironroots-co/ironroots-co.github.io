@@ -102,3 +102,7 @@
   .tk-thumbs li{flex:0 0 76px}
   .tk-parts li{grid-template-columns:4rem minmax(0,1fr)}
 }
+
+/* Collector packs: separate the labels and values in the product details. */
+.tk-pack-pages li{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.tk-pack-pages li strong{flex-shrink:1;min-width:0}
