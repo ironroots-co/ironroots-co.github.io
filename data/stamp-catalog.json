@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-29",
  "source": "Iron Roots master stamp inventory (synced Dec 29, 2026)",
- "count": 911,
+ "count": 914,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -9113,6 +9113,36 @@
    "condition": "Unused block of 4 with bottom margin, no cancel. Pencil mark on the front selvage. Back gum present; top edge shows a lighter strip. No clear hinge on the stamps.",
    "conditionGroup": "Mint / Unused",
    "price": "6.49"
+  },
+  {
+   "sku": "wax15-017",
+   "title": "US 1933 Century of Progress Scott 731a Cut Piece of 4 Unused",
+   "country": "United States",
+   "year": "1933",
+   "era": "1900-1939",
+   "condition": "Unused, no gum, as originally issued for this souvenir sheet. Four imperforate stamps cut from the sheet; not a complete sheet. Left edge cuts through the printed wording. Back has a yellow rectangular adhesive or hinge mark, small dark specks and a faint horizontal line.",
+   "conditionGroup": "Mint / Unused",
+   "price": "4.49"
+  },
+  {
+   "sku": "wax15-022",
+   "title": "US 1928 2c Civil Aeronautics Conference Scott 649 Unused Crease",
+   "country": "United States",
+   "year": "1928",
+   "era": "1900-1939",
+   "condition": "Unused, no cancellation. Off-center toward top and right; left and bottom margins wider. Perforations mostly intact with minor edge irregularities. Light diagonal bend or crease. Back shows yellow-toned gum and a diagonal bend.",
+   "conditionGroup": "Mint / Unused",
+   "price": "3.49"
+  },
+  {
+   "sku": "wax15-024",
+   "title": "Bulgaria 1916 50 Stotinki Cherna River Unissued Michel IV Unused",
+   "country": "Bulgaria",
+   "year": "1916",
+   "era": "1900-1939",
+   "condition": "Unused, no cancellation on the front. Well centered with wide margins. A couple of dark perforation points at the upper-right edge. Back and gum are not pictured; gum condition is unknown.",
+   "conditionGroup": "Mint / Unused",
+   "price": "4.26"
   }
  ]
 }
