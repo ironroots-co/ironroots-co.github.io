@@ -66,8 +66,16 @@
     try { localStorage.setItem(LIST_KEY, JSON.stringify(list)); } catch (e) {}
   }
 
+  function subtotalCents(payable) {
+    return payable.reduce(function (t, k) { return t + Math.round(priceOf(byId[k]) * 100); }, 0);
+  }
+
   function shippingFor(payable) {
     if (!payable.length) return { cents: 0, label: "" };
+    if ((site === "cards" || site === "stamps") && subtotalCents(payable) > 3500) {
+      var trackedFree = site === "cards" && payable.some(function (k) { return priceOf(byId[k]) >= 20; });
+      return { cents: 0, label: trackedFree ? "Free tracked shipping" : "Free shipping" };
+    }
     if (site === "stamps") return { cents: 100, label: "Buyer-paid envelope shipping" };
     var tracked = payable.some(function (k) { return priceOf(byId[k]) >= 20; });
     if (tracked) return { cents: 699, label: "Buyer-paid tracked shipping" };
@@ -97,6 +105,7 @@
     "#ir-cart .ir-row{display:flex;justify-content:space-between;gap:12px}",
     "#ir-cart .ir-total{font-weight:700;border-top:1px solid #ddd2b8;padding-top:8px}",
     "#ir-cart .ir-note{color:#5c5852;font-size:.9rem}",
+    "#ir-cart .ir-free-note{margin:2px 0;padding:8px 10px;background:#F3EAD7;border-radius:6px;color:#3f3b32;font-size:.9rem;line-height:1.45}",
     "#ir-paypal{margin-top:12px;min-height:48px}",
     "#ir-cart .ir-status{min-height:1.2em}",
     "#ir-sanction{margin-top:14px;padding:12px;border:1px solid #C9A13B;background:#F3EAD7;border-radius:10px}",
@@ -126,7 +135,7 @@
   var wrap = document.createElement("div");
   wrap.id = "ir-cart";
   wrap.setAttribute("aria-hidden", "true");
-  wrap.innerHTML = '<div class="ir-back" data-close="1"></div><aside class="ir-panel" role="dialog" aria-modal="true" aria-labelledby="ir-cart-h"><header><h2 id="ir-cart-h">Your cart</h2><button type="button" class="ir-close" data-close="1">Close</button></header><div class="ir-body"><p id="ir-empty">Your cart is empty. Choose Add to list beside an item.</p><ul id="ir-items"></ul><div id="ir-paybox" hidden><div class="ir-sum"><div class="ir-row"><span>Subtotal</span><strong id="ir-sub"></strong></div><div class="ir-row"><span id="ir-ship-label">Buyer-paid shipping</span><strong id="ir-ship"></strong></div><div class="ir-row ir-total"><span>Total</span><strong id="ir-total"></strong></div></div><p class="ir-note">Shipping is paid by the buyer and is included in the total. PayPal checkout collects your shipping address. US addresses only. Card payments are entered in PayPal.</p><div id="ir-paypal"></div><!-- Stripe checkout slot: leave empty until Stripe is connected. Do not render a Stripe button before then. --><div id="ir-stripe-slot" hidden data-stripe-ready="false"></div><details id="ir-help"><summary>Payment help / other payment options</summary><div id="ir-alt"><p><strong>Don&#39;t have PayPal or Venmo? Request another payment method (must be approved)</strong></p><p>Email this itemized cart and subtotal to antiqueohio003@outlook.com to request an approved payment code or link. Any alternate payment method, such as Zelle or another direct method, must be approved by Iron Roots before the order is confirmed or shipped. Buyer pays shipping.</p><pre id="ir-alt-text"></pre><div class="ir-alt-actions"><a id="ir-alt-mail" href="mailto:antiqueohio003@outlook.com">Email this cart</a><button type="button" id="ir-alt-copy">Copy list</button></div><p class="ir-status" id="ir-alt-status" role="status" aria-live="polite"></p></div></details><p class="ir-status" id="ir-status" role="status" aria-live="polite"></p></div><div id="ir-sanction" hidden></div><div id="ir-thanks" hidden></div></div></aside>';
+  wrap.innerHTML = '<div class="ir-back" data-close="1"></div><aside class="ir-panel" role="dialog" aria-modal="true" aria-labelledby="ir-cart-h"><header><h2 id="ir-cart-h">Your cart</h2><button type="button" class="ir-close" data-close="1">Close</button></header><div class="ir-body"><p id="ir-empty">Your cart is empty. Choose Add to list beside an item.</p><ul id="ir-items"></ul><div id="ir-paybox" hidden><div class="ir-sum"><div class="ir-row"><span>Subtotal</span><strong id="ir-sub"></strong></div><p class="ir-free-note" id="ir-free-note" aria-live="polite">Free shipping on card &amp; stamp orders over $35.</p><div class="ir-row"><span id="ir-ship-label">Buyer-paid shipping</span><strong id="ir-ship"></strong></div><div class="ir-row ir-total"><span>Total</span><strong id="ir-total"></strong></div></div><p class="ir-note">Free shipping on card &amp; stamp orders over $35. Any shipping charge is included in the total. PayPal checkout collects your shipping address. US addresses only. Card payments are entered in PayPal.</p><div id="ir-paypal"></div><!-- Stripe checkout slot: leave empty until Stripe is connected. Do not render a Stripe button before then. --><div id="ir-stripe-slot" hidden data-stripe-ready="false"></div><details id="ir-help"><summary>Payment help / other payment options</summary><div id="ir-alt"><p><strong>Don&#39;t have PayPal or Venmo? Request another payment method (must be approved)</strong></p><p>Email this itemized cart and subtotal to antiqueohio003@outlook.com to request an approved payment code or link. Any alternate payment method, such as Zelle or another direct method, must be approved by Iron Roots before the order is confirmed or shipped. Buyer pays shipping on orders of $35 or less. Free shipping on card &amp; stamp orders over $35.</p><pre id="ir-alt-text"></pre><div class="ir-alt-actions"><a id="ir-alt-mail" href="mailto:antiqueohio003@outlook.com">Email this cart</a><button type="button" id="ir-alt-copy">Copy list</button></div><p class="ir-status" id="ir-alt-status" role="status" aria-live="polite"></p></div></details><p class="ir-status" id="ir-status" role="status" aria-live="polite"></p></div><div id="ir-sanction" hidden></div><div id="ir-thanks" hidden></div></div></aside>';
   document.body.appendChild(wrap);
 
   var rendered = false;
@@ -265,6 +274,12 @@
     document.getElementById("ir-ship").textContent = money(ship.cents / 100);
     document.getElementById("ir-ship-label").textContent = ship.label || "Buyer-paid shipping";
     document.getElementById("ir-total").textContent = money(sub + ship.cents / 100);
+    var sc = subtotalCents(payable);
+    var freeNote = "Free shipping on card & stamp orders over $35.";
+    if (sc < 3500) freeNote += " Add " + money((3500 - sc) / 100) + " more for free shipping.";
+    else if (sc === 3500) freeNote += " This order is $35.00; shipping is free above $35.";
+    else freeNote = "Free shipping on card & stamp orders over $35. This order ships free.";
+    document.getElementById("ir-free-note").textContent = freeNote;
 
     var help = document.getElementById("ir-help");
     if (help) {
