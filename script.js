@@ -3,8 +3,26 @@
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.12}):null;
   d.querySelectorAll('.reveal,.kb-tile,.season-media').forEach(function(el){if(io&&!reduce){io.observe(el);}else{el.classList.add('in');}});
-  // featured rail buttons
+  // featured rail: rotate order for returning visitors (#1453)
   var rail=d.getElementById('finds');
+  if(rail){
+    var findItems=Array.prototype.slice.call(rail.querySelectorAll(':scope > .find'));
+    if(findItems.length>1){
+      var visitOffset=0;
+      try{
+        var rawVisit=window.localStorage.getItem('ir_featured_visit');
+        visitOffset=rawVisit?parseInt(rawVisit,10)||0:0;
+        window.localStorage.setItem('ir_featured_visit',String((visitOffset+1)%findItems.length));
+      }catch(_e){visitOffset=0;}
+      var shift=visitOffset%findItems.length;
+      if(shift>0){
+        var frag=d.createDocumentFragment();
+        for(var fi=0;fi<shift;fi++){frag.appendChild(findItems[fi]);}
+        rail.appendChild(frag);
+      }
+    }
+  }
+  // featured rail buttons
   d.querySelectorAll('[data-rail]').forEach(function(b){b.addEventListener('click',function(){if(!rail)return;var c=rail.querySelector('.find');var w=c?c.getBoundingClientRect().width+24:300;rail.scrollBy({left:(b.getAttribute('data-rail')==='next'?1:-1)*w*2,behavior:reduce?'auto':'smooth'});});});
   // reels: play only while visible, never when reduced motion is on
   var vids=d.querySelectorAll('.reel-video');
