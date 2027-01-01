@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-29",
  "source": "Iron Roots master stamp inventory (synced Dec 29, 2026)",
- "count": 912,
+ "count": 910,
  "note": "Catalog directory only. No photos. Availability can change; items are sold through the Iron Roots & Co. eBay store.",
  "items": [
   {
@@ -1693,26 +1693,6 @@
    "condition": "Unused, no gum as issued",
    "conditionGroup": "Mint / Unused",
    "price": "3.49"
-  },
-  {
-   "sku": "WAX12-002",
-   "title": "China 1949 1000.00 Blue Sun Yat-sen Gold Yuan Issue Unused",
-   "country": "China (Republic)",
-   "year": "1949",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
-  },
-  {
-   "sku": "WAX12-015",
-   "title": "China 1949 20000 Orange Sun Yat-sen Portrait Gold Yuan Unused",
-   "country": "China (Republic)",
-   "year": "1949",
-   "era": "1940-1969",
-   "condition": "Unused",
-   "conditionGroup": "Mint / Unused",
-   "price": "4.99"
   },
   {
    "sku": "WAX12-016",
